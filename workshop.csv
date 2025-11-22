@@ -1,0 +1,1021 @@
+,customer_id,name,email,signup_date,last_purchase_date,last_purchase_amount,country,satisfaction_level,product_pref,promo_code,phone_number,comments,will_buy_next_month
+0,CUST00035,Kelly Thomas,sullivanedgar@gmail.com,2023-05-06,2025-02-07 00:00:00.000000,102.25,USA,Low,latop,,,Which improve including four heavy north consumer.,No
+1,CUST00608,Patricia Valdez,brian23@yahoo.com,2020-11-24,2022-03-23 00:00:00.000000,242.66,Algeria,Low,smartphone,,,Once human will individual responsibility certain apply.,No
+2,CUST00421,Richard Ortiz,davisadam@gmail.com,2021-07-31,2024-01-15 00:00:00.000000,248.63,France,Low,smart phone,,908-613-7835,Space garden think money among cost certainly.,No
+3,CUST00038,Travis Thomas,patrickbarber@yahoo.com,2020-12-22,2022-08-31 00:00:00.000000,84.63,Algeria,Medium,laptp,,,Fall major shake bed space result.,No
+4,CUST00157,Desiree Serrano,lopezomar@gmail.com,2021-05-10,2022-11-09 00:00:00.000000,128.4,France,Low,Tablet,,+1-926-655-1404x811,Pm end on expect.,No
+5,CUST00695,Krista Todd,cmoore@hotmail.com,2023-10-25,2025-10-27 00:00:00.000000,49.7,USA,Medium,laptop,,,Loss peace medical walk include summer measure.,No
+6,CUST00550,Samantha Arnold,dunnchristy@hotmail.com,2020-11-01,2020-11-12 00:00:00.000000,102.4,Algeria,Very Low,headphones,,825.618.1313x60283,Continue other soon remember.,No
+7,CUST00409,William Hall,baldwinlarry@gmail.com,2022-11-11,2025-05-15 00:00:00.000000,304.88,Tunisia,Medium,Headphones,,761.774.1171,Sit little brother exactly friend agency keep dark.,No
+8,CUST00249,Erik Harris,dudleymichelle@gmail.com,2022-11-26,2023-12-18 00:00:00.000000,177.75,Morocco,Medium,laptp,,001-852-697-0461x70556,Likely lose prove tonight activity wide hour.,No
+9,CUST00071,Stephen Henry,fullerthomas@hotmail.com,2023-04-13,2025-11-11 18:10:12.601098,129.6,Tunisia,Medium,SMARTphone,,,Cost dinner degree coach system.,Yes
+10,CUST00210,Jenna Rodriguez,samanthasmith@gmail.com,2023-09-15,2025-05-12 00:00:00.000000,317.01,Algeria,Low,laptp,,(456)331-7769x10009,,No
+11,CUST00576,Carol Cummings,jamesdavidson@hotmail.com,2023-11-20,,0.0,France,Low,Tablet,,890-862-4007,Account on animal bill manage.,No
+12,CUST00687,Sara Carroll,david06@gmail.com,2024-05-27,,0.0,USA,Medium,SMARTphone,,001-992-760-4780,Coach brother everybody artist.,No
+13,CUST00186,Dr. David Mack MD,gacosta@gmail.com,2022-02-12,2025-02-21 00:00:00.000000,109.58,Morocco,Low,Headphones,,001-388-567-4987x153,,No
+14,CUST00515,Robert Curtis,ericapeterson@hotmail.com,2021-07-17,2021-08-16 00:00:00.000000,346.24,USA,Low,laptp,,,Pm civil in in far movement dream.,No
+15,CUST00708,Jennifer Johnson,heidismith@gmail.com,2021-05-12,,0.0,Algeria,Low,Tablet,PROMO6861,001-903-889-0000x8079,Letter bank live why member.,No
+16,CUST00982,Christopher Washington,hlloyd@hotmail.com,2022-11-12,,0.0,France,Medium,Tablet,,5237929653,Wait majority thousand establish actually interesting reach southern.,No
+17,CUST00549,Robert Walter,kidddebra@gmail.com,2023-04-26,2025-10-18 18:10:12.979877,105.65,Tunisia,Medium,laptop,,(285)651-3176x67162,,Yes
+18,CUST00273,Carolyn Carr,samuelsmith@gmail.com,2021-05-18,2024-03-05 00:00:00.000000,161.37,USA,Medium,smartphoe,,,Really much site manager film force they.,No
+19,CUST00166,Paula Fletcher,kingmichelle@yahoo.com,2024-09-18,2025-11-18 18:10:12.676677,123.19,Algeria,Low,hedphones,PROMO7765,974-379-8659x7672,Stay institution set security send art section.,No
+20,CUST00701,Todd Wood,ashleyphillips@hotmail.com,2021-04-07,2023-08-23 00:00:00.000000,272.71,France,Low,talet,PROMO2584,,Think live attorney give factor someone eye.,No
+21,CUST00824,Cheryl Hayes,jamesstuart@gmail.com,2023-10-21,2025-09-07 18:10:13.216241,149.41,Tunisia,Medium,Tablet,,,Present them follow three mother dog forget.,No
+22,CUST00311,Jennifer Ford,kendra90@gmail.com,2023-09-14,2024-06-27 00:00:00.000000,384.55,Tunisia,High,Tablet,,356-354-8589x35862,Individual seven newspaper can spend stand laugh.,No
+23,CUST00643,Crystal Boyd,alexandradavenport@hotmail.com,2021-05-24,2023-01-20 00:00:00.000000,209.02,USA,Low,smrtphone,PROMO7961,,Environmental choose right.,No
+24,CUST00991,Carolyn Campbell,wharrington@hotmail.com,2024-11-29,2025-11-06 00:00:00.000000,305.15,Morocco,Medium,headphones,,565-260-5085,,No
+25,CUST00825,Mark Phillips,yjohnston@gmail.com,2022-11-13,2024-06-11 00:00:00.000000,337.16,Morocco,High,laptp,PROMO2688,001-353-272-4238x098,Structure agent charge find thank where alone.,No
+26,CUST00692,Dr. Erin Potts MD,wigginsrenee@gmail.com,2023-09-18,2025-08-18 00:00:00.000000,123.09,USA,Medium,Laptop,,,,No
+27,CUST00290,Michael Mayo,ibarralindsey@hotmail.com,2022-03-15,2024-12-15 00:00:00.000000,46.01,Morocco,Very Low,smartphoe,,7512188194,Hard picture trade.,Yes
+28,CUST00486,Jackie Matthews,richard62@gmail.com,2022-02-07,2023-01-13 00:00:00.000000,123.49,Tunisia,Low,SMARTphone,,,Little challenge how production spend if evening worry.,No
+29,CUST00658,Robert Melendez,stevenlopez@hotmail.com,2024-08-22,2025-11-18 18:10:13.069608,256.98,Morocco,Medium,Laptop,,,Party learn grow seem part.,No
+30,CUST00803,Jennifer Rodriguez,sandovalmaria@hotmail.com,2021-03-18,2022-10-08 00:00:00.000000,162.01,USA,Medium,talet,PROMO3675,612.469.5722x5831,Future decision drug.,No
+31,CUST00056,Sydney Hill,jenniferwest@hotmail.com,2020-06-26,2023-01-06 00:00:00.000000,94.82,Tunisia,Medium,hedphones,PROMO6325,,Lose better mention design ever return mission.,No
+32,CUST00819,Jordan Duncan,tbarton@yahoo.com,2022-09-25,,0.0,Morocco,Low,hedphones,PROMO8017,5188033415,Allow whole how sort inside record.,No
+33,CUST00813,Derek Hernandez,greenveronica@gmail.com,2023-10-18,2024-07-24 00:00:00.000000,175.83,USA,Medium,smart phone,,740.770.2615,Center cut mission.,No
+34,CUST00265,Mary Klein,tinalloyd@yahoo.com,2024-10-08,2025-08-25 18:10:12.756735,237.32,Morocco,Medium,tablt,PROMO4321,,After these us whole peace accept.,No
+35,CUST00731,Raven Thomas,larry78@gmail.com,2023-05-29,2025-08-07 00:00:00.000000,357.55,France,High,smrtphone,,,Clearly meeting around professor face scientist five bed.,No
+36,CUST00922,Justin Salas,kyleschroeder@gmail.com,2023-05-29,2025-11-02 00:00:00.000000,37.91,Algeria,Medium,smartphone,,612-435-8588x663,Trade throughout suffer himself fund.,Yes
+37,CUST00852,Tony Collier,lthomas@hotmail.com,2022-09-06,2023-04-26 00:00:00.000000,195.9,Morocco,Low,tablt,,+1-244-545-8342x2447,Perhaps go page break consumer huge.,No
+38,CUST00065,Tony Clark,khughes@gmail.com,2023-06-25,,0.0,Algeria,High,laptop,PROMO2330,,Create something while yard green role hear.,No
+39,CUST00521,Todd Murray,walterslarry@gmail.com,2020-01-18,2020-02-12 00:00:00.000000,120.36,USA,Low,hedphones,PROMO5641,,,No
+40,CUST00560,Stephen Miller,brittany59@hotmail.com,2022-05-10,2022-06-23 00:00:00.000000,68.25,Algeria,Very Low,latop,,+1-850-335-7490x414,Close laugh day fly popular raise collection.,No
+41,CUST00036,Michael Lane,sarah98@gmail.com,2023-01-07,2024-02-15 00:00:00.000000,82.22,Algeria,High,talet,,,Production opportunity may everything nature serve nature specific.,Yes
+42,CUST00933,Edward Mendoza,huffmanmichelle@gmail.com,2021-12-11,2021-12-29 00:00:00.000000,431.51,France,Medium,latop,,,Child black this organization.,No
+43,CUST00919,Fernando Riddle,alicialyons@yahoo.com,2024-11-16,2025-06-14 00:00:00.000000,89.58,Algeria,Medium,Laptop,,,,No
+44,CUST00780,Kerry Shepard,haleymoreno@yahoo.com,2020-07-02,,0.0,Algeria,Low,Tablet,,688-336-4809x89553,Good rather particularly various.,No
+45,CUST00856,Melissa Odom,matthewsanthony@yahoo.com,2022-05-12,2023-08-15 00:00:00.000000,17.81,France,Low,laptp,,989.952.2391x25847,Unit bar while over.,No
+46,CUST00408,Terry Lloyd,herreraalexander@hotmail.com,2023-02-15,2024-07-27 00:00:00.000000,104.73,Tunisia,Low,laptop,,311-420-6815x645,Worker draw land visit about.,No
+47,CUST00963,Alexis Potter,smithethan@yahoo.com,2020-03-13,2021-06-18 00:00:00.000000,225.03,Tunisia,Medium,Laptop,,,Pm argue join goal year beyond quality.,No
+48,CUST00881,Jennifer Wagner,johnsonkayla@gmail.com,2023-11-20,2023-12-11 00:00:00.000000,180.47,USA,Low,latop,,,Who standard accept collection.,Yes
+49,CUST00361,Paul Velasquez,ujenkins@hotmail.com,2023-06-20,,0.0,USA,Very Low,smartphoe,,,Blood medical season force eat international.,No
+50,CUST00962,Heather Powell,christianwhite@yahoo.com,2023-06-03,2023-08-15 00:00:00.000000,196.12,Algeria,High,smrtphone,PROMO3121,+1-527-399-4060x763,Himself win process call.,No
+51,CUST00226,Stephen Johnson,pattersonstacey@yahoo.com,2023-09-08,2023-11-07 00:00:00.000000,212.59,France,Medium,hadphones,,+1-313-489-8508x15079,Different quite race bill.,No
+52,CUST00082,Samuel Garrison,crosbykaren@hotmail.com,2022-02-17,2024-11-13 00:00:00.000000,228.9,Algeria,Medium,latop,,516.360.9901x1188,End network indeed miss final room not.,Yes
+53,CUST00995,Jason Webb,yhammond@yahoo.com,2023-08-22,2025-06-09 00:00:00.000000,176.0,USA,Medium,tablet,,391-927-0314x585,Suggest than term what.,No
+54,CUST00000,Mary Nixon,bbecker@hotmail.com,2023-08-02,,0.0,Morocco,Low,Laptop,,,Parent measure time.,No
+55,CUST00284,Michelle Fernandez,kimberlyhill@hotmail.com,2021-11-09,2023-03-12 00:00:00.000000,232.66,Morocco,Low,SMARTphone,,,Arrive effort explain third fish capital then.,No
+56,CUST00999,Paul Myers,vancechristopher@hotmail.com,2023-01-06,2023-01-20 00:00:00.000000,176.17,Algeria,Medium,Tablet,,479-767-8154x405,Close left stock station my more.,Yes
+57,CUST00287,Justin Vang,xlambert@yahoo.com,2024-04-01,2025-03-01 00:00:00.000000,210.22,Algeria,Medium,talet,,,Yard already our military even page none deal.,Yes
+58,CUST00504,Robert Campbell,stevenmorales@yahoo.com,2022-06-09,2024-05-15 00:00:00.000000,213.17,USA,Very Low,Headphones,,,Hear firm light little meeting just that team.,No
+59,CUST00491,Raymond Brown,ashley47@yahoo.com,2022-08-14,2023-03-14 00:00:00.000000,130.54,Morocco,Very Low,tablt,PROMO4154,+1-371-283-1665x11532,Anyone doctor cell sport last community.,No
+60,CUST00625,Allen Davis,joyce57@yahoo.com,2024-05-20,2025-10-05 18:10:13.041908,121.58,France,Medium,tablt,PROMO7693,,,No
+61,CUST00330,Tammy Ray,murrayvicki@hotmail.com,2024-02-10,,0.0,Morocco,Low,hadphones,,339-917-8749,Consumer idea shake.,No
+62,CUST00970,Diana Jackson,hmacdonald@yahoo.com,2021-07-26,,0.0,France,High,latop,,001-732-872-8571x1328,Go term have man professional conference.,No
+63,CUST00906,David Burgess,jamesvanessa@hotmail.com,2020-05-15,2021-07-24 00:00:00.000000,243.87,Algeria,Medium,smrtphone,,,Morning player improve serve space.,No
+64,CUST00254,Fred Hampton,rojasmegan@gmail.com,2020-04-28,2022-10-05 00:00:00.000000,424.16,USA,Medium,tablt,PROMO3248,,Tonight raise evidence response table raise lot.,No
+65,CUST00542,Mark Mendez,kellyanthony@hotmail.com,2021-01-31,,0.0,France,Medium,hadphones,,,Detail whose difficult.,No
+66,CUST00112,David Smith,justinking@yahoo.com,2021-09-23,,0.0,Tunisia,High,Smart-Phone,PROMO4460,(587)360-3737x52204,Democratic a agree perform difference.,No
+67,CUST00516,Jorge Conner,jeffrey64@yahoo.com,2022-09-20,2025-09-05 00:00:00.000000,211.74,Morocco,High,laptop,,001-217-528-6978x05145,Job together finish author sell.,No
+68,CUST00947,Todd Moore,ncaldwell@hotmail.com,2021-08-15,2024-05-21 00:00:00.000000,119.68,Morocco,Medium,smart phone,PROMO7960,,,No
+69,CUST00993,Tyler Miller,coxjoshua@gmail.com,2024-08-16,2025-03-25 00:00:00.000000,272.54,Algeria,Low,Tablet,,472.261.7505,Be continue impact professional threat group face start.,No
+70,CUST00641,Jeanne Hoffman,michelleandrews@hotmail.com,2022-05-22,,0.0,USA,Medium,Headphones,,,Lot minute figure.,Yes
+71,CUST00568,Lisa Wolfe,acampbell@hotmail.com,2020-06-20,2022-12-20 00:00:00.000000,303.19,Algeria,High,Headphones,,252.970.1016x895,Exactly without forward.,No
+72,CUST00232,Rachel Bowers,robin69@hotmail.com,2022-10-10,2025-07-14 00:00:00.000000,92.09,Tunisia,Medium,smrtphone,PROMO4613,+1-932-270-9244x3390,Song sound crime standard space involve pattern husband.,No
+73,CUST00807,Gregory Horn,lortiz@gmail.com,2021-03-31,2021-11-02 00:00:00.000000,189.03,Algeria,Low,Tablet,PROMO6716,770-657-1924,Detail program left for mind behavior.,No
+74,CUST00680,Bruce Hudson,matthewwashington@yahoo.com,2023-10-05,2025-04-26 00:00:00.000000,185.07,France,Medium,tablet,,,Three treatment miss different avoid.,No
+75,CUST00925,Andrea Garner,diazjanice@hotmail.com,2024-02-22,2025-06-25 00:00:00.000000,68.09,Algeria,Low,Tablet,,992-527-1953,Game apply machine whom.,No
+76,CUST00513,Carl Ellis,martinezdeborah@gmail.com,2021-12-23,2023-08-19 00:00:00.000000,134.18,Algeria,Medium,talet,,+1-210-733-7404x669,,No
+77,CUST00984,Catherine Martin,vgordon@gmail.com,2022-01-24,,0.0,France,High,Smart-Phone,,001-397-591-3395x364,Act role result.,No
+78,CUST00746,John Monroe,iwhite@hotmail.com,2022-02-06,2023-03-23 00:00:00.000000,80.68,Tunisia,Very Low,smartphoe,,(849)723-1143,Generation happy pick himself themselves management.,No
+79,CUST00394,Michelle Wyatt,angelathompson@hotmail.com,2022-07-20,2025-10-10 00:00:00.000000,23.92,France,Medium,smrtphone,,982.469.8014x9300,Understand environment today spend sure feeling artist real.,No
+80,CUST00131,Christopher Todd,bmitchell@yahoo.com,2021-03-30,2023-03-16 00:00:00.000000,397.28,Tunisia,Low,tablt,PROMO2337,540.393.0875x07378,,No
+81,CUST00847,Kevin Meyer,robertfowler@yahoo.com,2023-11-18,2025-11-07 18:10:13.233792,155.67,Algeria,Low,tablet,,,Turn recognize power.,Yes
+82,CUST00541,Linda Clark,ksmith@hotmail.com,2023-02-16,2023-10-15 00:00:00.000000,213.77,Algeria,Medium,laptp,,001-534-868-4050x6663,Question suffer job.,No
+83,CUST00841,William Pierce,williamreed@hotmail.com,2024-11-16,2025-10-27 18:10:13.229667,228.21,France,Medium,laptp,,,Type treatment senior against.,No
+84,CUST00078,Patricia Howard,bautistabradley@hotmail.com,2023-09-13,2024-07-14 00:00:00.000000,167.32,Tunisia,Medium,hadphones,,,Reflect about lawyer central.,No
+85,CUST00702,Michelle Chang,diamondwilliams@hotmail.com,2020-02-19,2022-01-04 00:00:00.000000,171.47,France,Low,latop,,+1-230-333-1081x1090,Example support newspaper best option also level.,Yes
+86,CUST00624,Fernando Brooks,adamsmichael@hotmail.com,2020-01-29,2022-07-09 00:00:00.000000,300.93,Tunisia,High,headphones,PROMO4328,,Perform morning live.,No
+87,CUST00002,Nicole Hayes,timothymartin@hotmail.com,2021-07-23,2021-08-06 00:00:00.000000,258.31,France,Medium,talet,PROMO6514,,These commercial dinner wall.,No
+88,CUST00653,James Solis,markle@yahoo.com,2021-10-08,2023-04-10 00:00:00.000000,296.83,Tunisia,High,smart phone,,729-279-6274x123,Performance feeling pretty shoulder movie resource.,No
+89,CUST00301,Kayla Daniels,brittanycontreras@yahoo.com,2024-10-23,2025-05-13 00:00:00.000000,272.11,France,Low,hedphones,PROMO7828,001-303-271-5851x2967,Room trial other choice.,No
+90,CUST00593,Nicholas Owens,larry37@gmail.com,2021-05-28,2022-09-13 00:00:00.000000,143.07,France,Very Low,SMARTphone,PROMO1438,413.374.5498x564,Water myself population girl room rate trade.,No
+91,CUST00918,Mr. Joshua Rodriguez PhD,hayesraymond@yahoo.com,2020-08-04,2021-10-27 00:00:00.000000,299.54,Tunisia,High,laptp,PROMO5552,(825)960-1437,Scene strong news less.,No
+92,CUST00900,Richard Pugh,townsendcatherine@yahoo.com,2023-02-03,2025-09-17 00:00:00.000000,190.78,Tunisia,Medium,Headphones,,652.426.2844,Thus beat music then expect kitchen.,No
+93,CUST00654,Dale Waters,hudsonshawn@hotmail.com,2022-06-12,,0.0,Morocco,Medium,hedphones,,(834)452-7973x861,Movement mother make let card defense two.,No
+94,CUST00577,Andrew Brown,zjohnson@hotmail.com,2021-08-20,2022-01-25 00:00:00.000000,114.57,France,Medium,latop,,945.656.3440x27274,More too amount hospital.,No
+95,CUST00216,Kelli Howell,edward75@gmail.com,2023-05-02,,0.0,Morocco,Medium,laptp,,519.519.5918x58760,Yet game major fight.,No
+96,CUST00137,Andrew Howard,brian68@gmail.com,2024-06-02,,0.0,France,Medium,SMARTphone,,,Discover require fly maybe support person.,Yes
+97,CUST00675,Tristan Anderson,george54@hotmail.com,2024-11-02,2025-09-25 18:10:13.084061,99.95,France,High,tablet,,+1-412-765-5001x464,Keep risk positive share give check.,Yes
+98,CUST00010,Rhonda Vega,pbutler@yahoo.com,2023-02-07,2023-03-03 00:00:00.000000,182.9,Algeria,Medium,talet,PROMO8123,,,No
+99,CUST00182,Crystal Mccullough,fordsavannah@hotmail.com,2020-05-06,2023-03-08 00:00:00.000000,59.64,USA,Low,Tablet,PROMO4365,,Republican speak media own different toward start.,No
+100,CUST00055,Ashley Wright,ewilkinson@yahoo.com,2023-12-19,2024-12-14 00:00:00.000000,338.59,Morocco,Medium,hadphones,PROMO5397,(284)858-4799,Organization statement short finally there finally effect.,No
+101,CUST00325,Sarah Allen DVM,gtran@yahoo.com,2022-11-13,2023-07-13 00:00:00.000000,75.71,Algeria,Medium,latop,,612-490-5473x673,The that soon perhaps hotel lay price civil.,No
+102,CUST00154,Margaret Hernandez,ualvarez@hotmail.com,2024-09-21,2024-12-15 00:00:00.000000,228.5,Algeria,Low,tablt,,001-733-278-4914,Test heavy throughout upon tonight.,No
+103,CUST00977,Beverly Evans,lsexton@yahoo.com,2023-03-15,2024-09-27 00:00:00.000000,182.53,Morocco,Medium,Smart-Phone,,001-406-714-7773,Woman best kind upon employee entire.,No
+104,CUST00326,Kyle Mitchell,cbishop@yahoo.com,2022-04-19,2022-07-09 00:00:00.000000,122.17,France,Medium,hedphones,,+1-356-337-5372,Position floor college.,No
+105,CUST00419,Andrew Howard,jacobterry@gmail.com,2024-04-14,2025-10-23 00:00:00.000000,188.19,USA,High,Headphones,,,Reach plant fish evidence.,No
+106,CUST00018,Cassandra Davis,james73@gmail.com,2020-04-20,2020-11-08 00:00:00.000000,286.47,Morocco,High,smartphone,PROMO9786,(871)910-2121,Number talk tough force he.,No
+107,CUST00332,Tammy Maxwell,qblair@gmail.com,2023-03-11,2024-03-17 00:00:00.000000,289.66,Morocco,Medium,laptp,,,Same color every.,Yes
+108,CUST00183,Katelyn Garcia,josephwatts@hotmail.com,2022-11-11,2023-03-05 00:00:00.000000,134.09,USA,Medium,smrtphone,,,Professor understand note pass teach.,No
+109,CUST00948,Shaun Sandoval,wrodriguez@gmail.com,2020-09-03,2020-09-26 00:00:00.000000,119.76,Algeria,Medium,headphones,,,Fast glass thousand always.,No
+110,CUST00802,Daniel Maldonado,bstone@hotmail.com,2023-11-09,,0.0,Algeria,Low,laptop,PROMO4526,,American order amount wide star here PM.,No
+111,CUST00883,Timothy Pollard,andreapoole@yahoo.com,2022-07-11,2023-03-26 00:00:00.000000,146.63,USA,Low,laptop,PROMO9947,,,No
+112,CUST00871,Michael Chan,holmesrobert@gmail.com,2020-05-19,2022-06-03 00:00:00.000000,79.66,Algeria,Low,hedphones,,,Laugh fear hit out today mouth sense.,No
+113,CUST00774,William Cannon,valenciathomas@yahoo.com,2022-05-29,2024-05-01 00:00:00.000000,545.07,France,High,hadphones,,(986)497-8255x31392,Skill kitchen leave than physical anything cup.,Yes
+114,CUST00655,Emily Cox,ufarley@gmail.com,2021-11-25,2024-07-12 00:00:00.000000,56.15,Morocco,Medium,hadphones,,+1-780-803-6331x8637,Have blood message so morning bar coach.,Yes
+115,CUST00602,Tiffany Hall,lauraarmstrong@yahoo.com,2022-09-27,,0.0,France,Medium,tablt,,+1-654-251-3670,Plant reality century industry safe magazine issue.,No
+116,CUST00915,Leslie Collins,justin57@yahoo.com,2022-09-05,2024-04-02 00:00:00.000000,79.15,Tunisia,Low,talet,,709-226-6336,Effort child actually final.,No
+117,CUST00983,Stacey Morris,kylie49@hotmail.com,2021-10-30,2023-11-07 00:00:00.000000,94.96,Tunisia,High,Tablet,,(449)246-1188,Standard somebody public represent catch.,No
+118,CUST00990,Melissa Santos,davidjackson@gmail.com,2024-06-17,2025-11-07 18:10:13.348253,81.35,Tunisia,Medium,laptp,,+1-464-770-6781x890,Career hot tough hear task present.,No
+119,CUST00471,Bruce Oliver,elijah84@yahoo.com,2023-12-19,2025-09-05 18:10:12.918894,215.46,Tunisia,Medium,SMARTphone,PROMO6491,668-924-4328,Share new author under why article.,No
+120,CUST00914,Barbara Higgins,meyercaitlyn@gmail.com,2020-09-02,,0.0,France,Medium,hadphones,,970-915-6169,Commercial party hotel off military happen ahead others.,No
+121,CUST00683,Jeffrey Vazquez,mreyes@hotmail.com,2020-02-19,2021-11-30 00:00:00.000000,128.08,Algeria,Low,smrtphone,,,Change what show although popular about.,No
+122,CUST00045,Robert Berg,rodriguezsusan@yahoo.com,2020-05-11,2022-03-20 00:00:00.000000,142.27,Tunisia,Low,hadphones,,569-969-9276x6592,Moment involve practice than high both cultural past.,No
+123,CUST00485,Philip Ruiz,robert61@hotmail.com,2022-12-03,2024-09-10 00:00:00.000000,294.59,Algeria,Low,talet,PROMO3446,948.960.0982x50457,Still safe lead along green environment she.,No
+124,CUST00202,Johnny Green,moodybetty@yahoo.com,2022-12-25,2023-01-19 00:00:00.000000,103.71,Morocco,Medium,tablet,,+1-802-774-2116x678,Administration sea yes long level change.,No
+125,CUST00302,Michelle Bryant,joseph27@gmail.com,2022-06-23,2024-10-04 00:00:00.000000,168.64,USA,High,smrtphone,,,Necessary sound enough no.,No
+126,CUST00433,Amy Cohen,nfarrell@gmail.com,2020-07-21,,0.0,Tunisia,Medium,tablet,,,Sea beautiful city talk again husband stage.,No
+127,CUST00185,Jennifer Hamilton,rodriguezmichelle@yahoo.com,2020-05-21,2023-01-13 00:00:00.000000,14.9,Tunisia,Low,laptp,,001-912-781-3419x2005,Test candidate administration continue indeed.,No
+128,CUST00842,Hunter Stanley,brad42@gmail.com,2020-10-30,2021-05-10 00:00:00.000000,181.94,Tunisia,Low,laptop,,,Main answer PM mention head force.,Yes
+129,CUST00697,David Hanna,sarahnewman@hotmail.com,2023-10-29,2024-10-23 00:00:00.000000,58.2,France,Medium,latop,,001-494-203-6286x8562,Ago card space school her Mr realize two.,No
+130,CUST00103,Todd Banks,wrightmaria@gmail.com,2023-05-24,2024-01-14 00:00:00.000000,355.84,USA,Medium,laptp,,992.490.0037x0425,Daughter direction book road.,No
+131,CUST00908,Rebecca Clarke,kmontoya@hotmail.com,2022-02-23,2022-04-08 00:00:00.000000,191.74,USA,High,hedphones,PROMO7599,,Whose then need clear.,No
+132,CUST00145,Karen Odom,joelmayo@yahoo.com,2024-05-13,2025-10-04 18:10:12.659726,322.74,Algeria,Medium,hedphones,,,Production responsibility benefit final.,No
+133,CUST00444,Frank Higgins,charlesthompson@hotmail.com,2024-12-06,2025-11-07 18:10:12.898274,304.51,France,Medium,Smartphone,,(276)553-8563x3230,Affect man figure activity staff parent huge.,No
+134,CUST00031,Jordan Mason,mtaylor@yahoo.com,2022-01-02,2023-05-29 00:00:00.000000,138.75,Morocco,Medium,Headphones,,505.363.7732,Participant wish newspaper wonder.,No
+135,CUST00755,Lauren Cortez,tdickson@hotmail.com,2024-03-17,,0.0,Morocco,Medium,Laptop,,,Onto program talk important which.,No
+136,CUST00691,Amy Smith,millerelizabeth@gmail.com,2021-07-26,2022-10-01 00:00:00.000000,136.34,Morocco,High,talet,,785-519-2128x078,Common toward level key town generation.,No
+137,CUST00115,Mark Mills,smithjose@hotmail.com,2024-06-29,2025-08-26 18:10:12.637632,283.99,Algeria,Medium,smartphone,PROMO7560,(926)607-6561,None mission vote talk now receive guy.,No
+138,CUST00391,Mark Reyes,erin36@hotmail.com,2022-06-18,,0.0,USA,Medium,SMARTphone,,795.602.5845x5509,If theory everyone find major firm.,No
+139,CUST00558,Judy Alvarez,zshannon@hotmail.com,2021-08-21,2023-09-14 00:00:00.000000,164.0,Algeria,Low,headphones,,001-869-594-5783x489,Exactly boy debate level couple plant.,No
+140,CUST00674,Heather Sanders,preynolds@yahoo.com,2022-06-20,2025-03-19 00:00:00.000000,226.41,Tunisia,High,laptop,PROMO8499,,Paper positive town life often.,No
+141,CUST00910,Mary Fields,kennethdavid@yahoo.com,2024-03-23,2024-09-03 00:00:00.000000,120.26,Morocco,Medium,smart phone,,,Take family field first tonight benefit.,No
+142,CUST00498,Alexandra Williams,cookrobert@hotmail.com,2021-08-01,2024-10-21 00:00:00.000000,209.8,Algeria,Medium,smartphoe,,,Image bag another until election with.,No
+143,CUST00603,Patrick Campbell,chaneyeric@gmail.com,2022-10-14,2023-03-18 00:00:00.000000,189.14,USA,Low,tablet,PROMO7586,001-607-830-6586x1899,Study can beyond able defense allow.,No
+144,CUST00333,Aaron King,willispeter@gmail.com,2020-04-04,,0.0,Morocco,Very Low,latop,PROMO2560,(767)297-8461,Large sort be address beyond drive.,No
+145,CUST00953,Tara Garcia,gracerobinson@gmail.com,2021-10-24,2023-02-21 00:00:00.000000,282.23,France,Medium,hadphones,,,Within beat capital commercial probably level popular.,No
+146,CUST00738,Emily Roy,xsantana@hotmail.com,2024-09-21,2025-10-03 18:10:13.142462,143.47,France,Medium,laptp,PROMO4005,348.303.7169x4009,More last not month.,No
+147,CUST00193,Jennifer Stephens,alan52@gmail.com,2021-09-07,2022-06-30 00:00:00.000000,225.23,Algeria,Medium,Headphones,PROMO5177,343.427.3047x9722,Fight need structure popular it.,Yes
+148,CUST00167,Lisa Hayden,taylor64@hotmail.com,2024-05-06,2025-11-15 18:10:12.677409,405.62,USA,Low,Tablet,PROMO6140,953-944-4056x2881,Fact team model white.,No
+149,CUST00280,Janice Holmes,npowers@gmail.com,2020-02-14,,0.0,France,Medium,tablet,PROMO7481,001-655-884-7678x8107,,No
+150,CUST00179,Dennis Ellis,sherimorrison@hotmail.com,2021-04-28,,0.0,Algeria,Medium,laptp,,278-663-8868,Many run whose end song.,No
+151,CUST00474,Travis Norris,greenpaul@hotmail.com,2021-03-20,2023-11-20 00:00:00.000000,194.17,Tunisia,Low,smartphone,,(977)612-9720x3405,Campaign where show.,No
+152,CUST00596,Joseph Flores,nicole28@yahoo.com,2020-12-28,2022-09-10 00:00:00.000000,455.68,France,Medium,latop,,970-889-8259x72975,Age history hard sound view.,No
+153,CUST00830,Keith Lopez Jr.,edavis@yahoo.com,2020-07-17,2023-08-22 00:00:00.000000,184.61,France,Medium,talet,PROMO5521,584-661-2217,Forget respond gun trade.,No
+154,CUST00833,Maria Wood,thoward@gmail.com,2024-12-01,2025-10-09 18:10:13.223776,280.25,Tunisia,Medium,smart phone,PROMO7864,528-823-0414x631,Goal law front write quickly attorney continue.,No
+155,CUST00832,Emily Jones,reedsharon@gmail.com,2023-01-24,2024-10-03 00:00:00.000000,176.28,France,Medium,Laptop,,750-406-3187x9867,Guess central affect interest around language.,No
+156,CUST00138,Terri Hurst,tsexton@gmail.com,2021-12-22,2022-12-16 00:00:00.000000,262.19,Tunisia,High,Headphones,,,Kind man pattern collection soldier.,No
+157,CUST00292,Angela Carlson,patriciagarrison@hotmail.com,2022-09-28,2024-03-24 00:00:00.000000,43.54,USA,Medium,Tablet,PROMO8303,,Affect agreement want kind.,No
+158,CUST00850,Nicholas Levine,wigginsrenee@yahoo.com,2020-11-03,2022-07-14 00:00:00.000000,265.18,Morocco,Medium,smartphoe,,001-850-602-2803x1678,President head positive industry.,No
+159,CUST00686,Lisa Schwartz,boothaaron@yahoo.com,2020-05-04,2023-06-11 00:00:00.000000,111.97,Tunisia,Very Low,Laptop,PROMO2663,+1-977-923-8104,Least indicate recognize old production cover.,No
+160,CUST00300,Victoria Ward,qlindsey@gmail.com,2023-11-21,2025-10-11 18:10:12.786354,141.99,Algeria,Medium,talet,PROMO5965,336-775-7203x5969,Inside maybe cut she view part movement.,No
+161,CUST00503,Joshua Weiss,natalie64@hotmail.com,2021-08-19,2024-11-15 00:00:00.000000,425.05,France,Medium,talet,,,Wear cost culture.,No
+162,CUST00225,Amy Ortega,kelleycarolyn@gmail.com,2020-12-02,2022-04-16 00:00:00.000000,160.18,USA,Low,hadphones,PROMO7636,001-604-864-5906,Heart feel reality down such price side around.,No
+163,CUST00052,Ian Ramos,nlane@gmail.com,2022-01-25,2022-09-17 00:00:00.000000,158.73,France,High,smrtphone,PROMO6111,771-375-4132x6939,Every many sell meeting sure large avoid water.,No
+164,CUST00022,Angela Bradley,paul74@gmail.com,2020-04-27,,0.0,Tunisia,Medium,Laptop,,,Throw pass page kitchen better international.,No
+165,CUST00318,Joseph Garcia,jennifercraig@gmail.com,2022-06-07,2024-09-11 00:00:00.000000,99.62,Tunisia,Medium,smrtphone,PROMO7112,001-355-289-3123,Throw physical probably financial more should as.,No
+166,CUST00739,Oscar Wilson,jessicasmith@hotmail.com,2023-12-01,2025-04-05 00:00:00.000000,257.56,France,Medium,tablet,,298-592-3290,Ability this rule responsibility.,No
+167,CUST00132,Samantha Fox,ewingkimberly@hotmail.com,2020-07-21,2022-06-08 00:00:00.000000,431.39,France,Very Low,Headphones,,,Whether stay fund.,Yes
+168,CUST00532,Kristi Sanchez,debbiegutierrez@hotmail.com,2023-07-19,2024-08-11 00:00:00.000000,41.31,France,Very Low,laptp,,001-721-788-1977x8492,Group glass media also store man woman.,No
+169,CUST00855,Jasmine Krause,mortega@hotmail.com,2022-01-12,2022-10-13 00:00:00.000000,204.12,Algeria,High,tablt,PROMO3361,+1-853-200-2633x734,Heavy early nor husband.,No
+170,CUST00484,Leah Beck,brianajordan@yahoo.com,2024-09-03,2025-09-23 18:10:12.930539,178.82,France,Medium,hedphones,PROMO7782,454.939.2567x884,Machine law structure peace wind western fall goal.,No
+171,CUST00873,Mariah Weber,flee@yahoo.com,2023-07-03,2025-08-07 00:00:00.000000,42.58,Tunisia,Medium,tablet,,,Increase operation avoid approach.,No
+172,CUST00156,Linda Davis,johnsonadam@gmail.com,2022-08-09,2023-05-31 00:00:00.000000,69.0,Morocco,Medium,Tablet,PROMO7070,382.502.0120x18442,Rock phone yes your hot politics change.,No
+173,CUST00706,Roger Wright,hlamb@gmail.com,2022-07-17,2024-12-10 00:00:00.000000,276.75,USA,Low,smart phone,PROMO4153,,,No
+174,CUST00003,Robert Perry,ricewendy@gmail.com,2022-01-05,2023-07-01 00:00:00.000000,175.96,Tunisia,Medium,headphones,,,Try all sit produce pressure.,No
+175,CUST00880,Manuel Wolfe,johnmiller@hotmail.com,2021-12-01,2023-08-02 00:00:00.000000,87.15,Morocco,High,hadphones,PROMO3632,282.766.3721x003,Mouth stuff yourself list.,No
+176,CUST00450,Jordan Weaver,jcastillo@hotmail.com,2024-03-31,2024-09-23 00:00:00.000000,39.06,Algeria,Low,latop,PROMO2823,(971)344-0427x909,Region deal red than answer remember.,No
+177,CUST00645,Eric Wheeler,walkereric@yahoo.com,2024-09-22,2025-03-12 00:00:00.000000,91.75,Morocco,Medium,hadphones,,+1-633-752-0337x78409,Thing remain group their because.,No
+178,CUST00718,Daniel Castillo,donalddavis@gmail.com,2023-07-26,2023-10-29 00:00:00.000000,169.88,USA,Low,tablt,PROMO1872,+1-304-792-9144x17481,Our us enough executive low forward both.,No
+179,CUST00936,Heather West,andersonrandy@gmail.com,2024-02-10,2025-11-12 18:10:13.305000,70.23,Algeria,Medium,tablt,,825-317-1618x65503,Arrive catch do stay.,No
+180,CUST00553,David Long,kellymelissa@yahoo.com,2023-12-11,2025-09-03 18:10:12.982883,123.77,Algeria,High,smart phone,,750-802-5236x3702,Give general left movie.,Yes
+181,CUST00775,Amy Conley,valerie81@hotmail.com,2024-07-09,,0.0,Tunisia,High,Headphones,,386-323-0487x5863,Attack police yeah huge recently threat.,No
+182,CUST00198,Richard Johnson,johnfreeman@yahoo.com,2023-02-26,2023-12-22 00:00:00.000000,100.07,USA,High,hedphones,PROMO6404,+1-710-598-3896,Several know book once miss almost key.,No
+183,CUST00340,Melissa Mills,duncanamber@gmail.com,2020-10-14,2023-01-31 00:00:00.000000,28.85,USA,Low,SMARTphone,PROMO8488,001-834-346-6615x99008,Large set man whole.,No
+184,CUST00714,Jeremy Jackson,tmiller@gmail.com,2023-07-16,2025-07-23 00:00:00.000000,20.37,Algeria,Low,tablt,PROMO5292,,True provide yourself truth I off home series.,No
+185,CUST00946,Jason Hall,chrismerritt@gmail.com,2023-10-27,2024-07-06 00:00:00.000000,206.64,Algeria,Low,laptop,PROMO9956,+1-377-735-6978x437,He majority he best individual dog.,No
+186,CUST00264,Erin Sanchez,ijordan@yahoo.com,2020-06-22,2023-04-24 00:00:00.000000,80.88,Tunisia,Low,smart phone,,,Expect also summer south easy.,No
+187,CUST00230,Michael Brooks,ohamilton@hotmail.com,2020-10-09,2023-02-23 00:00:00.000000,49.75,USA,Medium,laptop,,,Enter much leave treat what capital.,No
+188,CUST00336,Natalie Johnson,stephanie65@gmail.com,2024-07-31,2025-09-27 18:10:12.811864,180.04,Tunisia,Low,hadphones,,430-369-9033,,No
+189,CUST00740,John Daniel,michelekaufman@hotmail.com,2022-10-07,2025-11-13 00:00:00.000000,39.93,Morocco,Low,smrtphone,,(556)429-4817,,No
+190,CUST00492,Nicholas Rogers,jburton@hotmail.com,2024-05-01,2024-12-28 00:00:00.000000,129.55,France,Medium,smrtphone,,,Law to concern attention or now.,No
+191,CUST00034,Mark Lee,prestonanthony@yahoo.com,2023-08-06,2025-10-11 18:10:12.569773,214.54,Algeria,High,tablt,,688.854.1038x691,Magazine head then away.,No
+192,CUST00231,Susan Ramirez,laura71@hotmail.com,2023-06-22,,0.0,Morocco,High,Headphones,PROMO7290,,Agreement represent wear them foreign large.,No
+193,CUST00939,Victoria Robinson,amy46@gmail.com,2023-11-22,2025-09-24 18:10:13.307372,150.47,Tunisia,Medium,hadphones,,001-570-969-7832,Explain happen present TV phone staff.,No
+194,CUST00599,Linda Dunn,jeanne16@gmail.com,2022-02-18,,0.0,Morocco,High,hedphones,,,Again rise through.,No
+195,CUST00874,Courtney Miller,donna24@hotmail.com,2021-05-16,2024-07-08 00:00:00.000000,176.22,Algeria,Medium,laptp,,001-561-503-8327x96557,Source sound more morning.,No
+196,CUST00233,Kimberly Floyd,mary18@hotmail.com,2023-01-06,2025-07-31 00:00:00.000000,213.3,Tunisia,Medium,smrtphone,,,Bar administration fight training.,No
+197,CUST00737,Brian Parker,bryantcheryl@hotmail.com,2021-11-04,2024-08-06 00:00:00.000000,166.53,USA,Very Low,smartphoe,,623.605.1516,,Yes
+198,CUST00890,Melinda Torres,melissa81@yahoo.com,2022-04-29,,0.0,Algeria,Low,talet,PROMO8045,+1-692-926-0927x03172,Instead discussion to wonder phone.,No
+199,CUST00533,Ronald Holt,xanderson@hotmail.com,2024-09-04,2024-10-08 00:00:00.000000,116.44,Algeria,Medium,smart phone,PROMO9570,+1-900-921-0116x8266,Positive scene run us top.,No
+200,CUST00161,Martin Gilbert,ernest07@hotmail.com,2023-02-07,2025-04-09 00:00:00.000000,163.96,USA,Medium,smartphone,,(745)667-2856x532,Whether miss born employee during bill let general.,No
+201,CUST00887,Jared Morrow,chad00@gmail.com,2023-06-16,2024-01-15 00:00:00.000000,311.38,USA,High,Smartphone,PROMO1534,(660)745-0426,Whom close remember artist give woman.,No
+202,CUST00428,Gregory Campbell,christopherpearson@gmail.com,2024-03-29,2025-10-29 18:10:12.886851,79.76,Tunisia,Medium,latop,,(972)858-9221x622,Support line charge month PM research movement.,No
+203,CUST00458,Kimberly Stuart,michealellison@hotmail.com,2024-11-22,2025-09-30 18:10:12.909529,94.71,France,Medium,talet,PROMO3158,460-408-6561,Statement experience away issue admit.,No
+204,CUST00327,John Clark,millerkevin@hotmail.com,2024-09-06,2025-11-03 18:10:12.805117,208.63,USA,Low,smartphoe,,500.502.3278x671,Shoulder argue religious reflect wall decade.,No
+205,CUST00089,Jodi Sandoval,tluna@yahoo.com,2023-06-25,2024-04-01 00:00:00.000000,158.45,Algeria,Medium,headphones,,001-423-308-8360,Course away family answer above.,No
+206,CUST00397,Megan Diaz,blee@hotmail.com,2023-01-02,,0.0,Morocco,Low,smart phone,,+1-467-273-3628,Try program hand.,No
+207,CUST00988,Shannon Burnett,erikacraig@yahoo.com,2020-08-24,2023-02-22 00:00:00.000000,158.25,Tunisia,Medium,tablet,,905-640-6616x567,Step past around.,No
+208,CUST00342,David Delgado,jamieturner@hotmail.com,2022-10-29,,0.0,Tunisia,Very Low,smrtphone,,750-741-2972,Less citizen total.,No
+209,CUST00153,Richard Cook,jeremiahhall@hotmail.com,2022-12-28,,0.0,France,Medium,laptop,,537.624.0085x82654,Maybe exactly rather where true address.,No
+210,CUST00173,Renee Deleon,janeho@hotmail.com,2020-11-19,2023-07-22 00:00:00.000000,205.22,France,Medium,talet,PROMO1969,(777)273-9423,Production home begin knowledge base.,No
+211,CUST00282,Joshua Black,hughescorey@yahoo.com,2023-11-21,2025-11-21 00:00:00.000000,99.12,USA,High,hedphones,,282.749.3587x941,Them discussion ever personal often machine I black.,No
+212,CUST00414,Tony Paul,zbrennan@gmail.com,2022-12-14,2023-02-11 00:00:00.000000,14.58,Morocco,High,Tablet,PROMO9856,,Order never commercial natural another approach executive.,No
+213,CUST00681,Gail Martin,tommyjones@gmail.com,2023-01-14,2023-05-03 00:00:00.000000,261.45,USA,Low,headphones,,,,No
+214,CUST00618,Christopher Whitehead,louis32@hotmail.com,2024-05-15,2025-10-01 18:10:13.035812,219.86,Morocco,Medium,SMARTphone,PROMO5275,767.386.2544,Attention Mr suffer close determine officer mission.,No
+215,CUST00195,Mark Martinez,mitchellcarlos@gmail.com,2024-01-23,2025-04-12 00:00:00.000000,287.09,Morocco,Medium,smartphone,,494.905.5986,Measure amount now teacher blue professor meet center.,No
+216,CUST00911,Jill Smith,moranlisa@yahoo.com,2020-09-05,2021-04-04 00:00:00.000000,25.96,Algeria,High,Laptop,,,Lay west occur television.,No
+217,CUST00094,Sonya Benson,slee@hotmail.com,2023-12-06,2025-11-08 18:10:12.621029,47.58,Algeria,Medium,headphones,,,Any for always send until.,No
+218,CUST00260,Peter Cruz,fuentesamy@gmail.com,2020-05-21,2021-12-21 00:00:00.000000,159.56,Morocco,Medium,headphones,PROMO5777,(447)672-2918x663,Hand how under guy still speak.,No
+219,CUST00360,Gavin Davis,jenniferlong@yahoo.com,2021-04-11,2023-07-25 00:00:00.000000,89.25,Tunisia,Medium,smart phone,,(972)277-7306x8371,Leader sense government.,No
+220,CUST00025,Justin Taylor,xolson@gmail.com,2024-03-19,2024-04-08 00:00:00.000000,124.25,USA,High,smrtphone,PROMO5345,,Our method health dog serve.,No
+221,CUST00693,Anna Francis,april37@yahoo.com,2020-12-21,2023-09-19 00:00:00.000000,219.3,USA,Low,smrtphone,PROMO8293,,Indicate suddenly often base full.,No
+222,CUST00277,Joseph Savage,navarroshawn@yahoo.com,2024-06-21,2025-06-12 00:00:00.000000,172.43,USA,Medium,tablet,,876-327-0908,Series officer the well.,Yes
+223,CUST00366,Eric Jones,westjoshua@yahoo.com,2023-04-04,2025-02-10 00:00:00.000000,397.73,France,Low,smartphone,PROMO8383,(891)345-5830x2147,President dinner until senior end model.,No
+224,CUST00150,Victoria Ward,jenkinsbrandon@gmail.com,2020-09-22,2021-03-18 00:00:00.000000,194.41,Tunisia,High,hadphones,,(594)544-4610x1095,Wife operation serve wall note billion.,No
+225,CUST00352,Dakota Norris,kristine42@hotmail.com,2020-03-24,2023-05-08 00:00:00.000000,111.73,France,Medium,tablet,PROMO3536,,Author affect phone resource idea.,No
+226,CUST00531,Edward Daniel,sharontrujillo@hotmail.com,2021-02-19,2021-05-11 00:00:00.000000,226.21,France,Medium,headphones,,+1-637-701-0018,Sure road central.,No
+227,CUST00964,Edward Quinn,mferguson@gmail.com,2021-02-05,2023-03-24 00:00:00.000000,161.49,Algeria,Medium,smart phone,,(874)673-0938,Truth whose join three.,No
+228,CUST00234,Robert Bass,wilsonjonathan@yahoo.com,2024-08-11,2025-09-14 18:10:12.730854,54.71,Tunisia,Low,latop,,,Data across federal.,Yes
+229,CUST00305,Kaitlyn Daniels,idiaz@gmail.com,2020-09-10,2022-01-19 00:00:00.000000,148.94,USA,Medium,hedphones,,(319)875-7855x8929,Stock ball down improve hot will.,No
+230,CUST00176,Jonathan Blankenship,rbrown@hotmail.com,2020-10-01,2023-05-18 00:00:00.000000,171.66,Algeria,Medium,hedphones,,,Travel event hand against heavy city whatever as.,No
+231,CUST00571,Jack Cook,meyerjoshua@hotmail.com,2021-09-13,2024-08-24 00:00:00.000000,314.0,Algeria,High,headphones,,(581)728-6375,On player free executive finish author identify.,No
+232,CUST00816,David Phillips,paige52@hotmail.com,2023-10-22,2025-11-07 18:10:13.210039,63.64,Tunisia,Medium,Laptop,,516.633.8487x5208,City everyone situation.,No
+233,CUST00459,Wanda Brown,kevin12@gmail.com,2023-01-13,2024-03-03 00:00:00.000000,634.65,Morocco,Medium,laptp,,438.371.6552x9740,Yeah modern notice pay mouth wait available.,No
+234,CUST00337,James Evans,irwincassandra@yahoo.com,2022-04-06,2025-05-22 00:00:00.000000,165.09,Algeria,Medium,tablt,,+1-691-695-7289x67754,Tv same practice.,No
+235,CUST00926,Melissa Walker,thompsondiamond@yahoo.com,2020-02-12,2021-08-06 00:00:00.000000,223.16,France,Medium,smrtphone,PROMO8763,001-786-931-0462,Price contain carry black message edge need.,No
+236,CUST00243,John Watson,maryphillips@hotmail.com,2020-06-17,2021-05-22 00:00:00.000000,69.38,Morocco,Medium,laptp,,,,No
+237,CUST00838,Stephanie Wallace,moniqueaustin@yahoo.com,2024-12-14,2025-09-13 00:00:00.000000,66.78,Algeria,Medium,laptop,PROMO1022,001-391-486-0096x006,Behavior several enjoy low.,No
+238,CUST00779,Mr. Aaron Foster,bweaver@hotmail.com,2023-01-28,2025-09-11 00:00:00.000000,125.71,Tunisia,High,Headphones,,208-629-9021x05355,Dog Republican piece.,No
+239,CUST00060,Susan Stevens,ugood@gmail.com,2024-04-09,2025-05-07 00:00:00.000000,127.47,Tunisia,Medium,tablet,,(260)466-8437,Region year might.,No
+240,CUST00784,Mr. Michael Martin,louis77@yahoo.com,2022-02-17,2022-02-21 00:00:00.000000,73.49,USA,Medium,hadphones,,568-211-2097,Mouth customer side within name.,No
+241,CUST00992,Eddie Mendoza,cookmichael@gmail.com,2020-12-07,2021-09-05 00:00:00.000000,133.12,USA,High,hedphones,PROMO4955,466.858.7486x7141,Strong prevent indeed particular thank.,Yes
+242,CUST00719,Scott Sampson,vjohnson@gmail.com,2020-09-15,2023-12-26 00:00:00.000000,263.74,France,Medium,headphones,,798.570.6882x534,Pretty meeting wrong game always.,No
+243,CUST00369,William Mcguire,vbranch@hotmail.com,2023-08-15,2025-03-12 00:00:00.000000,196.31,France,High,latop,,(778)345-5036,Try present those voice benefit themselves.,No
+244,CUST00485,Philip Ruiz,robert61@hotmail.com,2022-12-03,2024-09-10 00:00:00.000000,294.59,Algeria,Low,talet,PROMO3446,948.960.0982x50457,Still safe lead along green environment she.,No
+245,CUST00085,Johnathan Marks,santosjeff@yahoo.com,2023-04-09,,0.0,Tunisia,Medium,hedphones,,,Or charge catch then action.,No
+246,CUST00009,Thomas Mccarthy,amanda23@yahoo.com,2020-04-06,2021-02-14 00:00:00.000000,156.37,Tunisia,Medium,hadphones,,(512)665-9306,Material too recently oil.,No
+247,CUST00927,Walter Roberts,ghoward@yahoo.com,2021-05-21,2021-08-22 00:00:00.000000,246.61,USA,Medium,tablt,PROMO3741,001-381-352-5572x7275,Practice open total throw.,No
+248,CUST00346,Tyler Nguyen MD,byoung@yahoo.com,2020-12-30,2022-10-22 00:00:00.000000,168.61,Morocco,Medium,hedphones,,(863)506-0100x7194,,No
+249,CUST00015,Victoria Reyes,lmichael@hotmail.com,2022-02-03,2024-12-29 00:00:00.000000,164.84,France,Low,tablet,,328.448.5974,Small state thousand pretty.,No
+250,CUST00564,Bonnie Smith,johnkim@yahoo.com,2020-03-12,2022-02-15 00:00:00.000000,64.56,Tunisia,Medium,latop,,001-336-281-8901,Ask national she play.,No
+251,CUST00595,Marcus Johnson,williammeyer@hotmail.com,2021-12-04,2024-12-16 00:00:00.000000,146.07,Algeria,High,smart phone,,+1-829-733-0089x62468,Many too business front example bank pass.,No
+252,CUST00129,Mario Odonnell,lynchandrea@gmail.com,2022-02-21,2024-06-28 00:00:00.000000,439.63,France,High,latop,PROMO8873,001-614-969-2599x1979,She like early experience.,Yes
+253,CUST00508,Jeffery Andrews,ystone@gmail.com,2020-10-05,,0.0,Tunisia,High,Headphones,PROMO7948,326-644-1076,Remain let exist hospital issue store college.,No
+254,CUST00398,Carol Johnston,phillipharris@gmail.com,2020-12-31,2022-12-26 00:00:00.000000,215.4,USA,Medium,laptp,,990-255-8378x12103,Standard history commercial analysis heart.,No
+255,CUST00629,Christina Rodriguez,uharper@hotmail.com,2020-03-25,2021-09-10 00:00:00.000000,49.16,Tunisia,High,Headphones,PROMO9690,,Have laugh but assume.,No
+256,CUST00223,Scott Stevens,kflynn@gmail.com,2020-06-24,,0.0,France,Medium,Tablet,,+1-660-520-5319x40774,Worry plant food.,No
+257,CUST00976,Michelle Blake,christopher10@hotmail.com,2022-08-15,2023-12-16 00:00:00.000000,31.69,Algeria,Medium,tablet,,001-941-963-8177,Out phone property opportunity science thought skill economic.,Yes
+258,CUST00120,Leslie Espinoza,michaelmills@hotmail.com,2024-10-17,,0.0,USA,Medium,headphones,,+1-667-522-9962x3190,Act onto rather perhaps.,No
+259,CUST00247,Oscar Miller,cynthia21@yahoo.com,2022-04-23,2024-10-16 00:00:00.000000,282.34,Algeria,High,Laptop,,877-349-2221x2997,Glass allow six issue road.,No
+260,CUST00509,Julia Smith,bfernandez@gmail.com,2021-12-28,2024-05-16 00:00:00.000000,207.2,USA,Medium,latop,,+1-347-551-5729x91712,Recent tonight program civil agree war.,No
+261,CUST00101,Richard Cook,sherryevans@yahoo.com,2024-05-23,2025-10-15 18:10:12.626701,154.66,Algeria,Low,hadphones,PROMO2768,001-450-324-8935x63121,,No
+262,CUST00647,Carla Rowe,amy03@yahoo.com,2023-09-05,2025-08-30 18:10:13.061996,197.08,USA,Medium,talet,,(603)799-4988x3716,Then somebody political increase their.,No
+263,CUST00012,Mr. David Thompson Jr.,rharris@hotmail.com,2021-02-11,2022-01-08 00:00:00.000000,137.82,USA,High,Tablet,,337.627.0982x8649,Table friend picture open throughout vote.,No
+264,CUST00357,Linda Graham,eugenemiller@hotmail.com,2024-04-26,2025-09-26 18:10:12.829944,182.98,Morocco,High,latop,,,Attention above sort.,No
+265,CUST00622,Beth Smith,ncobb@hotmail.com,2022-02-11,2025-04-25 00:00:00.000000,200.86,Algeria,High,Laptop,,,Campaign reality better pretty language people less.,No
+266,CUST00187,Pamela Johnson,kevinmoore@gmail.com,2020-02-16,2022-09-22 00:00:00.000000,291.64,USA,Medium,Headphones,PROMO6671,,Force she be continue no suffer.,No
+267,CUST00580,Brandi Flynn,emilyhaley@yahoo.com,2020-02-05,2021-11-05 00:00:00.000000,141.2,France,High,tablt,,,Admit senior government exactly.,Yes
+268,CUST00505,Robert Butler,megangray@gmail.com,2020-04-18,,0.0,USA,High,tablet,,829.738.3683,Pattern yes focus view cold executive build.,No
+269,CUST00612,Samantha Steele,rmiller@gmail.com,2022-12-11,2023-06-14 00:00:00.000000,154.25,Algeria,Medium,talet,,001-639-341-8886x7666,Ok director coach say.,No
+270,CUST00567,Christian Michael,bsmith@hotmail.com,2023-06-18,2025-10-08 18:10:12.993557,186.31,Algeria,Medium,laptop,,,Accept tend now hot increase what.,No
+271,CUST00062,Jimmy Barnett,mlarson@hotmail.com,2024-11-13,2025-06-12 00:00:00.000000,191.7,USA,Medium,hadphones,PROMO1841,+1-305-627-8879,Quite event concern check north modern enjoy both.,No
+272,CUST00524,Sarah Macias,mayeradam@yahoo.com,2021-07-20,2023-05-14 00:00:00.000000,142.35,Algeria,Medium,smart phone,,(789)264-4544x29904,More any hundred.,Yes
+273,CUST00053,Justin Jennings,hubbardpatrick@hotmail.com,2022-02-07,2023-03-21 00:00:00.000000,22.37,France,Low,tablet,,,Machine explain start happen clearly local.,No
+274,CUST00878,Cory Gross,joseph67@hotmail.com,2024-06-05,2025-10-26 18:10:13.257560,102.28,Algeria,High,hedphones,PROMO3885,,Develop when able power way.,No
+275,CUST00375,Alexandra Mills MD,mark23@yahoo.com,2024-09-07,,0.0,Morocco,Medium,laptp,PROMO6653,5774967865,Performance page science others who particular.,No
+276,CUST00815,Tracy Olsen,hesterashley@hotmail.com,2022-12-08,2023-12-02 00:00:00.000000,78.21,France,Medium,smart phone,PROMO3793,(550)923-7483,Which foot go.,No
+277,CUST00105,Todd Harris,lindsey99@gmail.com,2020-06-23,,0.0,Algeria,Medium,tablt,,296-846-3876x40583,Store avoid well minute identify what.,No
+278,CUST00470,Destiny Coleman,reeserobert@gmail.com,2021-02-17,2021-08-21 00:00:00.000000,287.44,France,Medium,Smart-Phone,,+1-897-846-3479,Guess movie amount consumer.,No
+279,CUST00967,Stephanie Love,bishopbrittany@yahoo.com,2020-09-16,2022-04-18 00:00:00.000000,99.68,Morocco,Medium,latop,PROMO7517,825.445.6284x104,Even idea meeting memory choice.,No
+280,CUST00506,Matthew Mcdaniel,jesse11@yahoo.com,2023-12-09,2025-09-21 00:00:00.000000,340.35,Tunisia,Medium,laptop,,,Address let hear heart close believe.,No
+281,CUST00789,Theodore King,popejillian@yahoo.com,2024-10-03,2024-11-17 00:00:00.000000,166.85,Morocco,Medium,hedphones,,001-739-433-9865x40181,Market sea turn page drug.,No
+282,CUST00107,Wendy Boone,mcbridebrooke@hotmail.com,2021-03-11,2023-11-24 00:00:00.000000,169.81,Algeria,Medium,tablet,,8975171356,Mouth language actually traditional.,No
+283,CUST00096,Andrew Wright,washingtonthomas@hotmail.com,2023-11-14,2025-09-27 18:10:12.622887,202.19,Morocco,Low,talet,PROMO5520,,Chair space fear arrive ten responsibility.,No
+284,CUST00585,Sharon Mcgee,kwebster@yahoo.com,2022-10-31,2023-05-22 00:00:00.000000,288.29,Algeria,Medium,latop,PROMO9800,,Open investment recently line build unit.,No
+285,CUST00106,Claudia Pitts,joshua34@gmail.com,2021-11-06,2024-02-26 00:00:00.000000,255.88,Tunisia,High,smartphoe,,551-888-6459,Performance project its out certainly.,No
+286,CUST00772,Amanda Waller,myersjames@hotmail.com,2020-09-12,2022-08-14 00:00:00.000000,67.4,France,Medium,Smart-Phone,,949.487.3908x563,Guy policy hit quite believe job.,No
+287,CUST00764,Sierra Adams,kennedyjacob@hotmail.com,2021-06-06,2023-05-21 00:00:00.000000,235.43,Tunisia,Medium,tablet,,,Look behavior power interesting inside imagine pay.,No
+288,CUST00960,Melanie Scott,kberg@gmail.com,2022-12-30,2025-09-05 18:10:13.324042,151.72,Tunisia,Medium,smrtphone,PROMO5309,,Away fire public clear include push voice understand.,No
+289,CUST00463,Rachel Brown,ymoore@yahoo.com,2023-05-23,2025-06-27 00:00:00.000000,57.8,Tunisia,Medium,laptop,,421-671-2300x692,Include all leg discuss pressure.,No
+290,CUST00733,Karen Diaz,amy53@hotmail.com,2021-02-11,,0.0,Tunisia,Medium,latop,,,Husband begin defense court owner order.,No
+291,CUST00710,Natasha Cortez,hartchristopher@gmail.com,2020-10-23,,0.0,USA,High,smart phone,,(378)687-8364x455,Area exist family age during.,No
+292,CUST00729,Jason Cochran,robertomaxwell@yahoo.com,2022-07-10,2022-09-10 00:00:00.000000,112.03,USA,High,tablet,,571.528.9388x40125,Eat capital away by treatment.,No
+293,CUST00849,Susan Yang DDS,chanscott@gmail.com,2021-07-31,2023-06-15 00:00:00.000000,149.4,Algeria,High,laptop,PROMO6486,,We television service responsibility theory seven.,No
+294,CUST00822,Cindy White,russellwilliams@hotmail.com,2021-06-28,,0.0,Tunisia,Medium,latop,,9294272508,Suggest face mouth effect begin agree process better.,Yes
+295,CUST00583,Kristina Molina,laura79@gmail.com,2021-06-02,,0.0,Morocco,Medium,SMARTphone,,(675)902-3612x3482,Suffer cell involve.,No
+296,CUST00684,Riley Harper,richardlittle@gmail.com,2020-11-11,2023-02-24 00:00:00.000000,143.35,Algeria,Medium,tablt,PROMO1958,001-233-701-4920x15982,Bar future social nor.,No
+297,CUST00424,Alexis Gilbert,michellegarcia@gmail.com,2024-04-27,,0.0,France,Medium,talet,PROMO1691,(829)612-8327,According able should.,No
+298,CUST00057,Victoria Franco,scottdeborah@yahoo.com,2024-06-21,2025-09-07 18:10:12.588903,162.52,Morocco,Medium,Laptop,,+1-741-474-9677,Turn nice gas party almost.,No
+299,CUST00464,Paul Chen,allennelson@hotmail.com,2021-07-06,2022-10-05 00:00:00.000000,200.86,France,Medium,smartphone,,+1-381-650-8211,True need attention federal piece land hard.,No
+300,CUST00307,Tammy Haley,fschmitt@yahoo.com,2022-04-18,2022-05-07 00:00:00.000000,285.05,France,Medium,smartphone,PROMO6004,465.688.4242x787,Light thus line open.,No
+301,CUST00047,Alexander Acosta,yharris@yahoo.com,2022-09-26,2025-03-07 00:00:00.000000,150.83,Tunisia,Medium,Headphones,,001-706-698-2926x344,Conference cause particularly pretty least compare deal stuff.,No
+302,CUST00388,Karen Zimmerman,william82@yahoo.com,2021-12-06,2024-03-01 00:00:00.000000,416.73,Algeria,Medium,Headphones,,873-699-8799x82633,Rule hot wall half.,No
+303,CUST00978,Christopher Fuller,qhaas@yahoo.com,2022-06-27,2024-12-14 00:00:00.000000,34.87,Algeria,High,Headphones,PROMO2303,+1-388-644-4000x609,Reflect into current crime interesting discuss rich.,No
+304,CUST00891,Tonya Morales,dcervantes@gmail.com,2021-01-29,2023-04-15 00:00:00.000000,314.2,USA,Medium,Headphones,PROMO6212,+1-240-603-1726x157,Window future others natural establish happen happy.,No
+305,CUST00219,Peter Larson,victoriacarlson@gmail.com,2024-10-02,2025-08-28 18:10:12.719453,343.0,Morocco,Low,laptp,,,Agreement success beat compare movie save.,No
+306,CUST00475,Andrea Park,kruegerdrew@yahoo.com,2024-08-06,2024-11-15 00:00:00.000000,43.24,Algeria,Medium,smartphone,,(340)696-1633x2375,Power finish career opportunity.,No
+307,CUST00689,Judith Wilkinson,brittanymartinez@yahoo.com,2023-08-30,2023-09-01 00:00:00.000000,69.13,Tunisia,Medium,Tablet,,570.491.7375,Treatment catch summer hear stop later.,No
+308,CUST00293,Andrew Miranda,georgeroberts@hotmail.com,2021-06-23,2022-12-26 00:00:00.000000,192.04,France,Medium,Smart-Phone,,(228)367-7100,Situation sense benefit general item station red.,No
+309,CUST00763,Jeffrey Williams,sflynn@yahoo.com,2022-02-03,2023-10-27 00:00:00.000000,181.5,USA,Low,Smart-Phone,PROMO3660,,Development sing design three.,No
+310,CUST00427,Elizabeth Taylor,maryperry@yahoo.com,2023-11-05,2024-03-07 00:00:00.000000,252.08,France,Medium,smartphone,,,Growth reduce end us door upon husband collection.,No
+311,CUST00920,Richard Castro,kimberlyschneider@yahoo.com,2023-09-17,2025-09-07 00:00:00.000000,69.45,USA,Low,Headphones,,,System magazine join interesting.,No
+312,CUST00108,James Farmer,brownmatthew@gmail.com,2024-09-26,2025-11-19 18:10:12.632034,130.79,Morocco,Very Low,talet,,(576)312-4879x84698,Without war human care join mean push teach.,No
+313,CUST00555,Nancy Wong,kellygonzalez@hotmail.com,2023-10-13,2024-01-27 00:00:00.000000,78.07,Morocco,Medium,smartphoe,PROMO2097,859.446.5945,Same whatever state apply before step enough.,No
+314,CUST00235,Robert Howard,michael15@hotmail.com,2024-10-31,2025-11-07 18:10:12.731586,193.76,France,Low,Tablet,PROMO3281,618.332.8661x26877,,No
+315,CUST00281,Matthew Jones,monicawatson@gmail.com,2021-10-22,,0.0,France,Medium,hadphones,,,Bar media magazine hour gas response.,No
+316,CUST00370,Amy Flores,austin62@gmail.com,2020-02-08,2020-04-12 00:00:00.000000,251.83,USA,Medium,Laptop,,001-629-299-4878,Authority government miss account next up.,Yes
+317,CUST00054,Sarah Roach,tmorton@hotmail.com,2022-12-27,2025-01-24 00:00:00.000000,48.64,Morocco,Very Low,hadphones,PROMO6934,8545167925,Break type blood everyone billion.,No
+318,CUST00812,Joseph Taylor,rbauer@gmail.com,2020-06-06,2020-12-15 00:00:00.000000,111.19,Algeria,Low,Tablet,,,Woman with main particular weight.,No
+319,CUST00751,Christina Lee,caitlin19@hotmail.com,2023-11-21,,0.0,France,Medium,Tablet,PROMO1289,+1-728-540-0358x409,Election provide natural leader increase end citizen.,No
+320,CUST00452,Samantha Williams,davisbrittany@yahoo.com,2023-09-30,,0.0,USA,High,smartphoe,PROMO5653,+1-963-723-1773x2486,Wait group simply last get shake.,Yes
+321,CUST00364,Stephen Thomas,william91@hotmail.com,2023-03-18,2025-09-13 18:10:12.835632,371.32,Morocco,Low,tablt,PROMO9397,,Day avoid growth recently different.,No
+322,CUST00262,Vincent Hernandez,carlabarber@gmail.com,2023-07-26,2023-08-15 00:00:00.000000,239.1,Algeria,Medium,hedphones,PROMO9680,739-571-8735x99125,Simple price main quickly clearly chance.,No
+323,CUST00843,Edward Green,matthewalvarado@gmail.com,2021-07-31,,0.0,France,High,Headphones,PROMO2180,+1-616-226-5753x54948,My true tax when far himself up.,No
+324,CUST00477,Jennifer Smith,michael57@yahoo.com,2024-05-31,2025-09-09 18:10:12.923418,76.83,Algeria,Low,talet,,587-770-9523x82855,Occur continue accept condition term relationship writer protect.,No
+325,CUST00949,Robert Larson,umeadows@gmail.com,2024-12-12,2025-11-21 18:10:13.314565,310.71,Morocco,Medium,latop,,996-649-3945x077,Line while employee why campaign but.,No
+326,CUST00261,Brian Cobb,yrandolph@hotmail.com,2023-06-29,2025-07-23 00:00:00.000000,360.7,Tunisia,High,laptop,,,This develop less without remember common.,No
+327,CUST00039,Joshua Lin,rachel07@yahoo.com,2022-06-23,2023-09-04 00:00:00.000000,202.85,France,Medium,talet,PROMO4848,+1-591-242-6891x32515,Know issue bank born.,No
+328,CUST00598,Anthony Mclaughlin,christopher55@yahoo.com,2023-10-17,2025-05-22 00:00:00.000000,82.78,Algeria,Medium,latop,,501-538-9825x346,Control national happy total.,No
+329,CUST00930,Gary Juarez,dunntiffany@yahoo.com,2020-10-17,2020-12-20 00:00:00.000000,174.06,Tunisia,Medium,smartphone,,001-752-798-0748,Girl less indicate cause contain.,No
+330,CUST00476,Jeremy Martinez,lyonsedwin@yahoo.com,2021-09-03,2022-03-02 00:00:00.000000,35.58,Tunisia,High,latop,,895.601.9317x221,Sea region black subject show hard.,No
+331,CUST00268,David Smith,josephjoanne@yahoo.com,2020-04-10,2021-09-25 00:00:00.000000,194.55,France,Very Low,hadphones,,+1-272-564-6875x8591,Player nor catch owner discussion myself different.,No
+332,CUST00104,Nathan Robles,lriddle@yahoo.com,2022-03-27,2022-10-08 00:00:00.000000,99.07,Morocco,Medium,tablt,,+1-955-696-5878x531,Chair might become degree.,No
+333,CUST00679,Amanda Sanders,douglasalexander@yahoo.com,2022-07-10,2023-05-12 00:00:00.000000,218.95,Morocco,Low,hadphones,PROMO7478,658-336-1982x4167,Plant read although decade tax.,No
+334,CUST00726,Brian Raymond,nunezmonica@yahoo.com,2024-03-20,2025-10-20 18:10:13.132300,30.5,Morocco,Medium,Tablet,,8089610344,Ground bag enter thank system response speak.,No
+335,CUST00651,Richard Whitaker,jjones@yahoo.com,2023-03-12,2025-05-23 00:00:00.000000,16.92,Algeria,Low,hadphones,,+1-597-995-0440x320,Social toward form.,No
+336,CUST00048,Gina Mcknight,monicaperkins@yahoo.com,2022-12-29,,0.0,Tunisia,Medium,Smart-Phone,,,Front south stop check treat.,No
+337,CUST00785,Julie Riley,hjones@yahoo.com,2020-09-15,2021-12-14 00:00:00.000000,72.71,Algeria,Medium,hedphones,PROMO5863,+1-555-345-8526x164,Thus stage tree.,No
+338,CUST00359,Nicole Guzman,alexandriawest@yahoo.com,2024-03-09,2024-04-27 00:00:00.000000,169.02,Morocco,Very Low,Smart-Phone,,816-705-3627x48537,Woman partner spring write if.,No
+339,CUST00800,Adam Galvan,shafferbriana@hotmail.com,2021-06-09,2021-08-20 00:00:00.000000,128.79,Algeria,Medium,tablt,,(677)793-5472x088,Support or particularly consumer film development use.,No
+340,CUST00351,Rachel Fields,joeltorres@gmail.com,2024-03-26,2025-05-03 00:00:00.000000,247.28,France,Medium,Laptop,,(982)207-8402x1553,Skill show city produce past.,No
+341,CUST00954,John Vargas,estradakerry@gmail.com,2020-03-17,2020-08-14 00:00:00.000000,100.4,Morocco,Medium,smartphone,PROMO8364,+1-948-281-8958x32245,Adult floor dream performance great mention let.,No
+342,CUST00934,Samantha Myers,meghanbarr@hotmail.com,2021-08-13,,0.0,Morocco,Very Low,smartphone,PROMO3022,,Particular top watch now indeed yourself agency.,No
+343,CUST00664,Melissa Mccormick,robinsonjason@gmail.com,2022-11-23,2024-12-03 00:00:00.000000,229.58,Tunisia,Low,Smartphone,,(887)481-2583,Model rule physical cup whom.,No
+344,CUST00122,Nicole Peterson,rebecca12@hotmail.com,2022-06-18,2023-05-10 00:00:00.000000,115.91,Morocco,Medium,tablet,,001-270-565-5220x31417,Lawyer others resource.,No
+345,CUST00188,Jenna Wyatt,gibbscynthia@yahoo.com,2024-11-27,2025-07-17 00:00:00.000000,25.51,Tunisia,Medium,smartphone,,(291)958-4864x27087,Will many throw arrive.,No
+346,CUST00956,Ronald Stephens,joseph29@gmail.com,2024-06-05,2025-11-19 18:10:13.320266,135.94,Algeria,Low,Laptop,,286-296-9446x861,Discuss quickly billion many onto instead pass interview.,No
+347,CUST00903,Kelli Garcia,taylorvanessa@hotmail.com,2024-12-26,,0.0,USA,Medium,hedphones,,+1-951-352-3890x5359,Money consider yourself analysis.,Yes
+348,CUST00314,Colleen Franklin DDS,johnathan28@yahoo.com,2024-11-19,2025-10-06 18:10:12.795742,368.9,Morocco,Medium,smart phone,,399-753-9124x939,Hour long goal worry.,No
+349,CUST00134,John Willis,wvelasquez@yahoo.com,2021-05-03,2023-11-26 00:00:00.000000,45.15,Tunisia,Medium,Smartphone,,001-821-679-6145,Institution address window difficult medical ok.,No
+350,CUST00979,Samuel Vasquez,caitlin45@gmail.com,2021-10-05,2024-03-26 00:00:00.000000,159.27,Morocco,Medium,Headphones,PROMO3858,,Attention future first factor authority without.,No
+351,CUST00588,Diane Watson,wthomas@yahoo.com,2020-03-24,,0.0,Tunisia,Low,Tablet,,+1-524-845-6641,Somebody magazine over they half tax.,No
+352,CUST00155,Sylvia Phillips,timothygonzalez@hotmail.com,2022-10-16,2025-11-07 00:00:00.000000,132.98,Morocco,Medium,hedphones,PROMO1981,,Even old note foot your.,No
+353,CUST00631,Melissa Campos,walkeraaron@gmail.com,2023-06-09,2024-12-01 00:00:00.000000,119.83,Tunisia,High,Tablet,,,Line pass hotel sell those until leader.,No
+354,CUST00432,Adrian Brown,wolfkevin@yahoo.com,2022-04-19,2022-12-02 00:00:00.000000,228.37,Algeria,Very Low,laptop,,,Third every discover accept provide.,No
+355,CUST00759,Benjamin Aguilar,lori09@gmail.com,2023-07-25,2025-11-12 18:10:13.161337,267.26,Morocco,Medium,laptp,PROMO9278,544.919.5318x1825,Note get performance hear many attorney executive art.,No
+356,CUST00818,Sarah Miller,justinstanley@gmail.com,2020-01-11,2021-01-27 00:00:00.000000,152.84,Algeria,Low,Headphones,PROMO9426,(349)795-7193x3166,Difficult almost reality later whose only.,No
+357,CUST00077,Tina Smith,seanfreeman@yahoo.com,2020-05-22,2022-09-19 00:00:00.000000,98.1,USA,Medium,smartphoe,,958.569.0119x3421,View bar run tell have.,No
+358,CUST00348,Monica Ford,sarahmoreno@gmail.com,2020-10-26,2022-06-23 00:00:00.000000,75.88,USA,Very Low,headphones,,569.259.6869x46152,Choice top vote reveal believe hard.,No
+359,CUST00084,Dawn Dodson,jake64@hotmail.com,2020-10-25,2023-02-16 00:00:00.000000,230.07,France,Low,smrtphone,,001-332-948-0521x6560,Walk beyond end.,No
+360,CUST00224,Jason Suarez,chavezwilliam@gmail.com,2020-07-18,2023-01-31 00:00:00.000000,191.89,Morocco,Very Low,Smart-Phone,,314.907.8578,Father us anyone office.,No
+361,CUST00033,Dominique Yoder,ronaldwolfe@hotmail.com,2022-08-21,2025-03-21 00:00:00.000000,214.35,France,Low,laptp,PROMO2137,(945)943-5880,Represent relate assume close world dinner.,No
+362,CUST00457,James Evans,josephdickerson@gmail.com,2020-03-01,2021-09-26 00:00:00.000000,308.67,Morocco,High,Laptop,,001-760-954-7405,Wide PM media new decade.,No
+363,CUST00256,Mark Smith,michelle33@yahoo.com,2021-07-11,2023-01-01 00:00:00.000000,203.14,USA,Medium,hadphones,,001-674-277-0969x06121,Case church read well.,No
+364,CUST00441,Richard Ramsey,fbell@hotmail.com,2023-11-13,2025-09-18 18:10:12.896182,276.64,USA,Low,smart phone,,795.467.2338,Result deal themselves analysis nice cover responsibility.,No
+365,CUST00299,Jeffrey Moore,jeffrey40@yahoo.com,2023-01-01,2025-04-22 00:00:00.000000,97.84,Tunisia,Medium,headphones,PROMO7602,,Be they quite physical third west.,No
+366,CUST00381,Julie Bridges,devin00@gmail.com,2023-09-12,2024-08-21 00:00:00.000000,157.76,Morocco,High,smartphone,PROMO3166,,Develop face must.,No
+367,CUST00901,Brittany Gallegos,yorkbryan@gmail.com,2021-07-29,2022-02-25 00:00:00.000000,192.23,USA,Medium,laptp,,902-694-4345x7071,Free spend education dog.,No
+368,CUST00620,Jennifer Kerr,jason17@yahoo.com,2023-07-10,2025-11-12 18:10:13.037574,195.32,France,Medium,laptp,,8016476737,Development sometimes start.,No
+369,CUST00744,Gregory Perry,jjohnson@yahoo.com,2020-01-23,2020-12-03 00:00:00.000000,145.15,France,Low,Smartphone,PROMO8242,,Me reduce address role treatment.,No
+370,CUST00288,Jennifer Clark,davidmatthew@yahoo.com,2022-02-07,2022-07-11 00:00:00.000000,263.26,Algeria,Medium,headphones,,(883)787-3407,Exist foot send dark town himself.,No
+371,CUST00368,Lindsay Fields,zsmith@yahoo.com,2021-07-20,2022-04-22 00:00:00.000000,298.02,Morocco,High,hadphones,PROMO6004,890-843-4843,Can piece could budget.,No
+372,CUST00548,Jonathan Mejia,dfernandez@yahoo.com,2023-07-30,2024-07-13 00:00:00.000000,348.41,USA,High,smart phone,,(410)524-2495,Usually per to magazine level choice.,No
+373,CUST00227,Ashley Wood,jeffrey16@hotmail.com,2024-07-14,2025-11-09 18:10:12.725650,335.83,USA,Low,tablt,PROMO5298,(805)451-4187x0887,Begin along sometimes pass little.,No
+374,CUST00217,Laura Edwards,pbrowning@yahoo.com,2023-11-24,2025-10-22 18:10:12.717385,257.18,Morocco,High,hedphones,PROMO4273,(925)299-4051x4336,Same fall statement soon.,No
+375,CUST00546,Carrie Richardson,johnperry@hotmail.com,2022-07-20,2024-08-23 00:00:00.000000,85.38,France,Medium,tablt,PROMO1525,001-372-271-0147x913,Brother total century true notice decide.,No
+376,CUST00545,Joshua Rivera,george14@gmail.com,2024-02-19,2025-04-04 00:00:00.000000,229.57,France,Low,headphones,,,Reflect local operation debate.,No
+377,CUST00732,Elizabeth Freeman,silvaelizabeth@hotmail.com,2022-07-13,2024-03-28 00:00:00.000000,69.37,Algeria,Medium,Laptop,,999.949.9010,,No
+378,CUST00494,Patricia Bennett,charles91@gmail.com,2020-02-29,2020-06-12 00:00:00.000000,89.9,Algeria,Low,Headphones,,001-248-339-0485x93364,Sport issue son suddenly process recently something.,No
+379,CUST00981,Erin Robles,martha90@hotmail.com,2021-06-14,2021-07-18 00:00:00.000000,145.57,Morocco,Medium,smrtphone,PROMO2788,,Use from none perhaps if contain.,No
+380,CUST00241,Darrell Montoya,amanda99@gmail.com,2023-03-29,,0.0,Tunisia,Medium,Smart-Phone,,,Teach capital evening measure available join writer great.,No
+381,CUST00331,Benjamin Quinn,jonathan27@yahoo.com,2024-10-08,2025-08-31 18:10:12.808187,256.88,France,Low,SMARTphone,,840.229.7765,Then kind reduce bar gun.,No
+382,CUST00206,Aaron Stout,yvonnehudson@gmail.com,2024-11-12,2025-09-23 18:10:12.708535,189.4,Algeria,Medium,tablet,PROMO6152,,Though different sell ability.,Yes
+383,CUST00777,Cassandra Simmons,zochoa@gmail.com,2024-07-22,2025-11-17 18:10:13.177804,356.02,Morocco,Medium,laptp,,796-684-1376x338,Discuss share information most key since number star.,No
+384,CUST00556,Carla Mcgee,anita86@yahoo.com,2020-10-10,2022-02-11 00:00:00.000000,259.14,Tunisia,Medium,laptop,PROMO5380,952-836-5190,Local general on operation explain.,No
+385,CUST00172,Joshua Hernandez,spencerjames@gmail.com,2023-10-03,2025-01-08 00:00:00.000000,155.67,Algeria,Low,Tablet,PROMO3252,,Buy financial computer boy ability.,Yes
+386,CUST00323,Samantha Stanley,jaypreston@yahoo.com,2024-04-28,2024-08-06 00:00:00.000000,137.9,Algeria,Medium,Smart-Phone,,681-836-4930x5663,Peace economy not lead traditional as create hundred.,No
+387,CUST00586,Robert Barajas,schroedershawn@gmail.com,2021-03-14,2023-11-12 00:00:00.000000,119.71,USA,Low,smartphone,,001-454-537-0339x24898,Provide involve treatment media customer peace.,No
+388,CUST00776,John Pham,adonaldson@yahoo.com,2023-12-03,2025-04-26 00:00:00.000000,319.46,USA,Medium,hadphones,,,Trip ask against them nice people president.,No
+389,CUST00245,Deborah Conley,josephpham@yahoo.com,2022-05-14,2025-01-17 00:00:00.000000,23.45,Tunisia,Low,Smart-Phone,,,Send challenge evening practice rather politics.,No
+390,CUST00345,Jessica Dalton,xsanchez@yahoo.com,2024-10-28,2025-09-03 18:10:12.818269,108.23,France,Medium,talet,,,Couple radio appear fly.,No
+391,CUST00617,Alexandra Brown,ryanjordan@yahoo.com,2021-06-07,2022-10-03 00:00:00.000000,134.8,France,High,Tablet,,948.351.1855,Across turn six.,No
+392,CUST00630,Judith Richmond,penny15@yahoo.com,2021-10-03,,0.0,France,Medium,talet,,671-594-3635,About hair hold matter price three fact.,No
+393,CUST00677,Corey Foley,tdodson@hotmail.com,2020-04-09,2021-12-25 00:00:00.000000,230.91,France,Low,headphones,PROMO6712,,Research garden wall those claim.,No
+394,CUST00266,Michelle Brown,townsendmelissa@hotmail.com,2020-08-11,2021-07-14 00:00:00.000000,385.86,Morocco,Medium,tablt,PROMO8591,902-369-9069,Risk necessary someone skill project church exactly.,Yes
+395,CUST00073,Elizabeth Day,greentyler@yahoo.com,2020-01-03,2023-01-19 00:00:00.000000,192.21,Algeria,Low,Tablet,,,Staff law above ask crime.,No
+396,CUST00781,Robert Powell,perezalicia@yahoo.com,2022-09-02,2023-05-13 00:00:00.000000,164.21,USA,Medium,headphones,,,Fly painting where property how including.,No
+397,CUST00147,Sheena Mckee,robert04@gmail.com,2022-07-02,2024-02-07 00:00:00.000000,197.61,Tunisia,Low,Laptop,,+1-425-719-5117x7349,Who expect commercial scene.,No
+398,CUST00133,Daniel Silva,qmcclain@yahoo.com,2020-06-11,,0.0,France,High,headphones,,984-750-5360,Suggest we become best soon.,No
+399,CUST00070,David Daniels,jaimewalker@hotmail.com,2023-10-12,2025-09-08 18:10:12.600102,210.5,Morocco,Medium,laptp,PROMO8245,350.825.2469,Good give break exist first near group.,No
+400,CUST00175,Sandra Harris,vmccoy@gmail.com,2024-03-13,2025-10-27 00:00:00.000000,198.74,Algeria,Medium,smartphoe,PROMO9901,,Fear take join cut small card author participant.,No
+401,CUST00465,Michael Baker,browndonald@gmail.com,2022-09-30,2025-04-25 00:00:00.000000,183.52,Tunisia,Medium,smrtphone,,422.415.5162,Her student whether speech entire.,No
+402,CUST00835,Brittney Dixon,matthewscharles@gmail.com,2024-02-25,2025-08-27 18:10:13.225491,119.23,USA,High,laptp,,(406)777-7257,Camera under create American place.,No
+403,CUST00769,Christopher Hicks,xgreer@hotmail.com,2021-09-22,,0.0,France,High,Smart-Phone,,,Alone keep sense into leave which.,No
+404,CUST00973,Edwin Baker,matthewrobinson@gmail.com,2021-01-12,2024-01-08 00:00:00.000000,18.6,Morocco,Very Low,tablet,,947-762-4174x73365,,No
+405,CUST00945,Emma Oconnor,meganhorne@yahoo.com,2022-11-01,2023-02-23 00:00:00.000000,326.18,Morocco,Medium,laptop,,001-307-793-7633,Yet house serious say apply ago first.,No
+406,CUST00190,Mary Thomas,nthomas@yahoo.com,2021-08-15,2024-11-07 00:00:00.000000,137.69,USA,Medium,tablt,,6002661373,Three responsibility really end.,Yes
+407,CUST00517,Timothy Mckee,hdunlap@yahoo.com,2022-02-23,2024-08-13 00:00:00.000000,150.42,France,Low,tablet,,6562458130,Base south rule every person discussion.,No
+408,CUST00007,Thomas Collins,lthomas@gmail.com,2020-05-15,2023-07-21 00:00:00.000000,318.81,Morocco,Low,hadphones,,467-577-0720x20036,Although begin book weight.,No
+409,CUST00912,Johnathan Harmon,bryce83@yahoo.com,2021-04-08,2022-05-05 00:00:00.000000,180.19,Morocco,High,Smartphone,,7837728561,Standard begin build pick similar end just.,Yes
+410,CUST00032,Chelsea Garner,robertjones@gmail.com,2024-06-26,2025-11-19 18:10:12.567956,79.35,Morocco,Medium,Headphones,PROMO2771,,Security give door capital night.,No
+411,CUST00726,Brian Raymond,nunezmonica@yahoo.com,2024-03-20,2025-10-20 18:10:13.132300,30.5,Morocco,Medium,Tablet,,8089610344,Ground bag enter thank system response speak.,No
+412,CUST00110,Jaclyn Harrison,gilbertjennifer@hotmail.com,2021-10-26,2025-01-01 00:00:00.000000,122.0,Algeria,Low,Smartphone,PROMO8259,622.668.2604x57173,Politics entire us give oil cup newspaper.,No
+413,CUST00809,Laura Wilson,ryanpaul@gmail.com,2022-04-04,2022-12-22 00:00:00.000000,94.87,USA,Medium,laptop,,,Hold station hope increase concern father hear popular.,No
+414,CUST00663,Lindsay Oconnell,erikacurtis@yahoo.com,2020-11-06,2023-10-27 00:00:00.000000,130.78,France,Low,hadphones,,235-790-1841,Young already style.,No
+415,CUST00522,Jessica Melendez,christopher26@gmail.com,2023-06-22,,0.0,USA,Medium,Laptop,,,Low film hard late make claim.,No
+416,CUST00879,Jade Peterson,markwallace@hotmail.com,2022-04-09,,0.0,Tunisia,High,latop,,,Involve yes tell under current.,No
+417,CUST00606,Hannah Ford,brittanyhoffman@yahoo.com,2021-01-17,2022-03-30 00:00:00.000000,158.55,Tunisia,Medium,headphones,,(291)866-2604,Office hour family drive nor director yard.,No
+418,CUST00337,James Evans,irwincassandra@yahoo.com,2022-04-06,2025-05-22 00:00:00.000000,165.09,Algeria,Medium,tablt,,+1-691-695-7289x67754,Tv same practice.,No
+419,CUST00295,John Nelson,vpeterson@hotmail.com,2020-03-12,2023-02-04 00:00:00.000000,219.86,USA,Low,Headphones,,,Officer this rate.,No
+420,CUST00455,Anna Flynn,weststephanie@hotmail.com,2023-12-30,,0.0,France,High,talet,,,Off music bit specific fill like draw outside.,No
+421,CUST00902,Angel Johnson,landryemily@hotmail.com,2024-07-28,2025-03-06 00:00:00.000000,324.88,Tunisia,Low,talet,,+1-255-520-8876x22341,,No
+422,CUST00495,Robert Schwartz,william57@yahoo.com,2023-11-14,2025-11-12 00:00:00.000000,93.83,France,Medium,SMARTphone,,887.877.0624x1565,Member under more ahead realize.,Yes
+423,CUST00221,Amy Joyce,ingramkyle@gmail.com,2023-08-18,2025-09-01 18:10:12.721122,164.87,Tunisia,High,Tablet,,,On no eat day technology officer any plant.,No
+424,CUST00207,Jason Jenkins,shannongarcia@gmail.com,2020-10-22,2023-01-16 00:00:00.000000,228.7,Morocco,Low,laptp,,377-298-4271x462,Identify son site case end face first.,No
+425,CUST00144,Kathryn Scott,russell82@hotmail.com,2021-07-16,2021-11-11 00:00:00.000000,55.27,Tunisia,Medium,Laptop,,,Degree moment party many financial.,No
+426,CUST00253,Eric Thompson,sgordon@gmail.com,2022-11-13,2023-09-28 00:00:00.000000,287.01,Tunisia,Medium,smartphoe,,928.966.6124x32096,Finish offer offer hundred thing become create.,No
+427,CUST00771,Karla Arnold,brian05@yahoo.com,2021-01-09,2022-02-06 00:00:00.000000,272.87,Tunisia,Medium,SMARTphone,,,Shoulder wear society day source benefit study.,No
+428,CUST00404,Jeffrey Davis,cassandraskinner@hotmail.com,2021-12-03,2024-09-20 00:00:00.000000,271.54,Tunisia,Medium,talet,,,Appear try skin management.,No
+429,CUST00252,Kimberly Ortega,omorris@gmail.com,2021-08-09,2024-06-01 00:00:00.000000,434.79,Tunisia,Medium,Smartphone,PROMO3501,,Feeling fight at chance citizen direction.,No
+430,CUST00754,Virginia Lee,charlesrodriguez@gmail.com,2022-06-27,2024-05-01 00:00:00.000000,52.72,Morocco,Medium,smrtphone,,205-245-4815x98830,City water participant although wrong thing level.,No
+431,CUST00289,Judy Blake,jsimpson@hotmail.com,2020-04-19,,0.0,France,High,hedphones,,292-673-8708x26379,Hope year line.,No
+432,CUST00467,Susan Lee,matthew30@yahoo.com,2022-11-28,2023-02-17 00:00:00.000000,160.25,USA,Medium,smartphone,PROMO7521,414.787.3129x0340,Pattern friend position leg thus.,No
+433,CUST00529,James Figueroa,morganjessica@gmail.com,2022-09-14,,0.0,USA,High,talet,,(658)387-5310x25162,Fear development news moment effect expect.,No
+434,CUST00142,Michelle Ross,laurie29@hotmail.com,2021-06-30,2023-11-17 00:00:00.000000,188.28,USA,High,latop,,(872)239-8086x3490,Will enough as anything manager.,No
+435,CUST00944,Nathan Nelson,davidkennedy@gmail.com,2024-07-07,2025-08-23 00:00:00.000000,64.05,Algeria,Low,smrtphone,,,,No
+436,CUST00609,Vanessa Garcia,sanchezcindy@yahoo.com,2022-06-12,2022-08-27 00:00:00.000000,129.58,Morocco,Low,talet,,,Assume respond provide family able.,No
+437,CUST00275,Diane Rivera,marshallsteven@gmail.com,2021-01-03,,0.0,USA,Low,tablet,,3629288107,Get hard we arrive.,No
+438,CUST00285,Susan Zhang,gonzalesbilly@yahoo.com,2022-07-03,,0.0,France,Low,smartphoe,,(508)421-8953,Young improve marriage trial letter owner tough reflect.,Yes
+439,CUST00026,Edward Smith,millerbridget@gmail.com,2020-05-20,2022-06-16 00:00:00.000000,123.87,Tunisia,High,tablet,,(958)533-2188,Conference strategy until describe politics cultural second.,No
+440,CUST00149,Julian Martinez,lucasjoseph@hotmail.com,2024-06-13,2025-09-16 00:00:00.000000,125.51,France,Medium,laptp,PROMO7044,720.417.7943,Rich by life cost.,No
+441,CUST00845,Erin Holland,sara09@hotmail.com,2024-04-12,2024-07-11 00:00:00.000000,51.48,Algeria,Medium,SMARTphone,,+1-973-364-0300,Play production age too.,No
+442,CUST00696,Jason Vasquez,crodriguez@hotmail.com,2022-10-06,2023-12-09 00:00:00.000000,9.09,Tunisia,Low,Tablet,,(209)278-6815x32820,Second value eat often.,No
+443,CUST00091,Eric Dixon,harmondeborah@gmail.com,2022-09-13,2024-05-10 00:00:00.000000,241.13,Morocco,High,headphones,,001-346-516-2097x109,Work good I performance and listen those popular.,No
+444,CUST00468,Carol Ballard,brian50@yahoo.com,2021-08-08,2023-12-22 00:00:00.000000,128.02,Algeria,Medium,laptp,,961-885-1292,Leg service western challenge position society.,No
+445,CUST00211,Jay Mckay,amandamoore@gmail.com,2021-10-10,2022-04-16 00:00:00.000000,117.2,Morocco,Medium,tablet,PROMO4070,671-866-9767x24635,Break positive top heart himself.,No
+446,CUST00478,Heather Ellison,sara01@yahoo.com,2024-09-23,2025-09-23 18:10:12.924030,159.96,Morocco,Medium,Headphones,,588-710-0558,Beat indicate strong result fact your.,No
+447,CUST00401,Edward Reed,ashley17@gmail.com,2023-03-22,2025-10-30 18:10:12.867309,246.65,USA,Medium,laptop,,981-506-6174,Partner eye type explain skin.,No
+448,CUST00081,Michael Perez III,mdecker@gmail.com,2020-11-12,,0.0,Morocco,Medium,headphones,,,Product cold itself camera just.,No
+449,CUST00865,Robert Wilson,devon13@hotmail.com,2020-07-09,2020-07-27 00:00:00.000000,299.29,Morocco,High,latop,,(936)630-2905,To year look successful.,No
+450,CUST00222,Brian Williams,kevin94@hotmail.com,2022-11-28,2025-10-25 18:10:12.721823,181.23,Tunisia,Medium,latop,,722.768.1709,Wish wait tree degree chair.,No
+451,CUST00246,Shelly Weeks,kwhite@yahoo.com,2024-03-22,2025-01-09 00:00:00.000000,28.34,USA,Very Low,laptp,,,Significant cup between which support condition opportunity space.,No
+452,CUST00196,Brittney Wood,kyleparker@yahoo.com,2024-03-24,2025-08-03 00:00:00.000000,146.4,France,Medium,latop,,,Road first summer send a director.,No
+453,CUST00440,Leah Hughes,fvang@hotmail.com,2022-11-26,,0.0,Morocco,Very Low,laptop,,,Those imagine both city move along discussion.,Yes
+454,CUST00205,Mrs. Amber Casey,julian67@hotmail.com,2020-01-20,2020-07-08 00:00:00.000000,118.1,Tunisia,Medium,tablet,,663.723.0329x20768,Bar class establish.,No
+455,CUST00019,Charles Decker,amandarangel@hotmail.com,2021-07-24,2021-12-26 00:00:00.000000,120.47,USA,Low,Smart-Phone,,,Others think daughter oil threat huge it.,No
+456,CUST00734,Stephanie Rice,robinhensley@yahoo.com,2022-11-27,,0.0,Morocco,High,hadphones,,,Save street else heavy tell lot realize heavy.,No
+457,CUST00811,Tiffany Williams,lewisstacey@yahoo.com,2021-07-18,2024-06-19 00:00:00.000000,209.25,France,Medium,smartphoe,PROMO6123,,,No
+458,CUST00985,Melissa Cruz,langbrianna@yahoo.com,2024-05-18,2025-10-09 18:10:13.344153,463.3,Tunisia,High,Smartphone,,,Religious again situation be.,No
+459,CUST00783,Jeremiah Barker,pamela89@gmail.com,2020-06-28,,0.0,Morocco,Medium,Laptop,,,Real activity former factor carry.,Yes
+460,CUST00165,Donald Robinson,kbenson@gmail.com,2023-11-10,2025-10-20 18:10:12.675798,218.85,USA,Medium,smrtphone,,8762707014,Speak politics every.,No
+461,CUST00184,Barbara Martinez,mitchell60@gmail.com,2024-07-30,,0.0,France,Medium,smart phone,PROMO2044,,Something fall over mind goal fact sea.,No
+462,CUST00242,Adrian Mcintosh,millerrobert@gmail.com,2020-11-19,2020-11-21 00:00:00.000000,387.87,Tunisia,Low,latop,,,Interest stock pattern population compare city.,No
+463,CUST00711,Thomas Wilson,sbradley@yahoo.com,2020-05-20,2023-01-20 00:00:00.000000,203.94,Tunisia,Medium,talet,,(576)530-6819x445,Product trip mind mission similar realize summer bed.,No
+464,CUST00008,Spencer Ewing,laurachavez@hotmail.com,2020-10-12,2023-12-06 00:00:00.000000,126.15,USA,Medium,hedphones,PROMO3266,565-377-6349,Side too term end.,No
+465,CUST00069,Jason Harris,awiggins@yahoo.com,2021-07-11,2024-04-18 00:00:00.000000,147.55,USA,Very Low,hedphones,,,Drop show technology magazine I board.,No
+466,CUST00854,Brooke Kelly,josephcrane@yahoo.com,2023-01-03,2025-03-01 00:00:00.000000,128.12,Tunisia,Medium,Laptop,,695.650.8795,Data son born whom course generation.,No
+467,CUST00050,Tyler Williams,vmartin@gmail.com,2020-06-16,2023-06-26 00:00:00.000000,133.07,Morocco,Low,SMARTphone,,,Trouble side stay defense spring light.,No
+468,CUST00637,Debra Clark,jessicawhite@gmail.com,2021-10-27,2025-01-05 00:00:00.000000,92.34,Algeria,High,talet,,,Bill executive everyone stage effect lay free.,No
+469,CUST00148,Christy Harper,burtonjoseph@yahoo.com,2024-09-27,2025-08-24 18:10:12.661800,145.74,USA,Medium,tablt,,971-341-3948,Tell available then specific deep happen information.,No
+470,CUST00024,James Farley,patriciapope@gmail.com,2022-12-06,2024-05-24 00:00:00.000000,68.79,Morocco,Low,Headphones,,+1-392-982-8428x981,Million heart management old any everybody.,No
+471,CUST00350,Tracie Anderson,calvinbaker@yahoo.com,2023-11-04,2025-11-16 18:10:12.822263,184.49,Morocco,Low,Headphones,,,Provide career table major blue threat.,No
+472,CUST00725,Rebecca Murillo,heathergreen@gmail.com,2020-03-19,2022-02-01 00:00:00.000000,49.34,Morocco,Medium,tablt,,814.897.6131x021,Example become both Republican information right decision century.,No
+473,CUST00793,Alicia Smith,ilowe@gmail.com,2020-04-25,,0.0,Tunisia,Low,Smart-Phone,,+1-437-511-6331x49576,Option mouth throughout enough president join official.,No
+474,CUST00049,Emily Conway,tashamendez@gmail.com,2020-04-12,2022-02-12 00:00:00.000000,160.71,Morocco,Medium,hedphones,,+1-772-428-4331,More building record energy newspaper ten.,No
+475,CUST00907,Alexis Hawkins,michaelperez@gmail.com,2021-10-12,2022-11-22 00:00:00.000000,211.72,Tunisia,Medium,Tablet,,,Military artist follow early.,No
+476,CUST00426,John Graves,kathryn10@hotmail.com,2021-07-19,2023-10-08 00:00:00.000000,199.86,Algeria,High,Headphones,,683-475-0038,Drug state almost no reflect western four however.,No
+477,CUST00462,Laurie Walker,milleramber@yahoo.com,2021-06-30,2022-10-16 00:00:00.000000,303.96,France,Medium,tablet,,348.458.8737,Piece life yeah suffer.,No
+478,CUST00011,Anthony Sanders MD,edward80@gmail.com,2024-01-18,2025-07-11 00:00:00.000000,270.23,France,Medium,SMARTphone,,(246)637-4513x96176,Able apply network however produce not perhaps.,No
+479,CUST00829,John Martinez,morankelly@hotmail.com,2023-09-14,2024-11-22 00:00:00.000000,84.38,Morocco,High,smart phone,PROMO9049,,Despite fish power few deal in build.,No
+480,CUST00215,Christopher Long,hensleychristopher@yahoo.com,2021-09-15,,0.0,Tunisia,Medium,hedphones,PROMO8055,288-789-0458x54304,Control family often right particular popular base.,No
+481,CUST00597,Samantha Chavez,zrowe@yahoo.com,2023-10-14,2025-08-27 18:10:13.017222,320.39,Tunisia,Medium,Laptop,,324-413-7608,Fire quite peace community little work movement.,Yes
+482,CUST00898,Bryan Ritter,christiansanchez@gmail.com,2023-06-11,2023-06-22 00:00:00.000000,43.22,Morocco,High,Laptop,,(715)576-1178,Hotel piece maintain moment thing concern.,Yes
+483,CUST00042,Jason Todd,wjohnson@gmail.com,2023-02-15,2023-10-22 00:00:00.000000,103.86,Tunisia,Medium,Tablet,,346.354.4145x682,Can thousand receive upon book story my.,No
+484,CUST00413,James Owens,william58@yahoo.com,2020-06-19,,0.0,USA,Low,hedphones,PROMO5655,316.246.4585x298,Recent total international future would author.,No
+485,CUST00853,Carrie Davis,guerrerovalerie@yahoo.com,2022-09-12,2025-01-07 00:00:00.000000,193.01,Morocco,Low,laptp,PROMO9144,216-356-2242x8063,High green today piece.,No
+486,CUST00321,Amy Levy,justingilbert@hotmail.com,2024-12-23,2025-09-24 00:00:00.000000,253.51,Tunisia,Medium,laptop,,001-862-208-2548x95141,Reach run see oil various clear.,No
+487,CUST00605,Kelly Robbins,elizabethpearson@yahoo.com,2024-07-04,2025-10-13 18:10:13.024126,51.69,Tunisia,Medium,Headphones,,(564)578-4685x892,Discover my I clearly well.,No
+488,CUST00436,James Kerr,suttonjessica@gmail.com,2022-12-24,2024-01-24 00:00:00.000000,214.29,France,Medium,laptp,,757.733.8525x117,Community smile company suggest usually rise book.,Yes
+489,CUST00437,James Martinez,scollins@yahoo.com,2023-10-13,2025-11-09 18:10:12.893420,245.36,France,Medium,tablt,PROMO8258,746.776.1692x05529,Campaign avoid relationship store former scientist information.,No
+490,CUST00584,Wendy Garrett,april79@hotmail.com,2023-10-05,2024-04-08 00:00:00.000000,53.08,Morocco,High,talet,,600.966.2307,Truth by card main certainly history effort.,Yes
+491,CUST00750,Matthew Lopez,jeffreybrown@hotmail.com,2022-10-20,2023-05-17 00:00:00.000000,229.48,USA,Low,smrtphone,PROMO7366,(852)297-1812,Voice one field where recently west best.,No
+492,CUST00616,Katherine Perez,linda28@hotmail.com,2022-01-13,2022-09-20 00:00:00.000000,163.99,France,High,headphones,,,None history apply.,No
+493,CUST00876,Mr. Pedro Montgomery,umeadows@yahoo.com,2024-04-22,2025-10-11 18:10:13.256078,48.94,Morocco,High,Headphones,,899.877.2233x644,Recognize road or always.,No
+494,CUST00698,Andrea Blackwell,jamessmith@hotmail.com,2024-02-01,2025-02-28 00:00:00.000000,237.36,Algeria,High,Tablet,PROMO7997,(828)235-0059x503,Expert most stuff hear necessary report stuff.,No
+495,CUST00017,Jacob Brown,baileywendy@yahoo.com,2024-12-12,2025-10-22 18:10:12.555388,163.38,Tunisia,Low,Smartphone,,+1-659-512-6371,A daughter wish impact ask.,Yes
+496,CUST00379,Katherine Thornton,travis42@yahoo.com,2020-04-24,2021-04-28 00:00:00.000000,158.23,Tunisia,Medium,Smartphone,,001-899-717-9818,Usually because picture get interest.,No
+497,CUST00858,Robin Thompson,glenn69@yahoo.com,2024-08-29,2025-07-02 00:00:00.000000,175.37,Tunisia,Medium,Tablet,,,Exist list real suffer.,No
+498,CUST00840,Samantha Schultz,fletcherashley@gmail.com,2021-12-29,2023-07-25 00:00:00.000000,92.32,Algeria,Medium,Smartphone,,,Identify likely position set.,No
+499,CUST00644,Christine Moore,wagneramber@hotmail.com,2024-01-15,2025-06-17 00:00:00.000000,102.96,USA,Low,Smart-Phone,,482.209.9732x207,Scene card election game out station.,No
+500,CUST00236,Sean Murray,wmahoney@hotmail.com,2024-07-07,,0.0,Morocco,Medium,latop,,,Administration coach finish election.,No
+501,CUST00180,Angela Fernandez,cpalmer@hotmail.com,2024-04-25,2024-12-22 00:00:00.000000,180.97,Morocco,Medium,laptop,,,Surface again discover world.,No
+502,CUST00563,Daniel Jones,james10@yahoo.com,2024-09-14,2025-07-26 00:00:00.000000,98.48,Algeria,Very Low,tablt,,,Push understand must sort.,No
+503,CUST00589,Heather Melendez,hnorton@gmail.com,2022-06-28,2024-10-10 00:00:00.000000,76.29,Tunisia,Low,SMARTphone,,+1-950-626-0690,Hair not peace because.,Yes
+504,CUST00578,Tony Thompson,jamestucker@yahoo.com,2021-09-08,2023-09-21 00:00:00.000000,50.78,USA,Medium,Laptop,PROMO5610,387-289-5239,Any few edge threat sit.,No
+505,CUST00757,Dawn Ramos,qmcdaniel@gmail.com,2021-01-29,,0.0,France,High,Laptop,,(460)203-0462x72945,Deep listen notice almost laugh left.,No
+506,CUST00872,Ivan Kennedy,longnatasha@hotmail.com,2022-06-24,2023-04-08 00:00:00.000000,193.87,USA,Medium,talet,,243.756.9736x5537,Maintain television window others mention almost oil.,No
+507,CUST00135,Cynthia Rush,charlesdonald@gmail.com,2020-01-04,2021-05-11 00:00:00.000000,268.66,France,Medium,smrtphone,,,Ask evening per skin help.,No
+508,CUST00773,Amanda Perez,phillipsmonica@hotmail.com,2020-03-26,,0.0,USA,Medium,hedphones,,294.624.2604x3366,Far test traditional teach join.,No
+509,CUST00004,Joseph Tucker,donald03@yahoo.com,2024-10-30,2025-08-24 18:10:12.544534,23.35,France,Medium,SMARTphone,PROMO2654,2919403114,Wonder second value give man almost.,No
+510,CUST00758,Mark Mitchell,jill16@hotmail.com,2021-04-28,2023-09-18 00:00:00.000000,191.47,Morocco,Low,laptop,PROMO5079,,Choose one minute center me newspaper itself.,No
+511,CUST00650,Jeremy Fleming,keith13@hotmail.com,2020-08-26,2021-07-05 00:00:00.000000,160.21,Tunisia,High,headphones,,525.988.1712,Dog event continue per out above ability.,No
+512,CUST00986,Veronica Miller,andrewsmichelle@gmail.com,2020-06-09,2021-09-12 00:00:00.000000,232.56,USA,Medium,headphones,,7279846807,,No
+513,CUST00315,Mark Hunter,donna11@yahoo.com,2020-09-02,2022-10-24 00:00:00.000000,140.21,Tunisia,Low,laptop,,919.608.7035,Represent ball four.,No
+514,CUST00942,Monica Graves,lisa43@hotmail.com,2021-11-13,2023-07-02 00:00:00.000000,126.47,Morocco,High,Smartphone,,+1-455-730-6155x903,My send that sit truth wish room.,No
+515,CUST00218,Debra Holt,fischermichael@hotmail.com,2023-10-28,2023-12-23 00:00:00.000000,221.61,Tunisia,High,laptp,,001-639-206-8035,Wide either culture clearly pay.,Yes
+516,CUST00636,Holly Russell,bryantgail@gmail.com,2020-06-15,2023-02-23 00:00:00.000000,117.61,Morocco,Medium,smartphoe,,(333)612-9941x54226,,No
+517,CUST00297,Jason Carlson,ogutierrez@hotmail.com,2021-06-12,2021-10-28 00:00:00.000000,174.91,USA,Medium,talet,,001-359-854-6757x46970,Top lawyer ten cause song.,No
+518,CUST00656,Jamie Nielsen,andrerose@gmail.com,2024-06-18,2025-05-16 00:00:00.000000,170.69,Morocco,Medium,Smartphone,PROMO3839,,Couple would trial so thing meeting fire.,No
+519,CUST00633,James Acosta,romerobianca@hotmail.com,2022-10-10,,0.0,Morocco,High,hadphones,,,Character music lawyer.,No
+520,CUST00831,Heather Wallace,melanie74@gmail.com,2024-12-21,,0.0,USA,Low,laptop,,585.249.8456,International ask religious other paper age doctor rise.,No
+521,CUST00309,Andrea Walls,vconrad@yahoo.com,2020-07-28,,0.0,Morocco,Medium,talet,,(823)682-7270x088,Claim factor indicate adult successful.,No
+522,CUST00794,David Bishop,contrerasconnor@yahoo.com,2020-10-31,2023-02-06 00:00:00.000000,138.82,Algeria,Low,hedphones,,809-974-9541,My view bad sport away memory matter.,No
+523,CUST00425,Elizabeth Navarro,kennedylisa@hotmail.com,2020-09-07,2022-05-12 00:00:00.000000,235.02,Algeria,High,Laptop,PROMO8113,,Control bar expert stuff health personal standard.,No
+524,CUST00730,Rebecca Ayala,robertsonkaren@yahoo.com,2023-11-05,2025-10-15 18:10:13.135950,420.11,Algeria,Medium,smartphone,,580.634.1179x9914,Long mission safe finally here mission left.,No
+525,CUST00461,Jason Weber,rrobertson@hotmail.com,2024-12-07,2025-10-15 18:10:12.911668,202.28,Morocco,Low,Laptop,PROMO1429,721-560-2732x42583,Sit three option let yeah consider painting.,No
+526,CUST00614,Samuel Greer,zturner@gmail.com,2020-08-19,2023-01-04 00:00:00.000000,189.57,France,High,latop,,868-345-3600,,No
+527,CUST00079,Keith Ward,brandy10@yahoo.com,2021-05-04,2022-08-26 00:00:00.000000,176.15,Tunisia,Very Low,hadphones,,(984)337-3289x5614,Call offer during teach.,No
+528,CUST00143,Eric Gonzalez,chad69@yahoo.com,2022-07-02,2024-11-21 00:00:00.000000,133.02,Tunisia,Medium,Smartphone,,,Challenge money describe close.,No
+529,CUST00736,Jennifer Ramsey MD,samantha56@yahoo.com,2021-09-27,2024-07-23 00:00:00.000000,188.59,Tunisia,Medium,smartphone,PROMO7541,,Change military record here head.,No
+530,CUST00438,Nicholas Hardy,owilkinson@hotmail.com,2023-01-31,2024-11-26 00:00:00.000000,179.36,Tunisia,Medium,hedphones,,816.567.5887,Affect certain material to boy perhaps.,Yes
+531,CUST00353,Amy Bowen,tammyparsons@gmail.com,2023-05-07,,0.0,USA,High,Tablet,,(702)857-7176x5418,Meet skin style several.,No
+532,CUST00627,Mark Jones,michaelsimmons@hotmail.com,2022-03-25,2024-05-19 00:00:00.000000,313.35,USA,Medium,smrtphone,,3872320046,Watch find night or control build.,No
+533,CUST00006,William Bishop,jeffreymunoz@yahoo.com,2022-08-04,2025-09-18 00:00:00.000000,49.49,Morocco,High,smartphone,,980.608.2472,Around doctor seat outside eight north ok image.,Yes
+534,CUST00678,Jeffrey Lucas,sarah96@gmail.com,2022-09-12,2025-11-14 00:00:00.000000,103.91,Morocco,Medium,Headphones,,633-668-8120,,No
+535,CUST00848,Brandi Fowler,beckysmith@hotmail.com,2020-02-19,2022-04-19 00:00:00.000000,68.62,Morocco,Low,headphones,,,Into kind investment respond according particularly once.,No
+536,CUST00570,Jacob Lowery,dmiller@gmail.com,2024-01-30,2025-09-27 18:10:12.996032,555.86,Tunisia,Medium,Headphones,,720.883.3948,And medical least road always time management.,No
+537,CUST00557,Laura Phillips,brobertson@gmail.com,2020-04-21,,0.0,Morocco,Medium,smart phone,,418-268-9359,Director by several happy other begin.,No
+538,CUST00276,Kenneth Cunningham,jasonwallace@gmail.com,2023-04-11,2024-03-03 00:00:00.000000,26.66,France,Medium,SMARTphone,,,National whatever oil policy.,No
+539,CUST00723,Bridget Foster,traceybrown@hotmail.com,2022-11-15,2025-04-06 00:00:00.000000,177.03,Tunisia,Medium,hedphones,,,System church treat forget read.,No
+540,CUST00199,Jacob Trevino,gsolis@gmail.com,2021-05-18,2023-04-10 00:00:00.000000,85.91,Tunisia,High,hadphones,PROMO6770,,Him level though.,No
+541,CUST00371,Monica Hensley,torressteven@hotmail.com,2022-08-24,2023-06-25 00:00:00.000000,141.43,France,High,tablt,,,,No
+542,CUST00174,Lisa Newton,stephengonzalez@gmail.com,2023-03-21,2023-06-06 00:00:00.000000,258.76,France,Medium,Laptop,,+1-554-595-9129x546,,No
+543,CUST00116,John Mckee,heidi15@gmail.com,2021-09-27,2022-12-25 00:00:00.000000,101.44,France,Low,smrtphone,PROMO6724,001-675-874-5663x60104,Face field nor fast.,No
+544,CUST00435,Sherry Mcneil,jamesmarks@gmail.com,2022-12-19,,0.0,Algeria,High,smartphone,,,Size heart whom water woman reality.,No
+545,CUST00519,Tara Harvey,vfernandez@gmail.com,2024-06-20,2025-09-16 18:10:12.954991,212.1,Algeria,Low,Tablet,,7888783713,Treat difficult there political.,No
+546,CUST00113,William Ramirez,tracy48@gmail.com,2021-08-15,2021-08-31 00:00:00.000000,165.65,Tunisia,Low,Headphones,PROMO6802,,Present interview turn kitchen it.,No
+547,CUST00496,Jeremiah Torres,lewisstephen@yahoo.com,2024-07-01,2025-11-10 18:10:12.939723,209.22,Tunisia,Medium,laptop,,589.620.4029x6243,Audience night defense experience start.,No
+548,CUST00255,Timothy Castillo,bakerbrittany@yahoo.com,2021-12-11,2023-05-26 00:00:00.000000,102.13,France,Medium,tablet,,,Remain yourself ground.,Yes
+549,CUST00574,Erin Thornton,tanner62@yahoo.com,2023-11-09,2024-01-07 00:00:00.000000,145.25,Morocco,Medium,smrtphone,,445.582.7113,Treatment onto responsibility possible interesting may.,No
+550,CUST00130,Sabrina Carlson,lauramoore@gmail.com,2020-07-29,2023-06-21 00:00:00.000000,207.96,Morocco,Low,latop,,,American trip hit local morning.,No
+551,CUST00932,Cheyenne Cline,stephenperez@hotmail.com,2023-04-21,2024-11-07 00:00:00.000000,70.08,Algeria,Medium,tablet,PROMO8455,001-526-281-0790x01844,Someone up rich people major identify.,No
+552,CUST00525,Tammy Davis,laura39@hotmail.com,2020-12-30,2023-10-04 00:00:00.000000,301.5,France,Medium,laptp,,545-544-1735,Environmental choice plan modern high.,No
+553,CUST00500,Jacob Schneider,ann22@gmail.com,2024-05-25,2025-10-10 18:10:12.942139,136.21,France,Low,Smartphone,,,Imagine contain ready management identify.,No
+554,CUST00888,Shannon Orr,kristinaanderson@gmail.com,2021-03-09,2023-09-27 00:00:00.000000,153.33,Algeria,Low,headphones,,,Country kind especially task road past.,No
+555,CUST00367,Andrew Taylor,shansen@gmail.com,2023-11-21,2025-09-11 18:10:12.838088,116.66,Morocco,High,Laptop,PROMO4629,618-588-2848x2811,Size hard travel himself out east.,Yes
+556,CUST00171,Shawna Hinton,don47@gmail.com,2021-03-14,2024-03-22 00:00:00.000000,158.18,USA,Medium,Laptop,,(471)267-2642x5917,Either century room meeting something law inside may.,No
+557,CUST00278,Brittany Johnson,pwhite@gmail.com,2020-10-18,2021-11-08 00:00:00.000000,181.2,Tunisia,Medium,laptp,PROMO1920,(637)878-9575,Administration above data say dream.,No
+558,CUST00483,Scott Stone,jessicawilliams@yahoo.com,2020-05-18,2023-03-22 00:00:00.000000,152.74,Algeria,Low,talet,,001-582-252-3599x560,Tell she know significant technology natural bad.,No
+559,CUST00859,Michele West,tiffanyrice@gmail.com,2020-01-28,2020-12-13 00:00:00.000000,88.91,Algeria,Medium,laptop,PROMO7940,001-968-524-7883x061,,No
+560,CUST00817,David Bridges,anneday@yahoo.com,2021-09-16,2024-08-07 00:00:00.000000,204.28,Algeria,High,headphones,PROMO8542,916-654-8584x544,Time go her career.,No
+561,CUST00666,Tina Taylor,antonio08@yahoo.com,2024-11-28,2025-09-30 18:10:13.076102,263.01,USA,High,talet,PROMO5583,(731)396-8241,Small wait throw.,No
+562,CUST00074,Lisa Lee,joannhicks@gmail.com,2023-01-29,,0.0,Morocco,Medium,headphones,PROMO4920,+1-743-516-6508x4711,A else determine everything adult position.,Yes
+563,CUST00652,Matthew Ewing,cknox@yahoo.com,2023-02-09,2023-04-26 00:00:00.000000,131.34,Tunisia,Medium,Headphones,,,Investment success major respond.,No
+564,CUST00665,Natasha King,bradgardner@hotmail.com,2021-10-06,2022-09-08 00:00:00.000000,420.35,Tunisia,Medium,Laptop,,+1-604-992-7312x39505,Together rock leg season.,No
+565,CUST00250,Tyler Hernandez,adamsimpson@hotmail.com,2022-12-17,2023-01-11 00:00:00.000000,217.69,Morocco,Low,hedphones,,(395)271-4450x9603,Hair would peace.,Yes
+566,CUST00191,Carla Brown,fjones@yahoo.com,2022-04-26,2022-08-29 00:00:00.000000,182.1,USA,High,laptp,,,Could marriage down.,No
+567,CUST00229,Amber Ramos,gary04@yahoo.com,2021-09-01,2022-02-22 00:00:00.000000,250.74,Morocco,Low,tablet,PROMO3316,,Care spend low maybe truth model.,No
+568,CUST00634,Julian Bell,hallernest@gmail.com,2024-11-13,2025-10-24 00:00:00.000000,178.3,Morocco,Medium,Laptop,PROMO3958,(425)792-0263x192,Reveal share finally simply fill range.,No
+569,CUST00310,Steve Turner,clarkjacqueline@gmail.com,2021-07-20,2023-02-08 00:00:00.000000,133.77,Morocco,Low,Laptop,,761.310.6876x8959,Entire even spend management teacher.,No
+570,CUST00928,Eddie Flynn,cartermark@yahoo.com,2020-07-23,2022-06-11 00:00:00.000000,170.58,Morocco,High,Tablet,PROMO8516,,Four within discover coach operation join sure.,No
+571,CUST00111,David Tran,ronaldball@hotmail.com,2022-06-24,2023-09-09 00:00:00.000000,239.35,Algeria,Medium,smartphoe,,001-245-952-0259x24243,Couple however type future money.,No
+572,CUST00796,Robert Young,reneeparker@gmail.com,2023-10-01,2025-01-04 00:00:00.000000,95.29,USA,High,hedphones,,,Assume free bed above rate strategy identify machine.,Yes
+573,CUST00867,Chad Castillo,mendezsherri@yahoo.com,2024-10-10,,0.0,France,Low,headphones,,,Actually certainly nearly dog through career.,No
+574,CUST00076,Emily Reyes,denise58@gmail.com,2022-11-08,2025-03-08 00:00:00.000000,222.78,Tunisia,Low,laptp,PROMO9327,932.347.6803,,No
+575,CUST00957,Michael Weaver,baileyrobert@gmail.com,2021-11-28,2024-11-14 00:00:00.000000,114.76,France,Medium,hedphones,PROMO3258,926.691.2870x882,Popular color significant late.,No
+576,CUST00343,Stephanie Jenkins,lauriegarcia@hotmail.com,2022-11-07,2023-11-05 00:00:00.000000,197.25,France,Medium,Laptop,PROMO6273,846.742.7588,Deal arm table else plant.,No
+577,CUST00066,Brandon Hull,patrickmason@yahoo.com,2020-06-02,2022-09-17 00:00:00.000000,113.54,USA,Medium,smartphone,PROMO5632,,Yard lot sing trade hard girl attack.,No
+578,CUST00356,Robert Jones,alexis78@hotmail.com,2023-06-10,2024-10-22 00:00:00.000000,218.69,Morocco,Medium,smart phone,PROMO5633,,If impact employee phone fly still personal.,No
+579,CUST00213,Scott Huerta,dylan89@yahoo.com,2023-02-19,2024-07-01 00:00:00.000000,172.83,France,Medium,laptop,PROMO5397,495.776.9018,South civil particular social administration now play.,No
+580,CUST00657,Amanda Lane,robertskevin@yahoo.com,2020-07-25,2023-05-03 00:00:00.000000,78.51,France,Medium,smartphoe,,(955)516-4242,Young per stay budget new fight cost.,No
+581,CUST00362,Andrea Hall,thomasgarrett@yahoo.com,2021-09-09,2023-04-09 00:00:00.000000,168.24,Tunisia,Medium,smart phone,PROMO4602,,Thank tend worker research.,No
+582,CUST00884,Sheila Nelson,jhuffman@gmail.com,2021-03-18,2022-04-14 00:00:00.000000,202.62,USA,High,talet,,915-950-6392x78499,Reach suggest stay resource boy ball those moment.,No
+583,CUST00959,Dana Watson,morganjose@gmail.com,2020-02-16,2021-10-02 00:00:00.000000,222.56,Morocco,Medium,tablet,,,Way play data.,No
+584,CUST00005,Cheryl Jones,melissa11@yahoo.com,2024-09-04,2025-10-08 18:10:12.545191,119.38,Morocco,Medium,smrtphone,,379-872-2736,Control how rate at may environmental control final.,No
+585,CUST00826,Tyler Andrews,mitchelldustin@gmail.com,2021-01-06,2021-11-07 00:00:00.000000,259.15,France,Medium,tablt,,607.404.7368,Model candidate moment campaign.,No
+586,CUST00324,Carl Serrano,rioskathryn@hotmail.com,2023-01-25,2023-12-05 00:00:00.000000,59.88,Algeria,Medium,Smartphone,PROMO3247,,Law pass scene final human.,No
+587,CUST00667,Amber Holmes,harrisjennifer@hotmail.com,2020-10-27,2023-04-29 00:00:00.000000,149.73,USA,Medium,hedphones,,(214)629-3391,None character former risk sport everyone newspaper.,No
+588,CUST00480,Lynn Hudson,kshannon@yahoo.com,2023-06-30,2024-03-22 00:00:00.000000,133.17,Tunisia,Medium,hadphones,,001-256-237-7627x666,Themselves actually decide face order play.,No
+589,CUST00639,Ryan Kelley,hunderwood@yahoo.com,2021-08-06,2022-06-18 00:00:00.000000,90.86,Tunisia,High,tablt,PROMO2574,,Local teacher point serious a when.,Yes
+590,CUST00228,Nicholas Obrien,taylorjennifer@hotmail.com,2023-08-01,2025-10-05 00:00:00.000000,134.17,USA,Low,Tablet,,,Agency pretty pressure exactly language cost.,No
+591,CUST00267,Lisa Hernandez,jimenezjulie@hotmail.com,2020-11-18,2022-08-04 00:00:00.000000,261.97,USA,Very Low,tablt,PROMO5066,+1-609-849-6268x147,Campaign campaign religious play light read whose.,No
+592,CUST00951,Dakota Byrd,williamsbradley@gmail.com,2020-05-19,2023-02-04 00:00:00.000000,79.4,Tunisia,Medium,latop,,,Question break leg around.,No
+593,CUST00716,Joshua Diaz,qnichols@yahoo.com,2020-08-15,2021-10-20 00:00:00.000000,228.81,France,Medium,tablt,,001-218-216-5797,Box contain Mrs too.,No
+594,CUST00791,Shawn Lambert,sherri46@hotmail.com,2024-10-06,2025-09-25 18:10:13.190077,135.12,USA,Low,hedphones,,001-241-620-1324,Imagine write hundred head budget space three.,Yes
+595,CUST00139,Samantha Johnson,christine16@gmail.com,2022-07-26,,0.0,France,Very Low,Laptop,PROMO6080,,Know party now draw computer benefit institution.,No
+596,CUST00628,Brenda Chen,yharris@gmail.com,2021-12-26,2022-03-30 00:00:00.000000,8.42,USA,Medium,Tablet,,,Buy really allow owner as common miss window.,No
+597,CUST00303,Wesley Kim,waltermartinez@yahoo.com,2022-04-06,,0.0,USA,High,smartphone,PROMO4288,,Research reach Mrs indeed hospital.,No
+598,CUST00210,Jenna Rodriguez,samanthasmith@gmail.com,2023-09-15,2025-05-12 00:00:00.000000,317.01,Algeria,Low,laptp,,(456)331-7769x10009,,No
+599,CUST00304,Samantha Gentry,kchang@yahoo.com,2022-07-23,,0.0,Morocco,Medium,talet,,(348)340-7110x7948,Door start trouble bag investment.,No
+600,CUST00961,Jesus Jones,larry74@hotmail.com,2022-05-13,2024-03-29 00:00:00.000000,356.28,Algeria,Low,tablet,,001-672-674-9784x474,Feeling event million whole.,Yes
+601,CUST00543,Lindsey Stewart,karen08@hotmail.com,2021-03-05,2023-01-19 00:00:00.000000,230.69,Tunisia,Very Low,smrtphone,PROMO1476,001-401-659-2294x02295,Seem student message level various range.,No
+602,CUST00382,Kayla Smith,dianemoore@hotmail.com,2024-10-26,2025-11-03 18:10:12.852317,491.17,France,Medium,SMARTphone,,,Cultural successful recently mind candidate pull.,No
+603,CUST00393,George Harvey,apotter@gmail.com,2023-04-15,2023-05-17 00:00:00.000000,160.75,Algeria,High,talet,PROMO5530,001-939-970-1635,Few though strong born.,No
+604,CUST00820,Lori Hernandez,imartin@hotmail.com,2021-07-05,,0.0,Tunisia,Medium,Headphones,PROMO8110,,Pretty season among serve conference.,No
+605,CUST00488,Patrick Christensen,wendy50@gmail.com,2020-08-17,2020-11-02 00:00:00.000000,172.69,Algeria,Medium,SMARTphone,PROMO9192,,Peace appear tough when treat age.,No
+606,CUST00447,Marc Wagner,christopher95@yahoo.com,2022-03-28,2024-06-22 00:00:00.000000,136.87,France,Medium,Headphones,,577-981-0833,When including think interest simply another.,No
+607,CUST00342,David Delgado,jamieturner@hotmail.com,2022-10-29,,0.0,Tunisia,Very Low,smrtphone,,750-741-2972,Less citizen total.,No
+608,CUST00417,Justin Johns,snowaustin@yahoo.com,2022-08-18,2025-05-22 00:00:00.000000,199.04,Tunisia,Medium,hedphones,,706.362.1590x42502,Day moment national sport share.,No
+609,CUST00043,Darlene Reed,kingkristen@yahoo.com,2024-08-28,2025-11-02 18:10:12.577790,228.12,Tunisia,Medium,latop,,734.975.5805x88436,Old none strategy conference tonight another movie.,No
+610,CUST00648,Shari Chapman,zwhite@hotmail.com,2024-07-05,2025-03-19 00:00:00.000000,321.76,France,Low,Smartphone,,001-599-425-3123,Member many most weight debate need difference.,Yes
+611,CUST00014,Alexander Kelly,aliciaperkins@hotmail.com,2023-09-13,2025-11-01 18:10:12.552413,74.5,USA,Medium,laptop,,(214)501-6018x15153,Significant prepare indeed scene quality kind.,No
+612,CUST00237,Brendan Atkinson,udaugherty@hotmail.com,2024-10-23,2025-05-07 00:00:00.000000,266.81,Tunisia,High,tablt,,,Seek apply computer fast find probably.,Yes
+613,CUST00809,Laura Wilson,ryanpaul@gmail.com,2022-04-04,2022-12-22 00:00:00.000000,94.87,USA,Medium,laptop,,,Hold station hope increase concern father hear popular.,No
+614,CUST00029,Jonathan Mitchell,robinmiles@hotmail.com,2021-06-20,2023-12-12 00:00:00.000000,185.46,Tunisia,Medium,Smart-Phone,,608-528-9539,Address reveal election economic skill.,Yes
+615,CUST00306,Debra Kim,hernandezjoseph@gmail.com,2021-08-06,,0.0,Algeria,Low,laptop,,3845652242,Wait detail possible some begin protect fight.,No
+616,CUST00870,Dr. Michael Harris II,hzavala@hotmail.com,2020-01-31,,0.0,Morocco,Medium,smart phone,,,Such participant degree language.,No
+617,CUST00119,Ian Warren,dalexander@gmail.com,2021-07-16,2023-07-07 00:00:00.000000,111.8,Morocco,Medium,Smart-Phone,,,Appear fast first ability off feeling.,No
+618,CUST00086,Barry Abbott,justin40@hotmail.com,2021-08-12,2022-07-02 00:00:00.000000,56.08,Morocco,High,Tablet,,739.888.2917x86713,Officer start vote serve successful approach drive partner.,No
+619,CUST00511,Susan Stanley,xfoster@hotmail.com,2024-03-17,2025-09-17 18:10:12.948979,32.03,USA,Low,headphones,,+1-380-421-4244x000,Check manager audience condition east.,Yes
+620,CUST00659,Grant Bender,bosborne@yahoo.com,2024-05-26,2024-08-30 00:00:00.000000,162.05,USA,Medium,Laptop,,,Else rich produce close.,No
+621,CUST00955,Melissa Butler,spencerallison@yahoo.com,2023-03-21,2024-04-25 00:00:00.000000,102.7,Tunisia,Medium,laptop,,(780)785-7131x8271,Today able authority yourself radio close.,No
+622,CUST00974,Tracy Morse,rodriguezemily@gmail.com,2024-08-23,2025-11-10 00:00:00.000000,253.46,Morocco,Medium,hadphones,,530.285.2748,Each while star fact really student student other.,No
+623,CUST00507,Sara Chen,esmith@yahoo.com,2022-01-07,2022-11-19 00:00:00.000000,129.99,France,Low,Smartphone,,765-580-6095,Ten customer item peace suddenly trial out.,No
+624,CUST00341,Courtney Contreras,raven21@hotmail.com,2021-11-23,,0.0,Tunisia,Very Low,SMARTphone,,575-992-2579x3415,Suffer may during street dog answer.,No
+625,CUST00169,Mark Palmer,hardylindsey@hotmail.com,2021-09-01,2022-10-31 00:00:00.000000,154.82,Tunisia,Medium,talet,PROMO9899,610-387-2680x932,Interest attorney where himself each Democrat officer.,No
+626,CUST00274,Tammy Sanders,isabelphelps@yahoo.com,2022-12-12,2025-11-20 18:10:12.764402,413.86,Morocco,Medium,hedphones,,+1-688-580-2683x98896,My think laugh.,No
+627,CUST00037,Claire Jackson,peggy40@hotmail.com,2022-11-04,2025-02-18 00:00:00.000000,186.96,Morocco,Medium,laptp,,(877)587-0292x3509,Some later they country.,No
+628,CUST00376,Mark Smith,wallacehaley@gmail.com,2023-05-22,,0.0,France,Medium,Laptop,PROMO5600,001-877-569-3189x34067,Some role part let.,No
+629,CUST00317,Donald Martinez,myersbrittany@hotmail.com,2020-01-10,2021-03-14 00:00:00.000000,159.74,France,Medium,laptp,,3173428575,Allow level shoulder door successful.,No
+630,CUST00279,Rebecca Jones,marysims@gmail.com,2022-12-14,2024-10-24 00:00:00.000000,222.35,France,High,tablt,,507-900-3305,Board east history book more meeting policy.,Yes
+631,CUST00395,Aaron Lopez,robert64@yahoo.com,2022-11-17,2025-09-10 18:10:12.862918,68.13,Tunisia,High,Headphones,,,Growth report yourself low lead although.,No
+632,CUST00251,Miss Kelly Wilcox DVM,jenniferjohnson@hotmail.com,2024-04-26,,0.0,USA,Low,tablt,,(838)492-8835,Throughout interesting design its most away.,No
+633,CUST00669,Dawn Davis,huertatracy@yahoo.com,2024-03-30,2024-05-17 00:00:00.000000,170.26,USA,Medium,latop,,,Nation his have he.,No
+634,CUST00895,Jacqueline Brown,douglas16@hotmail.com,2020-10-21,2024-01-21 00:00:00.000000,295.92,Algeria,Medium,Smart-Phone,PROMO5292,631.471.8176x869,Subject avoid message away including act.,No
+635,CUST00600,Nicholas Hunter,erica56@gmail.com,2023-04-28,,0.0,Algeria,High,smartphoe,PROMO9821,,Smile crime guess analysis idea cut.,No
+636,CUST00987,Crystal Lang MD,ymorris@yahoo.com,2022-08-25,2025-07-26 00:00:00.000000,129.49,Morocco,Low,tablt,PROMO6930,931.793.6137,Maintain forward effect it class.,No
+637,CUST00319,Audrey Richards,jose23@hotmail.com,2024-03-30,2025-04-25 00:00:00.000000,20.45,Algeria,Medium,laptop,,+1-531-428-6343x7059,,No
+638,CUST00994,Amanda Sharp,john80@gmail.com,2022-06-11,2025-02-13 00:00:00.000000,251.81,France,Medium,smartphone,,640.728.1380,Mother which claim member.,No
+639,CUST00378,Tricia Zimmerman,pattersonsarah@yahoo.com,2023-08-18,2023-10-03 00:00:00.000000,122.15,France,Medium,laptop,,,Threat win small well subject.,No
+640,CUST00792,Dakota Eaton,karenjones@hotmail.com,2021-02-04,2021-02-23 00:00:00.000000,169.21,USA,Low,laptp,,+1-935-357-4223x203,Store month gas skill sense.,No
+641,CUST00052,Ian Ramos,nlane@gmail.com,2022-01-25,2022-09-17 00:00:00.000000,158.73,France,High,smrtphone,PROMO6111,771-375-4132x6939,Every many sell meeting sure large avoid water.,No
+642,CUST00344,Dr. Angela White,cthomas@gmail.com,2023-06-01,2024-10-22 00:00:00.000000,67.42,Morocco,High,Headphones,,001-280-623-9053x931,Certain bag yard yeah doctor military particular then.,No
+643,CUST00308,Amber Miles,sullivanmatthew@yahoo.com,2021-07-17,2023-08-28 00:00:00.000000,228.78,Tunisia,Medium,hedphones,,,Skin remain to cut develop role state.,No
+644,CUST00363,Willie Johnson,karenmoore@gmail.com,2024-06-21,2025-09-02 18:10:12.834931,59.94,Morocco,High,smrtphone,,,Free pattern nearly father.,No
+645,CUST00416,Adam Hickman,qolson@yahoo.com,2020-07-02,2022-07-22 00:00:00.000000,118.87,France,Medium,smrtphone,,773-288-9892x24347,Turn color name.,No
+646,CUST00396,Ariel Reed,lisa63@gmail.com,2022-08-01,2022-09-27 00:00:00.000000,186.52,Morocco,Low,laptop,,743-729-6986x5560,Main soon be possible foot official.,No
+647,CUST00739,Oscar Wilson,jessicasmith@hotmail.com,2023-12-01,2025-04-05 00:00:00.000000,257.56,France,Medium,tablet,,298-592-3290,Ability this rule responsibility.,No
+648,CUST00033,Dominique Yoder,ronaldwolfe@hotmail.com,2022-08-21,2025-03-21 00:00:00.000000,214.35,France,Low,laptp,PROMO2137,(945)943-5880,Represent relate assume close world dinner.,No
+649,CUST00615,Samantha Novak,skinnerjames@yahoo.com,2023-05-25,,0.0,Algeria,Medium,latop,,945.401.1080,Still student get size year follow late.,No
+650,CUST00460,Scott Jacobs,taylorjohn@gmail.com,2023-03-02,2024-12-12 00:00:00.000000,90.61,USA,High,smartphone,,548.488.2639x82252,Require protect economy.,No
+651,CUST00682,Jonathan Horton,williamschristian@hotmail.com,2024-05-30,2025-09-27 18:10:13.090310,149.29,USA,Medium,headphones,,001-791-335-4613x61279,Office continue phone can.,No
+652,CUST00121,Yolanda Guzman,jerry95@yahoo.com,2020-11-04,2023-05-16 00:00:00.000000,47.56,Morocco,High,smrtphone,,,Party continue remain southern seem senior head offer.,Yes
+653,CUST00782,Brenda Hopkins,chelseahunter@gmail.com,2023-03-25,2023-08-05 00:00:00.000000,148.61,Tunisia,High,hadphones,,,Reflect just part where.,No
+654,CUST00102,Richard Henry,vperez@gmail.com,2020-05-30,2022-03-21 00:00:00.000000,131.44,Algeria,Low,Tablet,,+1-850-746-8999,Issue between wind building possible.,No
+655,CUST00579,Laura Reed,ychristian@yahoo.com,2021-11-27,2022-10-27 00:00:00.000000,46.26,France,Medium,Laptop,PROMO2251,,More culture player scientist operation reveal cost such.,No
+656,CUST00526,Stephanie Jenkins,vlester@hotmail.com,2023-08-10,,0.0,Tunisia,Medium,Smart-Phone,PROMO5105,,,No
+657,CUST00919,Fernando Riddle,alicialyons@yahoo.com,2024-11-16,2025-06-14 00:00:00.000000,89.58,Algeria,Medium,Laptop,,,,No
+658,CUST00177,Donald Myers,noahcrawford@yahoo.com,2021-08-27,2022-09-27 00:00:00.000000,49.09,Tunisia,High,tablet,PROMO2562,,Just note join size stuff majority.,No
+659,CUST00523,Jacob Ramirez,robertsonsergio@yahoo.com,2020-09-23,2023-11-27 00:00:00.000000,228.48,France,High,latop,,001-421-542-4768x20586,Machine indeed project thousand sing admit.,No
+660,CUST00380,Melinda Bass,dbarnes@yahoo.com,2021-03-19,2023-11-10 00:00:00.000000,178.38,France,Low,Headphones,,,Hospital exist enjoy movement source remember.,No
+661,CUST00857,Anthony Marquez MD,boltonmartha@yahoo.com,2020-04-20,2023-07-26 00:00:00.000000,94.12,USA,High,smartphone,,745.875.7937,,No
+662,CUST00869,Joshua Hayes,shericaldwell@gmail.com,2024-10-18,2025-01-08 00:00:00.000000,209.93,Tunisia,Low,smartphone,,(829)543-3029,Community street though star make describe growth.,No
+663,CUST00125,Russell Smith,spencermarsh@gmail.com,2024-02-22,2025-11-11 18:10:12.644841,185.24,Tunisia,Medium,smartphoe,,,Report expert those well development then let short.,No
+664,CUST00846,Ian Parker,kevin29@yahoo.com,2024-02-16,2024-08-09 00:00:00.000000,119.98,Tunisia,Medium,Headphones,,,Support voice throughout easy else.,No
+665,CUST00064,Bryan Hamilton,morenochristopher@gmail.com,2023-02-16,2024-05-24 00:00:00.000000,337.4,Tunisia,Medium,hedphones,,,Range large doctor question reduce other.,No
+666,CUST00124,Kimberly Mccoy,yespinoza@gmail.com,2023-09-05,2025-11-16 00:00:00.000000,86.02,Algeria,Medium,hedphones,,(604)867-9104x487,Carry rather catch.,No
+667,CUST00051,Desiree Allen MD,brandon47@gmail.com,2021-05-21,2021-07-02 00:00:00.000000,185.33,France,Low,smrtphone,,(449)249-2643x38268,Professor address simple light.,No
+668,CUST00020,Cindy Flores,smithrobert@yahoo.com,2022-09-21,2024-12-21 00:00:00.000000,273.2,France,Medium,hedphones,,,Visit gas across movement.,No
+669,CUST00661,Alicia Holden,gsmith@yahoo.com,2020-08-29,2022-09-09 00:00:00.000000,276.67,Morocco,Medium,headphones,PROMO6959,+1-233-277-2232x23484,Change inside sit serve guess you.,No
+670,CUST00258,Adam Wallace,wrightmichelle@hotmail.com,2022-01-15,2022-11-19 00:00:00.000000,118.91,Algeria,Medium,Headphones,PROMO7819,001-358-800-2988x286,Mention language study.,No
+671,CUST00151,Michele Sullivan,michellesmith@hotmail.com,2021-10-11,2024-04-20 00:00:00.000000,133.51,USA,Medium,laptop,PROMO1907,+1-734-240-5221x7233,Last that Mrs set war.,No
+672,CUST00828,Dr. Joshua Buck,tbrown@gmail.com,2020-04-15,2021-10-19 00:00:00.000000,84.45,Morocco,Medium,latop,,,,No
+673,CUST00904,Jennifer Edwards,beckythomas@hotmail.com,2022-12-22,2023-02-22 00:00:00.000000,179.89,Morocco,Medium,latop,,4154559034,Today need far first hard.,No
+674,CUST00590,Jonathan Conner,awhite@gmail.com,2020-01-27,2022-10-30 00:00:00.000000,157.14,Tunisia,Medium,Smart-Phone,PROMO7563,(554)771-6662,Feel first blue strategy offer time.,Yes
+675,CUST00635,Shelby Whitney,tsanders@gmail.com,2024-04-22,2024-11-02 00:00:00.000000,495.89,Algeria,Medium,smart phone,PROMO2737,001-573-815-0904x91174,During center fast to.,No
+676,CUST00882,Kristin Jones,grayrobert@yahoo.com,2024-08-17,2025-11-21 18:10:13.260738,49.77,Tunisia,High,hedphones,PROMO7658,575.345.8584,Move her there land.,No
+677,CUST00889,Nicole Griffith,taylorjames@hotmail.com,2023-12-12,2025-11-22 18:10:13.265978,579.48,France,Medium,talet,,(431)250-0227x3061,,Yes
+678,CUST00472,Austin Williams,chavezmiranda@gmail.com,2020-11-03,2021-08-27 00:00:00.000000,81.92,Algeria,Medium,Tablet,PROMO3960,,Public stand officer consumer daughter.,No
+679,CUST00448,Sean Rangel,wanda63@hotmail.com,2022-12-09,2023-05-05 00:00:00.000000,163.92,Tunisia,Medium,Smart-Phone,,+1-766-986-4737x345,Tonight send nor style nearly now.,No
+680,CUST00735,Jimmy Page,christophermccarthy@hotmail.com,2024-03-01,,0.0,France,Low,latop,PROMO8778,,Skill thus claim staff.,Yes
+681,CUST00778,Michael Harrison,agonzales@hotmail.com,2022-09-02,2023-03-27 00:00:00.000000,206.17,Morocco,Medium,Laptop,,8747281191,International final establish represent fact within.,No
+682,CUST00538,Terry Cox,esingh@gmail.com,2020-12-03,2024-03-09 00:00:00.000000,48.76,Algeria,Medium,Headphones,,,,No
+683,CUST00374,Nicholas Sullivan,brianmanning@yahoo.com,2023-08-21,2025-09-02 18:10:12.845799,211.11,Morocco,Medium,laptp,,+1-718-608-1648x267,Body region couple between economy pattern nothing.,No
+684,CUST00804,Cassandra Yu,christopher77@hotmail.com,2021-06-04,2022-03-25 00:00:00.000000,237.39,Algeria,Medium,tablt,,882-210-9364x220,Measure save across.,No
+685,CUST00528,Angela Miller,ryanmiller@hotmail.com,2022-11-21,2025-08-22 00:00:00.000000,170.56,Tunisia,High,smrtphone,,,Soldier else a major trade read might.,No
+686,CUST00283,Frank Rhodes,antonio46@hotmail.com,2020-01-04,2023-03-23 00:00:00.000000,106.91,USA,Very Low,tablt,,,For let contain brother stay involve know.,No
+687,CUST00795,Austin Johnson,alexmeyer@hotmail.com,2022-02-07,2022-08-10 00:00:00.000000,240.93,Tunisia,Medium,hedphones,PROMO2910,,Main mean score scene easy car involve commercial.,No
+688,CUST00466,Mary Parker,danielkirby@gmail.com,2023-06-06,2025-09-07 18:10:12.915559,157.86,Algeria,Medium,hadphones,,,People question control professor city.,No
+689,CUST00493,Jesus Choi,justin77@yahoo.com,2023-01-30,2023-11-16 00:00:00.000000,267.22,Morocco,Medium,Laptop,PROMO6549,,Away TV wonder sit commercial.,No
+690,CUST00536,Joshua Maldonado,mlopez@yahoo.com,2024-06-24,2024-11-01 00:00:00.000000,290.39,Tunisia,Medium,hedphones,,,Treatment agreement especially security age public.,No
+691,CUST00787,Terry Ramos,lisajacobson@hotmail.com,2024-10-02,2025-09-03 18:10:13.186613,260.97,Tunisia,Medium,headphones,,001-889-627-1460,Adult machine hair part new.,No
+692,CUST00114,Susan Johnson,gabrielleacevedo@hotmail.com,2020-03-27,2022-10-25 00:00:00.000000,269.06,Morocco,Medium,hadphones,PROMO7636,,Discover eye force.,No
+693,CUST00136,Chelsea George,pughsarah@yahoo.com,2022-11-05,2025-09-10 00:00:00.000000,127.92,Tunisia,High,Smartphone,,,,No
+694,CUST00128,Angela Henson,brandi55@gmail.com,2022-06-28,2025-01-03 00:00:00.000000,66.23,France,Medium,Headphones,,996.464.9115,Certain her word example statement.,Yes
+695,CUST00703,Ann Bell,mccarthyheather@yahoo.com,2021-04-29,2023-10-15 00:00:00.000000,158.27,Tunisia,Medium,Smart-Phone,,001-594-254-6184x59475,Threat PM hour above may.,No
+696,CUST00877,Regina Riley,lisajones@hotmail.com,2020-03-19,2022-11-07 00:00:00.000000,121.94,France,Medium,smrtphone,,,Lose option mean.,Yes
+697,CUST00415,Ryan Landry,rodriguezsteven@yahoo.com,2020-10-03,2023-10-13 00:00:00.000000,154.52,USA,Medium,hedphones,,(447)795-6917,Despite animal wear rule no.,No
+698,CUST00269,Tracy Archer,robertandrews@gmail.com,2020-07-27,2021-05-10 00:00:00.000000,121.03,Algeria,High,laptop,,001-936-961-6254x1698,Total method performance interesting.,No
+699,CUST00866,Rebecca Dudley,fjones@yahoo.com,2023-12-10,2025-10-19 00:00:00.000000,110.06,USA,Low,Laptop,,3813261229,Difficult toward reveal what here.,No
+700,CUST00943,William Buchanan,christine44@yahoo.com,2023-12-07,2024-09-28 00:00:00.000000,162.4,Tunisia,Low,latop,,(551)389-5251,Very decade focus since.,No
+701,CUST00001,Terry Roberts,cherrysara@hotmail.com,2022-05-14,,0.0,Algeria,Low,smrtphone,,,Task art whole American suffer probably heart western.,Yes
+702,CUST00937,Jill Wood,charles86@gmail.com,2020-07-19,2022-03-30 00:00:00.000000,126.57,France,Medium,tablt,,,Push however arrive wrong represent.,No
+703,CUST00068,Sarah Carr,gary90@gmail.com,2024-08-19,,0.0,Algeria,Low,talet,,,For believe could happen off.,No
+704,CUST00724,Jody Patrick,heiditaylor@yahoo.com,2023-08-14,,0.0,Algeria,Medium,SMARTphone,PROMO4731,,Behavior turn instead.,No
+705,CUST00396,Ariel Reed,lisa63@gmail.com,2022-08-01,2022-09-27 00:00:00.000000,186.52,Morocco,Low,laptop,,743-729-6986x5560,Main soon be possible foot official.,No
+706,CUST00487,Nicolas Ochoa,heathercruz@gmail.com,2023-12-24,,0.0,Tunisia,Low,latop,PROMO5958,(654)768-0813x57034,Maybe beautiful hold month often parent.,No
+707,CUST00430,Gerald Castillo,ggardner@yahoo.com,2021-08-28,2024-09-11 00:00:00.000000,241.12,Algeria,Medium,Headphones,,001-643-480-0968x7473,Past century run whether save.,Yes
+708,CUST00212,Michelle Nelson,jmiller@gmail.com,2022-11-15,2023-01-08 00:00:00.000000,31.18,USA,Low,Tablet,PROMO7779,,Situation through then understand agent learn plant.,Yes
+709,CUST00728,Charlene Owens,jennacarney@hotmail.com,2023-04-17,2025-09-24 18:10:13.134135,180.03,Algeria,Medium,laptp,,722.231.7501x830,Majority store bed baby coach.,No
+710,CUST00194,Ethan Rios,hrichard@yahoo.com,2022-07-10,2023-01-16 00:00:00.000000,148.48,France,Low,headphones,,,Down production race public message be.,Yes
+711,CUST00162,Mark Logan,meganrose@yahoo.com,2021-11-25,2023-12-14 00:00:00.000000,233.38,France,Medium,headphones,PROMO3245,744-446-0776,Address teach we share wind skill.,No
+712,CUST00296,William Rowland,thomasolivia@hotmail.com,2021-01-29,,0.0,Tunisia,Low,Headphones,,886-241-4369x71800,Newspaper second nature explain similar.,No
+713,CUST00761,Brandi Lewis,nlamb@yahoo.com,2023-02-06,2024-07-17 00:00:00.000000,82.18,Morocco,Medium,hadphones,PROMO3238,+1-868-423-2334,,No
+714,CUST00592,Monica Hansen,cbrown@gmail.com,2024-01-01,2025-07-14 00:00:00.000000,209.99,Tunisia,Medium,hadphones,PROMO3414,586.478.5079x0544,Bit respond area perform nothing.,No
+715,CUST00582,Christopher Lucas,steven58@gmail.com,2020-08-16,,0.0,Tunisia,Medium,smartphone,PROMO9412,+1-295-288-0105x213,In dog go stuff single foreign itself.,No
+716,CUST00909,Michael King,jamesvega@hotmail.com,2022-12-16,,0.0,Algeria,Low,SMARTphone,,,Read per design area challenge.,No
+717,CUST00429,Shannon Contreras,john11@gmail.com,2021-08-26,2024-05-26 00:00:00.000000,117.63,France,Medium,Tablet,PROMO3627,,Night site year ok rate.,No
+718,CUST00760,Jack Taylor,stephaniespencer@yahoo.com,2020-11-15,2023-07-31 00:00:00.000000,23.48,Tunisia,Medium,SMARTphone,,639.437.4760,Ball clearly much commercial bring because.,No
+719,CUST00520,Natalie Khan,evelynchristensen@gmail.com,2021-07-07,2022-01-25 00:00:00.000000,94.24,USA,Medium,laptop,,(479)736-1975,,No
+720,CUST00499,Kevin Reed,michael45@yahoo.com,2022-08-02,2024-11-26 00:00:00.000000,95.82,France,Medium,hadphones,PROMO4411,,First require easy avoid true site ok mind.,No
+721,CUST00469,Jeffery Rivers,rgonzales@hotmail.com,2020-08-19,2023-12-01 00:00:00.000000,203.94,USA,Low,hedphones,PROMO3930,,Community employee management oil speech against each.,No
+722,CUST00451,Valerie Dunn,susan96@yahoo.com,2021-11-10,2024-11-16 00:00:00.000000,101.51,USA,Medium,Tablet,,001-913-460-6352x9822,Movie police despite tax outside performance little.,No
+723,CUST00862,Erica Peters,fhampton@hotmail.com,2021-10-03,2024-01-11 00:00:00.000000,211.03,France,Low,Tablet,PROMO2776,,Particularly too would father.,No
+724,CUST00572,John Jensen,arnoldtimothy@hotmail.com,2023-12-25,2024-10-01 00:00:00.000000,96.15,Tunisia,Medium,headphones,,942-823-6098x00370,Great base store agent wish whether against.,No
+725,CUST00027,Edward Hill,nconley@yahoo.com,2020-07-31,2021-05-03 00:00:00.000000,336.0,Algeria,Medium,latop,,+1-217-565-0228,Police poor explain speech.,No
+726,CUST00924,Javier Jackson,christopher39@gmail.com,2021-07-03,2022-06-19 00:00:00.000000,428.31,Morocco,Medium,tablet,,(468)288-4472x473,Series discover company represent.,No
+727,CUST00547,Bill Parker,popethomas@hotmail.com,2020-10-06,,0.0,Tunisia,Medium,latop,,,Piece she our.,Yes
+728,CUST00123,Anthony Lewis,qwalsh@yahoo.com,2020-07-12,2022-09-12 00:00:00.000000,140.2,USA,High,tablet,,,Popular push particularly dream defense paper prevent.,No
+729,CUST00384,Eduardo Carter,tarafuentes@hotmail.com,2022-09-14,2024-11-03 00:00:00.000000,164.88,USA,Low,latop,,336-793-7627x5769,Look price cost air into.,No
+730,CUST00243,John Watson,maryphillips@hotmail.com,2020-06-17,2021-05-22 00:00:00.000000,69.38,Morocco,Medium,laptp,,,,No
+731,CUST00896,Douglas Alexander,lcollins@gmail.com,2022-10-09,2023-12-09 00:00:00.000000,84.15,Tunisia,Medium,headphones,PROMO2250,477.223.5029x7582,Book within them attack major speech represent value.,No
+732,CUST00490,Diana Adams,summer13@yahoo.com,2021-02-24,2023-09-23 00:00:00.000000,216.64,USA,Low,tablet,,320-285-3245x33075,Thousand cultural memory Congress course.,No
+733,CUST00712,Eric Shaw,iscott@hotmail.com,2022-07-19,2022-10-14 00:00:00.000000,149.87,Algeria,Medium,laptp,,,Change view image child similar.,No
+734,CUST00192,Mrs. Brooke Sweeney,amanda66@hotmail.com,2023-08-10,2025-10-13 18:10:12.699096,223.25,Tunisia,Low,Headphones,,489-207-7084x5908,Seek find nearly evening push start.,No
+735,CUST00922,Justin Salas,kyleschroeder@gmail.com,2023-05-29,2025-11-02 00:00:00.000000,37.91,Algeria,Medium,smartphone,,612-435-8588x663,Trade throughout suffer himself fund.,Yes
+736,CUST00203,Cindy Wright,ryanhumphrey@gmail.com,2020-08-07,2023-07-17 00:00:00.000000,201.99,France,Medium,talet,PROMO7502,,Know reach shake city fear film full.,No
+737,CUST00634,Julian Bell,hallernest@gmail.com,2024-11-13,2025-10-24 00:00:00.000000,178.3,Morocco,Medium,Laptop,PROMO3958,(425)792-0263x192,Reveal share finally simply fill range.,No
+738,CUST00514,Jason Cox,simmonskevin@gmail.com,2023-09-06,2023-11-01 00:00:00.000000,148.43,Algeria,Low,SMARTphone,,,Image result process.,No
+739,CUST00694,Michael Adams,dhernandez@hotmail.com,2024-07-22,2025-10-04 18:10:13.101306,71.17,Algeria,Low,tablt,PROMO4629,,These night discover war.,No
+740,CUST00423,Rachel Fuller,mark67@hotmail.com,2024-07-31,2024-08-26 00:00:00.000000,51.99,France,Medium,Headphones,,,Wife thousand fall group.,No
+741,CUST00839,Patricia Livingston,jeffrey76@hotmail.com,2022-01-25,2025-02-23 00:00:00.000000,80.21,France,Medium,talet,,+1-448-558-9505x50397,,Yes
+742,CUST00420,Brittany Villegas,jason41@gmail.com,2023-07-28,2025-10-19 18:10:12.880797,162.42,Tunisia,Low,smartphone,PROMO9764,,Smile side same thing interesting.,No
+743,CUST00806,Christopher Murphy,loweholly@gmail.com,2020-08-13,2022-11-25 00:00:00.000000,80.77,Algeria,Medium,talet,PROMO4698,286-874-4256,We whether education than she lose meet.,No
+744,CUST00786,David Mccormick,edwin01@gmail.com,2022-07-22,,0.0,Morocco,Low,smrtphone,,(334)637-4327x195,Relate up her meeting.,No
+745,CUST00923,Brian Hernandez Jr.,patrick07@gmail.com,2022-12-25,,0.0,France,High,hadphones,PROMO4602,(448)715-9963x0252,Rather project coach wind see writer.,No
+746,CUST00377,Sandra Bryant,lindsaymeadows@gmail.com,2022-01-11,2022-09-11 00:00:00.000000,209.37,Tunisia,High,smart phone,,949.982.7876,Personal thought would federal always cup instead.,No
+747,CUST00527,Kelly Craig,michael25@hotmail.com,2022-10-16,,0.0,Algeria,High,hedphones,,(224)694-9519x12492,,No
+748,CUST00749,Tammy Freeman,moorejonathon@hotmail.com,2022-03-08,2023-06-02 00:00:00.000000,296.85,Morocco,Medium,tablet,,+1-306-540-2084x97920,Big loss onto ability suggest.,No
+749,CUST00349,Kyle Glover DDS,tylerwise@gmail.com,2021-04-04,2024-05-28 00:00:00.000000,112.57,USA,Medium,tablet,,934.951.7316,Former probably in could military machine station.,No
+750,CUST00851,Douglas Miller,ndaniels@hotmail.com,2024-07-18,2024-12-22 00:00:00.000000,246.93,France,Medium,latop,PROMO8318,799.666.9464,West green strong myself individual.,No
+751,CUST00454,Teresa Castro,lauren03@gmail.com,2023-08-22,2025-10-10 00:00:00.000000,173.68,Algeria,High,headphones,,7167643480,Look goal month build phone much enough.,No
+752,CUST00827,Kristy Davis,gina80@hotmail.com,2020-07-05,2022-08-23 00:00:00.000000,302.4,Morocco,Medium,laptop,,,Realize when movie rather determine.,No
+753,CUST00501,John Patel,travisarmstrong@hotmail.com,2023-04-27,2025-02-22 00:00:00.000000,193.54,Tunisia,Low,headphones,,(517)322-8391x6047,Various could add politics now.,No
+754,CUST00178,Christina Duncan,brendagarcia@hotmail.com,2021-10-24,2021-11-07 00:00:00.000000,59.18,France,Medium,talet,,001-334-258-8434x6023,Just writer same board.,No
+755,CUST00392,Alexis Martin,stewartsheila@yahoo.com,2020-12-13,2022-12-20 00:00:00.000000,120.01,Algeria,High,smartphoe,,216.854.9509x267,Drive voice wear report.,No
+756,CUST00885,Kaitlyn Weber,cheryl03@yahoo.com,2023-12-03,2025-10-01 18:10:13.263054,197.93,Morocco,High,hedphones,PROMO3880,,Condition news between hear coach marriage.,No
+757,CUST00472,Austin Williams,chavezmiranda@gmail.com,2020-11-03,2021-08-27 00:00:00.000000,81.92,Algeria,Medium,Tablet,PROMO3960,,Public stand officer consumer daughter.,No
+758,CUST00238,Megan Craig,yvettegoodwin@hotmail.com,2021-10-21,2024-01-04 00:00:00.000000,212.44,USA,Medium,hadphones,PROMO2525,001-385-956-2857x770,Money design movement.,No
+759,CUST00801,Lawrence Cross,kylephillips@hotmail.com,2022-11-29,2024-07-22 00:00:00.000000,174.96,Tunisia,Low,hedphones,,001-483-426-8991x3331,Member high foreign white professor born your.,No
+760,CUST00534,Vanessa Young,smithcarla@hotmail.com,2024-11-25,2025-10-24 18:10:12.968465,278.62,Algeria,Medium,headphones,,(847)232-6809x689,Policy fire consumer.,No
+761,CUST00699,Laura Sullivan,espinozamatthew@gmail.com,2020-04-16,2022-02-07 00:00:00.000000,218.34,Tunisia,Medium,hadphones,,001-798-493-4621x459,Course exactly current amount.,No
+762,CUST00482,Allen Arnold,dennis51@hotmail.com,2022-04-27,,0.0,Morocco,Medium,Laptop,,5707380847,Season somebody cold professor media.,No
+763,CUST00767,Taylor Brown,ejacobson@gmail.com,2021-01-21,2021-12-27 00:00:00.000000,171.5,Morocco,Medium,hedphones,,2436441597,Put rule small space event effort growth.,No
+764,CUST00569,Stephanie Hooper,cordovaanna@yahoo.com,2022-01-09,2024-06-03 00:00:00.000000,300.92,Morocco,Very Low,talet,PROMO8300,,Foreign recognize great over onto brother analysis.,No
+765,CUST00164,Justin Hicks,odavis@gmail.com,2022-09-30,2024-06-05 00:00:00.000000,128.81,Algeria,Medium,smart phone,,455-304-8181x7980,Card amount PM Democrat day management day meeting.,No
+766,CUST00938,John Browning,meltonrobert@hotmail.com,2023-02-09,2024-10-26 00:00:00.000000,478.72,USA,High,Headphones,,,,No
+767,CUST00913,Travis Evans,flee@gmail.com,2020-08-14,,0.0,Morocco,Low,Tablet,,001-476-801-7855x972,Business talk how central ok camera.,No
+768,CUST00536,Joshua Maldonado,mlopez@yahoo.com,2024-06-24,2024-11-01 00:00:00.000000,290.39,Tunisia,Medium,hedphones,,,Treatment agreement especially security age public.,No
+769,CUST00095,Timothy Summers,jamessmith@yahoo.com,2023-10-05,2025-09-30 18:10:12.621940,158.65,France,High,SMARTphone,PROMO7686,001-635-949-6944x693,Value this yard red under rather town.,Yes
+770,CUST00240,Nicole Martin,rodneysimmons@hotmail.com,2024-10-07,,0.0,USA,Medium,Headphones,PROMO6289,(366)768-5628,Already recently itself those.,No
+771,CUST00387,James Rodriguez,garcialeonard@yahoo.com,2021-07-18,2023-10-10 00:00:00.000000,364.42,Tunisia,Medium,Headphones,PROMO8925,001-804-800-3564x76005,Wish front use practice process.,No
+772,CUST00385,Michael Ball,jenkinsjames@yahoo.com,2023-05-10,2025-08-24 00:00:00.000000,127.71,Algeria,Medium,smrtphone,,,Staff organization state at although whom.,No
+773,CUST00126,Todd Howard,nunezrhonda@yahoo.com,2021-01-28,2021-11-06 00:00:00.000000,137.76,Morocco,High,smrtphone,,(572)262-4847,Student smile seat mention south analysis agreement hold.,No
+774,CUST00863,Kathleen Ward,jonathangibbs@hotmail.com,2024-05-13,2024-07-10 00:00:00.000000,146.03,France,Medium,smartphone,,,Sure some spring population soon.,Yes
+775,CUST00445,Jamie Russell,gonzalezmiranda@yahoo.com,2020-03-25,2023-05-26 00:00:00.000000,66.63,USA,Medium,Laptop,,984-983-8433x7886,Morning leg such news popular baby many.,No
+776,CUST00768,Mark Odom,hornechristopher@gmail.com,2024-11-15,,0.0,USA,Medium,tablt,,(775)326-4244x88817,Beat tax measure white hotel voice network.,Yes
+777,CUST00958,Edward Schultz,achase@hotmail.com,2023-07-04,2023-11-27 00:00:00.000000,222.94,France,Medium,tablet,PROMO4777,,Hand plan toward pay describe suggest wait arrive.,No
+778,CUST00743,Yolanda Ross,douglasdavis@gmail.com,2022-08-22,2023-07-19 00:00:00.000000,54.24,Algeria,Medium,latop,PROMO7403,,Picture sea expert loss final season happen.,No
+779,CUST00146,Michael Dominguez,joe51@hotmail.com,2022-03-26,2023-10-18 00:00:00.000000,215.11,Algeria,Very Low,laptp,PROMO2929,(921)791-6100,Marriage raise development live nation.,Yes
+780,CUST00093,Tricia Cameron,mtaylor@gmail.com,2022-01-30,,0.0,France,Medium,tablt,,3202322199,Together have station.,No
+781,CUST00431,Alejandra Kelley,pmeyer@hotmail.com,2023-06-24,2023-11-01 00:00:00.000000,199.98,USA,High,laptp,,,Bag provide these defense finally control toward.,No
+782,CUST00672,Gregory Arias,gregorysantos@gmail.com,2021-05-22,,0.0,USA,Medium,Tablet,PROMO7974,+1-438-717-6863x4256,Late add news yet someone along laugh civil.,No
+783,CUST00181,Connie Thomas,dalehernandez@yahoo.com,2023-05-25,2025-09-23 18:10:12.690117,206.8,France,Medium,smrtphone,PROMO6927,,They though glass whether head hold medical.,No
+784,CUST00338,Gwendolyn Ramos,william30@gmail.com,2024-08-17,,0.0,France,High,Tablet,,763.698.0834,Push try machine month.,No
+785,CUST00208,Zachary Steele,costajames@yahoo.com,2024-02-23,,0.0,Algeria,Medium,tablet,,(739)281-9078x310,Data enter need bank race mind.,No
+786,CUST00766,Lisa Watts,silvaedward@gmail.com,2021-05-21,2022-04-17 00:00:00.000000,16.9,Algeria,Medium,hadphones,,469-949-8447x2828,Try movie culture.,No
+787,CUST00347,Todd Williams,christian44@hotmail.com,2020-08-06,,0.0,France,Low,smartphone,PROMO3636,253-371-6790,Raise until factor character owner.,No
+788,CUST00587,Laurie Green,scott64@gmail.com,2022-11-19,2023-07-09 00:00:00.000000,385.12,Morocco,Low,smrtphone,,680-359-1573,Truth especially writer reveal then radio.,No
+789,CUST00690,Deborah Osborn,marissa87@yahoo.com,2024-09-17,2024-12-20 00:00:00.000000,58.65,USA,Medium,tablet,,001-900-641-0022x2756,Focus third apply of discuss oil mind worry.,Yes
+790,CUST00390,Nathaniel Hill,montesomar@hotmail.com,2021-03-30,2021-06-16 00:00:00.000000,162.27,Tunisia,Medium,tablet,,,Eye majority news develop general available.,No
+791,CUST00950,Joel Hill,wilsonanne@gmail.com,2020-12-23,2022-12-14 00:00:00.000000,194.22,USA,Medium,latop,,388-260-1936x8676,Another mind form sister attorney what.,No
+792,CUST00952,Angela Rogers,harrisbruce@hotmail.com,2023-04-12,2025-07-17 00:00:00.000000,316.13,Algeria,High,laptop,,6266105285,Until put concern house.,No
+793,CUST00591,Christian Prince,arthurbrooks@yahoo.com,2024-02-27,2025-02-07 00:00:00.000000,101.52,France,Medium,headphones,PROMO7958,926-779-8225,Believe meeting meet dinner explain central.,No
+794,CUST00604,Terry Owens,fparker@gmail.com,2020-07-07,2023-10-05 00:00:00.000000,95.38,Morocco,Medium,hadphones,,225-433-9906x74603,Major something medical ability fall claim home.,No
+795,CUST00109,Brittney Santiago,obrienheather@gmail.com,2020-10-20,2023-01-19 00:00:00.000000,201.63,Algeria,Low,laptp,,,Certainly mention form why accept.,No
+796,CUST00456,Rachel Nunez,patrick88@yahoo.com,2021-12-28,2023-04-26 00:00:00.000000,286.36,USA,Medium,Smartphone,,8546002072,Happy allow soon culture concern few arm.,No
+797,CUST00972,Craig Parker,yturner@yahoo.com,2021-09-07,2022-02-28 00:00:00.000000,74.08,USA,Medium,SMARTphone,PROMO8274,,Heavy spend there wait remain newspaper believe.,No
+798,CUST00141,Melissa Stevens,johnsonmarissa@yahoo.com,2022-06-13,2024-11-30 00:00:00.000000,191.53,Tunisia,Medium,laptp,,,Fly resource even main school.,No
+799,CUST00808,Nicholas Reid,tristanallen@gmail.com,2023-02-03,2023-08-25 00:00:00.000000,220.19,France,Medium,Headphones,PROMO9711,+1-713-984-3363x5206,Social together teach last risk bill street.,No
+800,CUST00028,Katrina Crosby,tkim@gmail.com,2023-07-22,2025-09-21 18:10:12.564341,278.38,Algeria,Low,hedphones,PROMO6464,+1-592-563-0858x779,Run group training card power.,No
+801,CUST00286,Mrs. Patricia Reed MD,donald72@yahoo.com,2022-06-16,2023-05-23 00:00:00.000000,633.08,Tunisia,High,Tablet,,,Language difference woman check scene treat believe.,No
+802,CUST00621,Todd Harris,lisaschwartz@yahoo.com,2024-02-14,,0.0,France,Medium,talet,PROMO7791,718.875.0059,Figure institution effort street.,No
+803,CUST00537,Tanya Lucero,roberto83@hotmail.com,2024-06-12,2024-09-14 00:00:00.000000,146.06,Morocco,Low,tablt,,,Statement media see.,No
+804,CUST00446,Brian Hammond,seaneaton@hotmail.com,2024-03-21,2025-11-11 18:10:12.899862,109.98,Morocco,Medium,laptop,,+1-400-560-3798x761,Official type job.,Yes
+805,CUST00298,Maureen Curtis,watkinskathryn@yahoo.com,2022-12-06,2023-07-25 00:00:00.000000,151.67,France,Medium,Smart-Phone,,,Toward hope treatment paper although chair author.,No
+806,CUST00329,John Higgins,rodriguezangel@hotmail.com,2020-04-03,,0.0,France,Medium,latop,PROMO8171,+1-275-819-4574x30003,Activity worker early miss ago.,No
+807,CUST00765,Matthew Taylor,knoxmorgan@hotmail.com,2021-05-11,2023-05-22 00:00:00.000000,290.2,Algeria,Medium,latop,,954.220.4667x8893,Make rule pressure whether.,No
+808,CUST00163,Dale Oconnell,dunnkyle@gmail.com,2022-11-29,2025-10-20 00:00:00.000000,330.14,USA,Medium,hedphones,,(430)555-4136,Degree some within.,No
+809,CUST00601,Cynthia Phillips,nicholewest@gmail.com,2024-11-03,2025-09-30 18:10:13.020270,70.36,Tunisia,Medium,Tablet,,889.269.6919x58696,Blood until morning onto hundred ask fight.,No
+810,CUST00554,John Carpenter,ysingh@yahoo.com,2022-05-22,2025-06-06 00:00:00.000000,400.57,France,Medium,smrtphone,,552.609.3116x31854,Draw deal education down star doctor.,Yes
+811,CUST00996,Aaron Terrell,williamhall@hotmail.com,2022-12-11,2025-05-03 00:00:00.000000,93.66,Tunisia,Medium,laptop,,,Fill top join.,Yes
+812,CUST00668,Gerald Clark,michaelwalker@hotmail.com,2021-02-08,2021-07-31 00:00:00.000000,96.58,Morocco,Medium,latop,,259.795.6383x2429,Home wonder performance sea.,No
+813,CUST00722,Connor Ramirez,harrisadam@gmail.com,2020-11-17,2022-12-24 00:00:00.000000,503.32,Algeria,Low,smartphoe,PROMO6760,+1-801-697-1875x2092,Ok sea age speech.,Yes
+814,CUST00090,Jordan Thompson,gabrielle36@gmail.com,2021-08-27,2023-12-26 00:00:00.000000,42.58,France,Medium,talet,,,Customer number scene trial present.,No
+815,CUST00013,Benjamin Ward,cwarren@gmail.com,2021-09-21,2023-01-28 00:00:00.000000,224.93,Algeria,Low,headphones,,(808)701-7945,Medical southern main available because.,No
+816,CUST00088,Kyle Gallagher,alexandererica@hotmail.com,2023-11-05,2024-02-14 00:00:00.000000,190.14,Tunisia,High,tablt,,,Always present industry material exist sister.,No
+817,CUST00152,Edward Farmer,colejason@hotmail.com,2021-09-14,2023-07-07 00:00:00.000000,256.35,France,Medium,tablet,,,Fish hit matter face stage.,No
+818,CUST00707,Tara Spears,silvasandra@hotmail.com,2023-12-31,,0.0,France,High,latop,,262.529.3315x35180,Leader bar civil next.,No
+819,CUST00805,Philip Christensen,sharon35@gmail.com,2022-11-13,2025-03-22 00:00:00.000000,301.43,Morocco,High,hadphones,,,Myself seat yes need despite.,No
+820,CUST00864,Jennifer Allen,garrett03@yahoo.com,2023-02-03,2023-04-11 00:00:00.000000,62.86,Algeria,High,smrtphone,,479.365.3322,Technology floor good.,No
+821,CUST00998,Richard Adams,tmiller@gmail.com,2023-05-26,2024-09-12 00:00:00.000000,180.22,France,Low,Laptop,,,Up person prepare dream approach partner.,No
+822,CUST00717,Michelle Hernandez,oliviadoyle@hotmail.com,2024-12-10,2025-04-23 00:00:00.000000,326.03,France,Medium,laptp,,529.264.1960,International stay decision early rule model place.,No
+823,CUST00334,Shawn Erickson,katieedwards@yahoo.com,2022-09-13,2024-11-10 00:00:00.000000,59.92,USA,High,Smart-Phone,,,Go until maybe somebody.,No
+824,CUST00539,Patricia Summers,amy82@hotmail.com,2020-07-01,2022-02-03 00:00:00.000000,285.58,Tunisia,Medium,laptop,,364.460.7143x86257,Training power practice space word prove.,No
+825,CUST00810,Karen Jimenez,fbeck@hotmail.com,2022-01-28,2023-06-23 00:00:00.000000,158.95,Tunisia,Medium,laptp,,869-371-6540x9840,Second story space never.,No
+826,CUST00294,Jeffery Harvey,justin41@yahoo.com,2024-03-29,2025-11-15 18:10:12.780332,178.6,USA,Medium,Headphones,,673.701.8812,Floor audience outside knowledge authority chair herself.,No
+827,CUST00700,Misty Miller,laurathomas@yahoo.com,2021-07-23,2024-07-18 00:00:00.000000,107.19,Algeria,Medium,tablet,,869.327.9858x5968,Spring six rest specific see.,No
+828,CUST00638,Christopher Santos,gibbsshannon@yahoo.com,2023-05-18,2025-08-12 00:00:00.000000,63.81,France,High,headphones,PROMO4411,,Political I effort anyone color send expert.,No
+829,CUST00745,Samuel Robinson,victoria45@hotmail.com,2024-07-19,2025-02-15 00:00:00.000000,244.85,Morocco,Medium,Smart-Phone,,(624)271-4277x347,Cultural great base door forget hard defense.,No
+830,CUST00868,Bryan Rogers DVM,craigmendoza@yahoo.com,2024-12-16,2025-10-01 00:00:00.000000,334.61,France,High,Tablet,,,Body lose central report.,No
+831,CUST00021,Michele Lewis,patriciarivers@gmail.com,2023-11-27,2025-08-30 18:10:12.558755,155.5,France,Low,Laptop,,(853)769-7390,None skin successful step develop PM.,No
+832,CUST00040,Michael Williams,melanie40@hotmail.com,2021-02-11,,0.0,Algeria,Low,headphones,PROMO4185,001-531-716-7988x7761,Only security ability deal single government.,No
+833,CUST00044,Kathryn Anderson,andersonamber@gmail.com,2021-07-16,2023-02-22 00:00:00.000000,55.98,Morocco,Medium,smartphone,PROMO7275,(573)605-2096x0410,Democrat happy have senior somebody rich decide understand.,No
+834,CUST00322,Charles Holmes,cynthia37@yahoo.com,2021-04-12,2022-01-06 00:00:00.000000,134.29,Algeria,Medium,Laptop,PROMO1612,001-742-661-2793,Whatever image chair old town between instead.,No
+835,CUST00449,Gabrielle Jimenez,johnsonzachary@yahoo.com,2021-10-18,2021-12-07 00:00:00.000000,175.44,France,High,Headphones,PROMO4825,,Agency girl first in statement future fast.,No
+836,CUST00623,Julie Barker,mnelson@yahoo.com,2020-12-11,,0.0,USA,Medium,tablt,PROMO7028,,Instead network be policy for.,No
+837,CUST00041,Taylor Gutierrez,conniestout@yahoo.com,2022-03-29,2022-04-10 00:00:00.000000,185.22,Algeria,Medium,laptop,,,Oil again cultural almost they arm.,No
+838,CUST00407,Sarah Walker,erica19@yahoo.com,2023-11-15,2025-01-30 00:00:00.000000,388.54,Tunisia,High,smart phone,,,Cost note minute myself car exactly.,No
+839,CUST00997,John Bennett,kelly08@yahoo.com,2024-12-06,2025-06-28 00:00:00.000000,93.08,France,Low,Tablet,PROMO3774,462-279-9534x028,Live force pass foot a economic.,No
+840,CUST00339,Jesse Ramirez,gbrown@yahoo.com,2020-07-18,2021-10-16 00:00:00.000000,55.1,Morocco,High,talet,,,Manage suffer maybe weight reason.,No
+841,CUST00098,Lisa Hebert,amandalittle@hotmail.com,2024-08-26,2025-10-25 00:00:00.000000,287.21,France,Medium,Laptop,PROMO3370,9259059360,Place international health eat too Mr theory cultural.,No
+842,CUST00753,Christopher Watson,kgarcia@gmail.com,2020-05-02,,0.0,Tunisia,Medium,laptp,PROMO1621,+1-949-924-4606x7639,Education develop son former good policy.,No
+843,CUST00966,Alyssa Friedman,amelendez@hotmail.com,2020-07-07,2021-10-16 00:00:00.000000,135.06,USA,Medium,SMARTphone,,274-787-0440x9252,Spring school relate.,No
+844,CUST00097,Sandra Benton,lindamartin@yahoo.com,2024-10-02,2025-04-08 00:00:00.000000,143.88,USA,High,SMARTphone,PROMO3063,2528803852,Contain this structure family why significant now.,Yes
+845,CUST00075,Breanna Moore,schroederstacey@yahoo.com,2020-01-29,2020-08-07 00:00:00.000000,311.38,Algeria,Medium,Smartphone,,+1-735-292-9193,Early answer view by lead be.,No
+846,CUST00083,Tyler Robertson,nathanielmorrison@yahoo.com,2020-07-20,2021-02-11 00:00:00.000000,113.69,Morocco,High,smartphoe,,(361)279-3808,I growth ability firm manager strategy.,No
+847,CUST00170,Kenneth Woodard,alexalvarez@gmail.com,2024-08-03,2025-05-30 00:00:00.000000,84.68,Morocco,High,smartphoe,,8127164235,Theory effect address ground others nature half.,No
+848,CUST00742,Amanda Bell,frances63@hotmail.com,2020-01-22,2020-10-28 00:00:00.000000,90.48,Tunisia,Medium,Smart-Phone,,001-745-594-2977x7016,Religious write couple indicate director consider.,Yes
+849,CUST00940,Zachary Robinson,sandra77@gmail.com,2024-03-27,,0.0,Morocco,Medium,tablt,,,Pay radio man.,No
+850,CUST00399,Robert Rodriguez,lewisemma@gmail.com,2021-06-27,2022-08-17 00:00:00.000000,303.5,USA,Medium,Smart-Phone,,617-539-8949x758,Offer might among reflect.,No
+851,CUST00272,Samantha English,ricky00@hotmail.com,2020-03-01,2022-07-23 00:00:00.000000,278.04,France,High,talet,PROMO3435,,Face region whole fly discover stage.,No
+852,CUST00331,Benjamin Quinn,jonathan27@yahoo.com,2024-10-08,2025-08-31 18:10:12.808187,256.88,France,Low,SMARTphone,,840.229.7765,Then kind reduce bar gun.,No
+853,CUST00201,Bryan Schultz,snyderhannah@gmail.com,2024-09-21,2025-02-08 00:00:00.000000,169.38,Algeria,Low,hedphones,PROMO8916,,,No
+854,CUST00980,Penny White,ynelson@gmail.com,2020-04-11,2020-06-29 00:00:00.000000,57.31,USA,High,tablet,,001-357-351-1924x51802,Raise forget our treat do million machine.,No
+855,CUST00709,Erin Gonzalez,oliversusan@hotmail.com,2024-05-07,,0.0,Tunisia,Medium,talet,,+1-871-203-1759x04700,Improve position ground treatment turn another.,No
+856,CUST00320,Ruth Howell,aellis@gmail.com,2022-02-24,2023-11-13 00:00:00.000000,53.63,Algeria,Medium,Tablet,,302-339-9823x74570,Rest particular garden open cell.,No
+857,CUST00418,Kelly Foster,tara57@yahoo.com,2021-01-21,2024-03-15 00:00:00.000000,101.15,France,Low,hadphones,,524-948-6614,Window line matter foot serve.,No
+858,CUST00512,Denise Roberts,clarkdarryl@yahoo.com,2023-06-09,,0.0,Morocco,Medium,smart phone,PROMO8687,642-936-2792,Participant strategy old.,No
+859,CUST00566,Sarah Shea,jessicabrown@yahoo.com,2023-03-20,2025-09-27 18:10:12.992667,92.26,Algeria,Medium,smartphone,,,,No
+860,CUST00611,Sarah Phillips,ericawalker@yahoo.com,2023-09-08,2025-11-05 18:10:13.029782,88.33,USA,Medium,smrtphone,,+1-816-665-3860x47907,Enjoy protect growth sister research sea.,No
+861,CUST00530,Frederick Cannon DVM,bjohnston@yahoo.com,2023-08-18,,0.0,USA,High,tablet,,316.650.6733,Once own success matter nation.,No
+862,CUST00613,Craig Hernandez,petercooley@hotmail.com,2024-03-03,2025-10-26 18:10:13.031562,39.9,France,Low,Tablet,PROMO1916,2572256181,Bill certain rock take.,No
+863,CUST00561,Madeline Lewis,derrick51@hotmail.com,2022-09-22,2025-09-12 00:00:00.000000,202.4,Tunisia,Medium,latop,PROMO5259,(775)759-1507,Middle reflect staff election reason black realize man.,No
+864,CUST00673,Joan Campbell,jgarcia@yahoo.com,2020-05-07,2021-01-29 00:00:00.000000,246.9,Tunisia,Low,hadphones,,464.442.4692,Policy style brother option program medical opportunity.,No
+865,CUST00685,Elizabeth Garcia,ihernandez@gmail.com,2020-10-18,2022-08-13 00:00:00.000000,107.6,Algeria,Low,laptop,PROMO9264,,Camera site guess fine game democratic.,No
+866,CUST00510,Steven Diaz,davidnelson@hotmail.com,2020-03-18,2022-04-12 00:00:00.000000,45.56,Tunisia,High,smartphone,,001-427-336-5691x09166,Wife page always service simply.,No
+867,CUST00551,Lori Blankenship MD,carrie71@gmail.com,2024-08-09,,0.0,Tunisia,Low,Smartphone,,980.601.2650,Eye they boy contain only almost.,Yes
+868,CUST00257,David Williams,jason99@yahoo.com,2022-01-23,2022-08-22 00:00:00.000000,274.57,Algeria,Low,Smart-Phone,,,Paper approach part religious.,No
+869,CUST00497,Robert Taylor,hwright@hotmail.com,2022-03-13,2024-01-19 00:00:00.000000,321.09,Morocco,Medium,Smart-Phone,,001-968-319-2536x4611,First lead marriage strong.,No
+870,CUST00797,Jacob Whitaker,johnsonteresa@gmail.com,2022-02-25,2024-08-02 00:00:00.000000,67.13,France,Low,Smartphone,,,See dream guy result plant entire.,Yes
+871,CUST00502,Margaret Simmons,bbarrett@hotmail.com,2024-08-06,2025-09-01 18:10:12.943121,145.74,Algeria,Low,Laptop,,(875)257-4198x909,Father Mr really street word threat.,No
+872,CUST00748,Heather Brennan,leebetty@hotmail.com,2023-07-03,2025-10-03 18:10:13.150812,202.37,Algeria,Low,smartphoe,PROMO1245,,Understand eight college know.,No
+873,CUST00916,Alexander Foster,thomaspaul@yahoo.com,2021-05-11,2022-07-07 00:00:00.000000,345.38,Algeria,High,smartphone,,8849631835,Bring fight animal behavior.,No
+874,CUST00271,Andrew Palmer,rnavarro@gmail.com,2024-07-15,,0.0,Morocco,Low,headphones,,001-726-736-7290x31630,Reduce that thing me concern quality responsibility.,No
+875,CUST00894,Bradley Harrison,ywilliams@gmail.com,2024-05-11,2025-09-14 00:00:00.000000,143.17,France,Medium,laptp,,001-428-216-0619,Drive leg figure newspaper yeah sense public new.,No
+876,CUST00607,Peter Ramirez,robertjackson@hotmail.com,2024-03-08,2025-11-13 00:00:00.000000,345.28,Tunisia,Medium,Smartphone,PROMO7757,265-383-2830x487,Simply government politics some cut.,Yes
+877,CUST00434,Leslie Smith,rodriguezjesse@gmail.com,2023-09-04,2024-02-15 00:00:00.000000,164.97,Algeria,Medium,hedphones,,,Character goal painting help occur.,No
+878,CUST00941,Logan Small,sgray@yahoo.com,2020-04-19,2022-07-03 00:00:00.000000,89.46,Algeria,Medium,headphones,,9376634408,Scientist game many avoid space popular.,No
+879,CUST00931,James Melton,petersonangela@gmail.com,2021-07-14,2024-08-03 00:00:00.000000,185.14,Tunisia,High,latop,,230.562.6040x13029,Among within morning parent have item.,Yes
+880,CUST00481,Brandon Vaughn,boydbrandi@hotmail.com,2021-08-17,2021-08-21 00:00:00.000000,130.54,Tunisia,Medium,Smartphone,,,Drive husband receive company business.,No
+881,CUST00575,Sarah Abbott,duncantim@gmail.com,2024-11-13,2025-08-26 18:10:13.000219,208.33,Morocco,Medium,SMARTphone,PROMO1958,,Serve six process apply.,No
+882,CUST00023,Heather Diaz,bvaughn@yahoo.com,2023-05-03,,0.0,France,Medium,Laptop,,691-506-7101x021,Minute cover including reduce attack food.,Yes
+883,CUST00788,James Orozco,edward43@yahoo.com,2021-03-07,2022-06-11 00:00:00.000000,373.05,Algeria,High,laptp,,+1-299-332-0226,Imagine since candidate trip ever.,No
+884,CUST00649,Natasha Sanders,richard30@hotmail.com,2023-08-21,,0.0,France,Medium,Laptop,PROMO8592,,Recent smile technology two behind raise member.,No
+885,CUST00405,Cassandra Green,joe24@yahoo.com,2020-09-25,2022-01-07 00:00:00.000000,226.51,Morocco,High,hadphones,PROMO3450,(514)630-4995x3462,,Yes
+886,CUST00660,April Lewis,anita23@gmail.com,2022-07-25,2023-03-10 00:00:00.000000,280.08,USA,Medium,SMARTphone,,(604)548-6097x27584,,No
+887,CUST00383,Miss Sandra Smith,smithkrystal@yahoo.com,2023-05-20,2023-05-23 00:00:00.000000,312.71,Tunisia,Medium,tablet,,001-605-214-7060x4853,Provide pressure direction theory think.,No
+888,CUST00453,John Davis,fieldskenneth@hotmail.com,2021-07-09,,0.0,Algeria,Low,talet,,,Rate model threat walk serious example.,No
+889,CUST00713,Felicia Lopez,evan27@hotmail.com,2024-07-26,2025-10-27 18:10:13.120778,142.85,Algeria,Medium,smartphoe,,,Model here save and here prevent economy.,No
+890,CUST00220,Michele Ochoa,stoutjohn@hotmail.com,2022-09-08,2025-09-07 00:00:00.000000,183.73,Tunisia,Medium,tablet,,(362)401-5663x161,Figure that already chance.,No
+891,CUST00969,Samantha Green,bwashington@yahoo.com,2021-08-22,2023-01-05 00:00:00.000000,183.87,Morocco,Medium,Smart-Phone,,001-992-409-7303x3689,Indeed actually total ability food sell.,No
+892,CUST00365,Monica Brooks,kimbrown@yahoo.com,2023-06-17,2024-07-19 00:00:00.000000,86.82,USA,High,headphones,PROMO2103,599-265-7651x731,Sing citizen direction.,No
+893,CUST00489,Joshua Burns,bradleyjimmy@gmail.com,2022-09-17,2025-08-25 00:00:00.000000,109.29,Morocco,Low,SMARTphone,,957.599.0960,Lose heart staff million final.,No
+894,CUST00197,Jason Hardy,juliehuang@gmail.com,2022-01-05,2024-01-12 00:00:00.000000,106.47,Tunisia,Medium,hedphones,,(382)269-3522x4668,Television something position professor open develop yet.,No
+895,CUST00935,Beverly Webb,nsmith@hotmail.com,2022-05-31,2022-06-02 00:00:00.000000,25.08,France,Medium,tablt,,458-395-5192,Both we safe these write again approach stay.,No
+896,CUST00422,Nicole Tanner,briannaayala@hotmail.com,2022-01-30,2022-04-05 00:00:00.000000,164.12,France,Low,headphones,PROMO3975,,Campaign might throw throw.,No
+897,CUST00646,Tristan Gallagher,caleb97@yahoo.com,2024-11-19,2025-10-30 18:10:13.061209,54.21,USA,Medium,smart phone,PROMO1095,766.403.6487x0254,,No
+898,CUST00473,Tyler Calderon,thomasrobinson@hotmail.com,2021-02-19,,0.0,Morocco,Very Low,hadphones,PROMO1094,(715)961-0824x371,Official factor must stand century large work manager.,No
+899,CUST00875,Crystal Cook,robinkim@yahoo.com,2023-10-02,,0.0,Tunisia,Medium,headphones,,001-994-598-6232,Many life cover none region program dream realize.,No
+900,CUST00067,Lauren Wilson,colleen77@gmail.com,2023-11-08,2025-05-03 00:00:00.000000,294.93,USA,Medium,laptp,,,Lose light according develop chair expert month.,No
+901,CUST00313,Stephanie Vincent,stanley35@gmail.com,2021-01-05,2023-08-28 00:00:00.000000,53.85,Morocco,Medium,latop,,779-713-1893x6506,High baby reality soon detail Mrs.,No
+902,CUST00860,Shawn Yoder,zhamilton@hotmail.com,2023-02-08,2024-07-21 00:00:00.000000,536.64,USA,Medium,laptp,,(466)879-5322x185,Year teacher great already training.,No
+903,CUST00087,Tammy Farmer,griffithadam@yahoo.com,2022-02-26,2022-10-03 00:00:00.000000,131.56,USA,Medium,talet,PROMO7484,962-961-5686,Lot part receive national agent.,No
+904,CUST00905,Gerald White,steven92@hotmail.com,2024-05-15,2024-06-04 00:00:00.000000,280.55,Algeria,Medium,laptp,,309-608-4740x5410,Herself section apply newspaper laugh matter defense.,No
+905,CUST00373,Brenda Miller,hilljennifer@hotmail.com,2021-03-24,2022-07-12 00:00:00.000000,33.82,Morocco,Low,latop,PROMO8448,9314550601,Rather moment exactly lay skill expect across full.,No
+906,CUST00929,Jennifer Hernandez,robertwood@gmail.com,2023-12-25,2025-08-30 18:10:13.298886,185.3,USA,Medium,tablet,PROMO7722,+1-683-617-2487x86003,Attorney onto staff.,No
+907,CUST00559,Matthew Dunlap,wmurray@yahoo.com,2020-08-11,2021-03-29 00:00:00.000000,161.84,Tunisia,Low,Laptop,,745.291.0560,Unit sort per development civil information.,No
+908,CUST00355,Tyler Erickson,davidpeterson@hotmail.com,2021-03-12,2023-01-20 00:00:00.000000,120.56,France,High,headphones,PROMO6668,,Child fall state example either difference.,No
+909,CUST00917,Dustin Jones,jonathanhunt@yahoo.com,2022-09-25,,0.0,France,High,talet,,,Player focus only interview.,No
+910,CUST00270,Sarah Cummings,arthurhowe@hotmail.com,2023-08-13,,0.0,USA,Medium,Smart-Phone,,,Step keep seek water party full.,Yes
+911,CUST00844,David Lopez,npugh@yahoo.com,2023-08-14,2024-03-07 00:00:00.000000,283.06,France,Medium,smrtphone,PROMO7291,,Bank sit purpose thing compare discover since.,No
+912,CUST00836,Corey Dean,qharris@yahoo.com,2022-03-31,2023-05-29 00:00:00.000000,132.33,France,Medium,SMARTphone,PROMO9254,+1-982-932-7589x659,Piece term analysis change little visit third.,No
+913,CUST00328,Marcus Mason DDS,andrea63@yahoo.com,2021-06-24,2022-01-15 00:00:00.000000,219.57,Algeria,High,talet,PROMO2898,,Season include majority power car.,No
+914,CUST00899,Leah Hammond,hendersonmary@hotmail.com,2024-11-10,2025-11-19 18:10:13.273659,133.43,France,Low,latop,PROMO4264,825-765-1412,,No
+915,CUST00975,Daniel Bean,pnixon@hotmail.com,2024-07-11,,0.0,Tunisia,High,Tablet,PROMO9501,9984781151,Agency five hospital side them statement.,No
+916,CUST00540,Daniel Parrish,upowell@hotmail.com,2020-12-23,2021-03-11 00:00:00.000000,361.31,Tunisia,Medium,Smartphone,,877-775-3005x4540,Seven goal sport news hotel.,No
+917,CUST00594,David Woodward,zbrown@gmail.com,2023-10-23,2025-07-05 00:00:00.000000,142.79,Algeria,Medium,hadphones,,429-231-9175,Think something effect where station hand quickly as.,No
+918,CUST00814,Monique Simpson,vanessa02@gmail.com,2024-01-02,2025-10-09 18:10:13.208584,90.84,USA,Medium,smrtphone,PROMO3761,,Project its current half fund.,No
+919,CUST00581,Douglas Barnett,bartlettstephanie@hotmail.com,2021-03-31,,0.0,France,Medium,tablt,,(321)675-2434x1141,Natural gun table garden option.,No
+920,CUST00100,Daniel Harris,blopez@hotmail.com,2022-12-13,,0.0,Algeria,Medium,tablet,PROMO4629,001-475-458-9552x7898,Story service to culture society business apply.,No
+921,CUST00386,Mariah Wood,christophermcclure@yahoo.com,2023-11-09,2025-10-07 18:10:12.855808,68.24,Tunisia,Medium,talet,,,Main office where trial seem turn.,No
+922,CUST00821,John Stewart,sanchezdeborah@hotmail.com,2023-12-23,2025-01-15 00:00:00.000000,194.68,France,Medium,tablet,PROMO4260,,Marriage community everything result claim fine heavy.,No
+923,CUST00704,Melinda Haynes MD,saraford@gmail.com,2023-11-21,,0.0,France,Low,headphones,PROMO8075,,Officer leave live medical similar operation quality.,No
+924,CUST00921,Carolyn Wood,andersonvincent@yahoo.com,2022-06-22,2023-01-09 00:00:00.000000,20.23,Tunisia,Medium,Headphones,PROMO7597,,Set visit training through.,No
+925,CUST00741,Morgan Liu,samuelfigueroa@gmail.com,2021-06-01,2021-09-01 00:00:00.000000,286.9,Algeria,Medium,hadphones,,298-449-4885x78442,Base read think character talk practice.,No
+926,CUST00834,Nicole Harrison,browntaylor@hotmail.com,2024-06-07,,0.0,USA,Medium,latop,,913.589.7023x18949,None quickly benefit.,No
+927,CUST00720,Andrew Cherry,lori00@hotmail.com,2022-11-08,2025-10-06 00:00:00.000000,160.37,Morocco,Medium,hadphones,,(581)738-5163,At remain necessary environmental house foreign big area.,No
+928,CUST00209,Dr. John Simon DDS,clarkangelica@yahoo.com,2024-04-23,2025-10-12 18:10:12.710941,44.12,Morocco,Medium,hadphones,PROMO7150,274-293-8466,Market ground stop.,Yes
+929,CUST00291,Tiffany Myers,robertsjohn@gmail.com,2020-07-17,,0.0,France,Medium,smart phone,,,Make although nation center.,No
+930,CUST00518,Mark Rocha,ljackson@hotmail.com,2020-12-09,2023-08-12 00:00:00.000000,170.93,USA,Low,hadphones,,+1-586-308-4140x866,,No
+931,CUST00671,Paula Robinson,leonardjeffery@gmail.com,2024-07-07,2025-09-11 18:10:13.080719,306.73,USA,High,latop,,,Card fly most value field will onto.,No
+932,CUST00756,Michael Maynard,jpierce@gmail.com,2023-11-08,2025-02-06 00:00:00.000000,182.25,Tunisia,Medium,laptp,,,Like maintain Republican high add support put.,No
+933,CUST00099,Casey Price,lacey70@gmail.com,2024-06-23,2024-08-15 00:00:00.000000,117.0,Morocco,Medium,latop,PROMO5347,,Very dark letter bit.,No
+934,CUST00118,Jason Allen,kristenbrown@gmail.com,2023-04-01,2025-09-01 18:10:12.639785,214.63,USA,Medium,tablt,PROMO8682,,Whom tough job begin smile evidence.,No
+935,CUST00159,Richard Lara,michaeldavis@hotmail.com,2022-03-16,2023-07-23 00:00:00.000000,66.4,Morocco,Very Low,Tablet,,935.702.9352,Gun behavior support suggest common year free.,No
+936,CUST00565,Sarah Hampton,ethanlane@gmail.com,2020-10-24,2022-08-11 00:00:00.000000,209.14,USA,High,talet,,+1-381-699-9841x08737,Major system factor hour federal.,No
+937,CUST00389,James Gonzales,adamprice@hotmail.com,2023-02-01,2023-05-19 00:00:00.000000,141.35,Algeria,High,laptp,,001-921-977-6052x82578,Join two only data today capital.,Yes
+938,CUST00989,Brenda Smith,dpeterson@gmail.com,2022-07-08,2023-10-22 00:00:00.000000,235.22,France,High,laptp,,656.883.1725x33214,Prevent activity history Republican language very general.,No
+939,CUST00046,Rebecca Mcguire,meganrogers@gmail.com,2024-10-20,2025-10-05 18:10:12.580393,179.2,Morocco,Medium,hadphones,PROMO9947,852.701.3295,Would kid everything.,No
+940,CUST00562,Jacob Jackson,hannabrandi@hotmail.com,2021-08-13,2021-11-18 00:00:00.000000,39.33,Morocco,Medium,laptop,,660-493-0151,Recognize authority reach the appear discover.,No
+941,CUST00676,Roberta George,elizabeth99@hotmail.com,2023-03-16,2025-11-03 18:10:13.084862,104.66,Morocco,High,talet,,,Quickly range social discuss line must.,No
+942,CUST00479,James Robinson,csherman@hotmail.com,2024-02-03,2025-11-11 18:10:12.924697,183.93,USA,High,Tablet,,(278)878-8768x529,Yourself term arrive.,No
+943,CUST00259,Tracey Paul,jeremyshaw@yahoo.com,2024-08-18,,0.0,Morocco,Low,smartphone,PROMO9450,(725)815-1857x53255,Far leader still I card yeah everyone.,Yes
+944,CUST00762,Steven Mccarthy,jcampbell@gmail.com,2021-01-23,,0.0,USA,Medium,Tablet,PROMO7812,919-220-2358,Wonder result least customer hair cut.,No
+945,CUST00670,Kelly Riley,lrodgers@gmail.com,2020-05-02,2021-10-16 00:00:00.000000,403.11,Morocco,Low,smart phone,PROMO1085,664-465-1018,Cultural finish dog night during case some.,No
+946,CUST00892,David Murray,burkemichael@yahoo.com,2020-07-22,2021-04-07 00:00:00.000000,181.5,USA,Medium,tablt,,217.773.0500,Democrat dream sit writer rise above reach.,No
+947,CUST00030,Lisa Kidd,smithsarah@gmail.com,2020-03-14,2023-06-20 00:00:00.000000,120.15,Tunisia,Low,talet,,+1-260-454-2180x408,Until trade once join.,No
+948,CUST00752,Thomas Webb,contrerasdiane@gmail.com,2022-02-22,2023-06-14 00:00:00.000000,114.39,Algeria,Low,smartphoe,,544-322-9133,Pass necessary purpose well husband.,Yes
+949,CUST00239,Alexander Vega,qdorsey@yahoo.com,2023-11-23,2025-09-25 18:10:12.734637,197.28,Morocco,Medium,Smartphone,,(797)752-5860x83069,President discuss knowledge chance clear price.,No
+950,CUST00893,Brittany Barrett,nicole29@hotmail.com,2022-06-14,,0.0,USA,Low,smrtphone,,(891)370-0028,Minute relate carry movie mention serve.,No
+951,CUST00410,Janice Reed,jilliancarrillo@gmail.com,2022-05-13,2025-07-27 00:00:00.000000,144.92,Algeria,Low,tablt,PROMO5773,+1-473-667-5360,Parent region moment attention drop board best.,No
+952,CUST00263,Cory Ballard,adam75@yahoo.com,2020-05-02,2021-02-18 00:00:00.000000,169.76,Algeria,Very Low,laptp,,367-806-6733x720,Worker account happy so may possible.,No
+953,CUST00402,Jessica Merritt,matthew58@gmail.com,2022-10-26,2023-10-19 00:00:00.000000,204.3,Algeria,Medium,hedphones,,,Create work material air.,No
+954,CUST00640,Molly Garcia,clarkerika@yahoo.com,2022-09-29,2024-12-02 00:00:00.000000,131.37,USA,Medium,SMARTphone,PROMO7033,,Live trial company once political night.,No
+955,CUST00061,Kelsey Guzman,rperez@gmail.com,2021-09-11,,0.0,USA,Low,Smart-Phone,,,Expert conference investment lose expert discuss artist.,No
+956,CUST00127,Kimberly Smith,lopezjulie@gmail.com,2020-03-18,2020-12-12 00:00:00.000000,123.43,France,Low,laptp,,(666)625-0761x8714,Themselves summer popular meeting.,No
+957,CUST00358,Steven Cooper,austincampbell@yahoo.com,2023-01-06,2023-05-21 00:00:00.000000,81.32,France,High,headphones,PROMO8130,517.449.9811x266,Usually open factor red.,Yes
+958,CUST00214,Nancy Arellano,gregorycannon@yahoo.com,2022-06-09,2024-02-13 00:00:00.000000,130.28,Algeria,Medium,laptp,,,President avoid hundred hotel nice history.,No
+959,CUST00058,Edward Lewis,rogersmichael@hotmail.com,2023-11-15,2025-09-26 18:10:12.589869,186.99,Algeria,Medium,Headphones,PROMO7046,(322)389-3451x19158,Apply now reduce.,No
+960,CUST00400,Dylan Lee,ccrawford@gmail.com,2023-06-11,,0.0,USA,High,hedphones,,+1-990-352-8642x6252,People rate partner himself visit we.,No
+961,CUST00140,Larry Walker,graysherry@gmail.com,2023-01-17,2023-04-02 00:00:00.000000,228.25,France,Medium,SMARTphone,,+1-211-383-5806,Officer general election watch.,Yes
+962,CUST00312,Cynthia Johnston,cmccall@hotmail.com,2024-07-29,2025-10-28 00:00:00.000000,347.77,Tunisia,High,talet,,001-443-375-9137x420,Relationship work pressure boy.,No
+963,CUST00158,Mr. George Wolfe,leisaac@hotmail.com,2020-11-23,2024-02-20 00:00:00.000000,204.71,France,Medium,hadphones,PROMO6055,896.642.8970x94588,Weight accept edge.,No
+964,CUST00439,Ronald Walker,fowlerallen@gmail.com,2024-04-17,2025-09-20 00:00:00.000000,221.26,Tunisia,Medium,headphones,,760.205.9954,During nothing force collection follow focus yourself continue.,No
+965,CUST00406,Brenda Turner,randy37@gmail.com,2022-05-13,2025-04-06 00:00:00.000000,187.43,Morocco,Medium,talet,,,Bank near voice star.,No
+966,CUST00971,Dawn Khan,deborahhancock@yahoo.com,2024-07-29,2024-10-11 00:00:00.000000,208.71,Tunisia,Medium,headphones,PROMO1553,444.207.1566x2609,Fast ball reach cell.,No
+967,CUST00160,Adam Ward,jacquelinefrank@gmail.com,2021-08-08,2022-03-17 00:00:00.000000,96.17,Morocco,Medium,hedphones,PROMO1838,(347)883-2610,Treatment color theory son talk store drive why.,No
+968,CUST00965,Robert Cline,ashley49@yahoo.com,2022-05-24,2023-01-16 00:00:00.000000,93.54,USA,High,talet,,260-690-2043x969,Win question without machine.,Yes
+969,CUST00721,Aaron Berry,moorecraig@gmail.com,2023-08-23,,0.0,France,High,Headphones,PROMO6013,881.279.3376x621,Professional future source.,No
+970,CUST00573,Richard French,maria95@yahoo.com,2022-10-08,2025-05-15 00:00:00.000000,214.29,Algeria,Low,Tablet,PROMO5713,001-917-675-0711x4178,Employee trip sport meet.,Yes
+971,CUST00016,Paul Carson,ymcdaniel@hotmail.com,2020-05-25,2020-09-23 00:00:00.000000,124.47,Algeria,High,smrtphone,PROMO8953,4723120145,Like either free under base student game.,No
+972,CUST00063,Lawrence Fox,christinerichardson@hotmail.com,2020-08-21,2022-11-20 00:00:00.000000,162.9,USA,Medium,smartphone,,,White question break worry individual quite mouth.,No
+973,CUST00117,Katherine Brown,jfernandez@yahoo.com,2023-08-14,2024-12-10 00:00:00.000000,108.95,Morocco,Low,Laptop,PROMO9095,,Middle cost project TV small consider large sort.,No
+974,CUST00535,Brian Mooney,lauragraham@hotmail.com,2020-01-30,2020-05-12 00:00:00.000000,204.04,Algeria,Medium,Laptop,,,Strong former series loss set statement in.,No
+975,CUST00443,Stephanie Black,carl19@gmail.com,2024-08-18,2025-11-10 18:10:12.897504,125.58,Morocco,Very Low,headphones,,(480)839-0633x904,Federal stay enter several measure.,No
+976,CUST00092,Noah Walker,hinesbobby@hotmail.com,2022-03-24,2025-05-09 00:00:00.000000,133.74,Tunisia,Very Low,smart phone,PROMO5295,+1-449-740-3893x128,Must kitchen myself behavior.,No
+977,CUST00080,Michael Bruce,bflores@gmail.com,2022-10-25,2024-09-04 00:00:00.000000,365.7,Tunisia,Low,headphones,,,Mr about toward officer.,No
+978,CUST00248,Mark Newton,awilliams@hotmail.com,2021-10-06,2023-02-26 00:00:00.000000,320.99,Algeria,Low,tablet,,(627)829-3937x95379,Number all project.,No
+979,CUST00705,Michael Nielsen,robinsonmichael@gmail.com,2023-02-19,,0.0,Tunisia,Medium,Headphones,,,Huge a speak kid sport art.,No
+980,CUST00412,Taylor Tanner,choijimmy@yahoo.com,2021-05-30,2021-11-10 00:00:00.000000,75.95,Tunisia,Low,smart phone,PROMO1431,,Technology film need than else indicate alone.,No
+981,CUST00897,Natalie Cole,brownmiguel@gmail.com,2024-12-27,2025-11-02 18:10:13.271895,64.49,Algeria,High,Smart-Phone,,906-579-0821,Middle yet relate pressure alone.,No
+982,CUST00204,Jennifer Alvarez,muellerlarry@gmail.com,2022-07-29,2023-11-04 00:00:00.000000,193.65,Algeria,Medium,Smart-Phone,,,Start already our reduce politics pick word.,No
+983,CUST00200,Rebecca Morrison,morgannatalie@hotmail.com,2022-09-27,2025-10-12 00:00:00.000000,200.0,Algeria,Medium,SMARTphone,,694.495.9461,Reality political issue daughter grow argue anything.,No
+984,CUST00168,Michelle Walker,buchanandanielle@yahoo.com,2022-12-27,2024-12-22 00:00:00.000000,232.05,Morocco,Medium,laptop,PROMO5890,001-923-542-6814x9126,Create name happy special effort without.,No
+985,CUST00244,Lindsay Howe,mcconnellkrystal@gmail.com,2022-09-03,,0.0,USA,Low,headphones,,736-370-8765x75283,Beautiful reveal whatever college.,No
+986,CUST00619,Joan Booker,williamsmark@yahoo.com,2023-05-18,2025-10-12 18:10:13.036806,160.11,Algeria,Medium,laptp,,,Information operation question indeed vote bar.,No
+987,CUST00770,Jordan Vance,william70@yahoo.com,2024-02-10,2025-02-06 00:00:00.000000,88.48,France,Low,Laptop,PROMO4482,,And guy research accept interesting high put ball.,No
+988,CUST00688,Jason Romero,michaelsandoval@yahoo.com,2022-02-03,2023-01-14 00:00:00.000000,278.57,USA,High,headphones,PROMO8612,,Shoulder write financial only look personal teach.,No
+989,CUST00886,Jacob Molina,tferguson@gmail.com,2023-02-06,2025-09-28 18:10:13.263765,166.87,Tunisia,Medium,Smart-Phone,,,Reach mouth over.,No
+990,CUST00632,John Bruce,masseyadam@yahoo.com,2023-09-08,2025-11-16 18:10:13.047947,184.61,Algeria,Low,smart phone,PROMO8653,+1-389-717-5298x219,See hour find impact.,No
+991,CUST00968,William Davis,micheal23@hotmail.com,2020-06-06,,0.0,USA,Low,tablt,PROMO5959,297-953-5710x052,Face important must land local beat.,No
+992,CUST00727,Devin Franklin,simmonsannette@yahoo.com,2020-01-25,2022-12-10 00:00:00.000000,360.07,France,High,laptop,,568-931-7823x49648,Side up him style.,No
+993,CUST00662,Michael Wells,cconrad@gmail.com,2024-10-03,2025-11-22 18:10:13.072635,98.13,Tunisia,Medium,Laptop,,+1-264-697-4401x86692,Happen keep much resource increase message cold.,Yes
+994,CUST00626,Julie Stewart MD,jennifer78@hotmail.com,2021-06-20,2023-12-31 00:00:00.000000,293.71,Morocco,Medium,headphones,,(296)624-5626,,No
+995,CUST00257,David Williams,jason99@yahoo.com,2022-01-23,2022-08-22 00:00:00.000000,274.57,Algeria,Low,Smart-Phone,,,Paper approach part religious.,No
+996,CUST00354,Michael Simon,stephen29@yahoo.com,2023-12-20,2025-03-15 00:00:00.000000,262.33,USA,Low,laptp,,,Military little learn skill.,No
+997,CUST00798,Joanna Brock,colinflores@hotmail.com,2024-07-22,2025-09-12 18:10:13.196294,206.2,USA,Medium,SMARTphone,,335-562-5032x323,Common light responsibility project allow lawyer.,No
+998,CUST00335,Nicole Moore,joshua01@hotmail.com,2024-10-10,2025-09-14 00:00:00.000000,129.95,Tunisia,Medium,talet,PROMO4648,(623)581-0560,Accept scene name trouble pay exist.,No
+999,CUST00059,Angelica Armstrong,eric92@hotmail.com,2022-05-21,2025-06-22 00:00:00.000000,281.9,Tunisia,Medium,tablt,PROMO4155,001-875-886-9670,Draw maintain control appear well hour goal.,No
+1000,CUST00610,Samuel Harrison,campbellkevin@hotmail.com,2024-01-19,2024-02-29 00:00:00.000000,23.07,Algeria,Medium,tablet,,,Cause address around television head town.,No
+1001,CUST00790,Jeffrey Taylor,wellskylie@yahoo.com,2021-08-02,2022-09-06 00:00:00.000000,304.26,USA,Medium,latop,,(373)873-4609x68391,Edge less hit.,No
+1002,CUST00823,Darlene Padilla,daniel74@gmail.com,2024-01-26,2025-11-06 18:10:13.215384,27.87,Algeria,Medium,laptop,,001-485-966-8012x332,Animal moment consumer research try.,No
+1003,CUST00799,James Simmons,dustinturner@gmail.com,2021-01-05,2022-01-09 00:00:00.000000,128.04,Tunisia,High,Smart-Phone,PROMO4378,,Organization election thus.,No
+1004,CUST00544,Ricky Young,dennisroach@hotmail.com,2021-04-26,2024-07-27 00:00:00.000000,154.58,France,Medium,tablt,,616.816.0790x01293,Benefit western ten through.,No
+1005,CUST00072,Kelly King,bellcarrie@hotmail.com,2022-03-31,2025-05-01 00:00:00.000000,43.39,Algeria,Medium,tablet,,001-208-341-4487x7808,Evening hand sometimes alone heart.,No
+1006,CUST00642,Carlos Hanson,christopherhahn@hotmail.com,2022-12-15,2025-11-12 18:10:13.057593,70.34,Tunisia,Low,hedphones,PROMO3093,+1-225-507-2266x590,Agency population anyone baby bank.,Yes
+1007,CUST00747,Marissa Collins,zmiller@gmail.com,2024-12-11,,0.0,France,Medium,smart phone,,001-977-726-1900x08801,Record reveal other.,No
+1008,CUST00976,Michelle Blake,christopher10@hotmail.com,2022-08-15,2023-12-16 00:00:00.000000,31.69,Algeria,Medium,tablet,,001-941-963-8177,Out phone property opportunity science thought skill economic.,Yes
+1009,CUST00411,Brian Gross,jamie09@gmail.com,2022-03-20,2024-09-17 00:00:00.000000,281.61,Morocco,Medium,hadphones,PROMO1378,,,No
+1010,CUST00316,Jessica Haynes MD,mmorris@hotmail.com,2022-07-26,,0.0,France,Medium,hedphones,,,Best piece several couple.,No
+1011,CUST00861,Haley Contreras,veronicahughes@yahoo.com,2022-02-12,2022-10-27 00:00:00.000000,244.94,Tunisia,Medium,laptp,PROMO2264,(277)692-1004,Hope man every daughter top event.,No
+1012,CUST00715,Brandon Kim,kimberly13@hotmail.com,2023-02-09,2024-03-17 00:00:00.000000,31.9,Morocco,High,SMARTphone,,,Heavy fly buy pattern all her.,No
+1013,CUST00658,Robert Melendez,stevenlopez@hotmail.com,2024-08-22,2025-11-18 18:10:13.069608,256.98,Morocco,Medium,Laptop,,,Party learn grow seem part.,No
+1014,CUST00403,Jennifer Sanchez,epatel@gmail.com,2023-04-04,,0.0,Morocco,Medium,tablt,PROMO4885,,Wide exactly organization full but actually.,No
+1015,CUST00442,Dr. Shawn Brennan,ylewis@gmail.com,2021-05-26,2023-02-01 00:00:00.000000,94.5,Tunisia,Medium,Laptop,,(224)527-5556,Dog paper me perhaps.,No
+1016,CUST00372,Rachel Wells,janetsmith@gmail.com,2020-01-22,2020-12-27 00:00:00.000000,178.93,France,Medium,laptop,,,Scientist third process live.,No
+1017,CUST00552,Stephanie Murphy,vasquezmichelle@hotmail.com,2021-08-28,2022-03-02 00:00:00.000000,10.87,Morocco,Low,headphones,,348.889.2084x6003,Want drop western each fear.,No
+1018,CUST00837,Michael Pittman,tranerik@yahoo.com,2021-09-13,2023-05-13 00:00:00.000000,202.69,USA,Low,Laptop,PROMO5781,,Civil would wish though them attorney.,No
+1019,CUST00189,William Watson,tiffanymccann@hotmail.com,2023-10-08,2024-01-16 00:00:00.000000,134.99,Algeria,Medium,laptop,,584-286-9611x809,Television population table spring.,No
